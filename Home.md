@@ -28,7 +28,7 @@ We are Computer Engineering students working on an offline-first disaster prepar
 - [Weekly Meeting 1 (15/02/2026)](Weekly-Meeting-1-15-02-2026)
 
 ## 🧪 Lab Reports
-- [Lab 1 Report (12/02/2026)](Lab-1-Report-12-02-2026)
+- [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/12-02-2026-%E2%80%90-Lab01-Report)
 
 ## Elicitation Questions
 - [[Elicitation Questions|https://github.com/bounswe/bounswe2026group6/wiki/Elicitation-Questions-%E2%80%90-Neighborhood-Emergency-Preparedness-Hub]]
