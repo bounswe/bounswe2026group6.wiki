@@ -1,0 +1,28 @@
+# CMPE354 - Group 6 
+
+## Neighborhood Emergency Preparedness Hub
+
+## About Us
+We are Computer Engineering students working on an offline-first disaster preparedness and mutual aid platform for CMPE354.  
+**Important:** Every contribution (including wiki updates) must be explicitly linked to a repository **issue**; otherwise it will not be considered.
+
+## About Our Project
+**Neighborhood Emergency Preparedness Hub** supports **disaster preparedness** and **community resilience** by helping individuals prepare ahead of time and enabling neighbors to coordinate **mutual aid** during emergencies.
+
+---
+
+<details>
+<summary><b>🎓 Team Members</b> </summary>
+
+
+</details>
+
+---
+
+## 📅 Weekly Meetings
+- [Weekly Meeting 1 (15/02/2026)](Weekly-Meeting-1-15-02-2026)
+
+## 🧪 Lab Reports
+- [Lab 1 Report (12/02/2026)](Lab-1-Report-12-02-2026)
+
+---
