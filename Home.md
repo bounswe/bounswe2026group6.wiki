@@ -16,6 +16,7 @@ We are Computer Engineering students working on an offline-first disaster prepar
 - [[Berat Sayın|https://github.com/bounswe/bounswe2026group6/wiki/Berat-Say%C4%B1n]]<br>
 - [[Rojhat Delibaş|https://github.com/bounswe/bounswe2026group6/wiki/Rojhat-Deliba%C5%9F]]<br>
 - [[Ethem Erinç Cengiz|https://github.com/bounswe/bounswe2026group6/wiki/Ethem-Erinc-Cengiz]]<br>
+- [[Gülce Tahtasız|https://github.com/bounswe/bounswe2026group6/wiki/G%C3%BClce-Tahtas%C4%B1z]]<br>
 
 
 
