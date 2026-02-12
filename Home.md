@@ -13,6 +13,7 @@ We are Computer Engineering students working on an offline-first disaster prepar
 
 <details>
 <summary><b>🎓 Team Members</b> </summary>
+[[Berat Sayın|https://github.com/bounswe/bounswe2026group6/wiki/Berat-Say%C4%B1n]]
 
 
 </details>
