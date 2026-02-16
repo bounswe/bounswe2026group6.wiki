@@ -35,4 +35,6 @@ We are Computer Engineering students working on an offline-first disaster prepar
 ## Elicitation Questions
 - [[Elicitation Questions|https://github.com/bounswe/bounswe2026group6/wiki/Elicitation-Questions-%E2%80%90-Neighborhood-Emergency-Preparedness-Hub]]
 
+## Templates
+
 ---
