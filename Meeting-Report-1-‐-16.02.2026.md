@@ -53,15 +53,15 @@
 
 ## ✅ Actions
 
-| Item | Responsible Person | Deadline | Relevant Issue |
-|------|--------------------|----------|----------------|
+| Item | Responsible Person | Deadline |
+|------|--------------------|----------|
 | Fix lab report | Ethem | 19/02/2026 | - |
-| Prepare elicitation questions | Kağan, Ethem | 19/02/2026 | - |
-| Create issue templates – Lab & Meeting | Alper | 19/02/2026 | - | 
-| Create issue templates – Bug & Feature Request | Rojhat | 19/02/2026 | - | 
-| Create issue templates – Documentation & General Questions | Mehmet Can | 19/02/2026 | - |
-| Prepare custom sidebar & review meeting note | Berat | 19/02/2026 | - | 
-| Prepare meeting notes template & take meeting notes  | Gülce | Ongoing | - | 
+| Prepare elicitation questions | Kağan, Ethem | 19/02/2026 | 
+| Create issue templates – Lab & Meeting | Alper | 19/02/2026 | 
+| Create issue templates – Bug & Feature Request | Rojhat | 19/02/2026 | 
+| Create issue templates – Documentation & General Questions | Mehmet Can | 19/02/2026 | 
+| Prepare custom sidebar & review meeting note | Berat | 19/02/2026 | 
+| Prepare meeting notes template & take meeting notes  | Gülce | Ongoing | 
 
 ---
 
