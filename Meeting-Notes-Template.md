@@ -41,10 +41,10 @@ State what have done.
 
 ## ✅ Actions
 
-| Item | Responsible Person | Deadline | Relevant Issue | Reviewer(s) |
-|------|--------------------|----------|----------------|-------------|
-| [Action description] | [Name / Everyone] | [DD/MM/YYYY] | #[IssueNumber] | [Name] |
-| [Action description] | [Name / Everyone] | [DD/MM/YYYY] | #[IssueNumber] | [Name] |
+| Item | Responsible Person | Deadline | Relevant Issue |
+|------|--------------------|----------|----------------|
+| [Action description] | [Name / Everyone] | [DD/MM/YYYY] | #[IssueNumber] | 
+| [Action description] | [Name / Everyone] | [DD/MM/YYYY] | #[IssueNumber] | 
 
 
 ---
