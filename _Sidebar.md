@@ -16,7 +16,6 @@
 ## 📄 Templates
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Notes-Template)
 - [Lab Report Template](https://github.com/bounswe/bounswe2026group6/wiki/Lab-Report-Template)
-- [Meeting Issue Template](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Issue-Template)
 
 
 ## 📅 Meeting Reports
