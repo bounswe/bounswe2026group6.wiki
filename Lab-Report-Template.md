@@ -36,28 +36,28 @@ CMPE354.01 Rules :
 -->
 
 Kagan Can
-- No specific contributions for this lab.
+- _No specific contributions for this lab._
 
 Ethem Erinç Cengiz
-- No specific contributions for this lab.
+- _No specific contributions for this lab._
 
 Rojhat Delibaş
-- No specific contributions for this lab.
+- _No specific contributions for this lab._
 
 Mehmet Can Gürbüz
-- No specific contributions for this lab.
+- _No specific contributions for this lab._
 
 Alper Kartkaya
-- No specific contributions for this lab.
+- _No specific contributions for this lab._
 
 Berat Sayın
-- No specific contributions for this lab.
+- _No specific contributions for this lab._
 
 Gülce Tahtasız
-- No specific contributions for this lab.
+- _No specific contributions for this lab._
 
 
 ---
 
-**Date:** __.__.____  
-**Written by:** __ __ (Student ID: __)
+**Date:** [DD/MM/YYYY]  
+**Written by:** [Name Surname] [Student ID]
