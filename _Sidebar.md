@@ -1,6 +1,6 @@
-# [[Home|https://github.com/bounswe/bounswe2026group6/wiki]]
+# [[🏠 Home|https://github.com/bounswe/bounswe2026group6/wiki]]
 
-## Team Members
+## 🎓 Team Members
 <details>
 <summary><b>🎓 Team Members</b> </summary>
 - [[Berat Sayın|https://github.com/bounswe/bounswe2026group6/wiki/Berat-Say%C4%B1n]]<br>
