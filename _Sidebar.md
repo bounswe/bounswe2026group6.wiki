@@ -1,8 +1,8 @@
 # [[🏠 Home|https://github.com/bounswe/bounswe2026group6/wiki]]
 
-## 🎓 Team Members
 <details>
 <summary><b>🎓 Team Members</b> </summary>
+
 - [[Berat Sayın|https://github.com/bounswe/bounswe2026group6/wiki/Berat-Say%C4%B1n]]<br>
 - [[Rojhat Delibaş|https://github.com/bounswe/bounswe2026group6/wiki/Rojhat-Deliba%C5%9F]]<br>
 - [[Ethem Erinç Cengiz|https://github.com/bounswe/bounswe2026group6/wiki/Ethem-Erinc-Cengiz]]<br>
@@ -18,16 +18,18 @@
 - [Lab Report Template](https://github.com/bounswe/bounswe2026group6/wiki/Lab-Report-Template)
 
 
-## 📅 Meeting Reports
-- [Meeting Report 1 - 16.02.2026](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-1-%E2%80%90-16.02.2026)
+## 📅 Weekly Meetings
+- [Weekly Meeting 1 (16.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-1-%E2%80%90-16.02.2026)
 
 ## 🧪 Lab Reports
 - [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/12-02-2026-%E2%80%90-Lab01-Report)
 
 ## 📁 Project
 
-### Elicitation Questions
 - [[Elicitation Questions|https://github.com/bounswe/bounswe2026group6/wiki/Elicitation-Questions-%E2%80%90-Neighborhood-Emergency-Preparedness-Hub]]
+
+- [[Requirements|https://github.com/bounswe/bounswe2026group6/wiki/Requirements]]
+
 
 
 
