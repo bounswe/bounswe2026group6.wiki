@@ -1,24 +1,22 @@
-# Week __ Lab Report
+# Lab [Number] Report
 
-## Description of the Lab
-The main goal of this lab was ____.  
-We were also expected to ____.
+Team Communicator: [Name Surname]
 
----
 
-## Tasks done during the lab
+Individual Wiki Pages
 
-### 1) ____
-What was the task? What did we produce?  
-**Related link(s):** ____
+- [[Berat Sayın|https://github.com/bounswe/bounswe2026group6/wiki/Berat-Say%C4%B1n]]<br>
+- [[Rojhat Delibaş|https://github.com/bounswe/bounswe2026group6/wiki/Rojhat-Deliba%C5%9F]]<br>
+- [[Ethem Erinç Cengiz|https://github.com/bounswe/bounswe2026group6/wiki/Ethem-Erinc-Cengiz]]<br>
+- [[Gülce Tahtasız|https://github.com/bounswe/bounswe2026group6/wiki/G%C3%BClce-Tahtas%C4%B1z]]<br>
+- [[Kagan Can|https://github.com/bounswe/bounswe2026group6/wiki/Kagan-Can]]<br>
+- [[Mehmet Can Gürbüz|https://github.com/bounswe/bounswe2026group6/wiki/Mehmet-Can-G%C3%BCrb%C3%BCz]]<br>
+- [[Alper Kartkaya|https://github.com/bounswe/bounswe2026group6/wiki/Alper-Kartkaya]]<br>
 
-### 2) ____
-What was the task? What did we produce?  
-**Related link(s):** ____
+Weekly Meeting Date: Wednesday, 8.30 p.m.
 
-### Additional notes / discussions (optional)
-TA talk, presentation plan, decisions, etc.  
-**Related link(s):** ____
+Link to Requirements Wiki Page: 
+[[Requirements|https://github.com/bounswe/bounswe2026group6/wiki/Requirements]]
 
 ---
 
