@@ -1,10 +1,9 @@
 # CMPE354 - Group 6 
 
-## Neighborhood Emergency Preparedness Hub
+# Neighborhood Emergency Preparedness Hub
 
 ## About Us
 We are Computer Engineering students working on an offline-first disaster preparedness and mutual aid platform for CMPE354.  
-**Important:** Every contribution (including wiki updates) must be explicitly linked to a repository **issue**; otherwise it will not be considered.
 
 ## About Our Project
 **Neighborhood Emergency Preparedness Hub** supports **disaster preparedness** and **community resilience** by helping individuals prepare ahead of time and enabling neighbors to coordinate **mutual aid** during emergencies.
@@ -13,6 +12,7 @@ We are Computer Engineering students working on an offline-first disaster prepar
 
 <details>
 <summary><b>🎓 Team Members</b> </summary>
+
 - [[Berat Sayın|https://github.com/bounswe/bounswe2026group6/wiki/Berat-Say%C4%B1n]]<br>
 - [[Rojhat Delibaş|https://github.com/bounswe/bounswe2026group6/wiki/Rojhat-Deliba%C5%9F]]<br>
 - [[Ethem Erinç Cengiz|https://github.com/bounswe/bounswe2026group6/wiki/Ethem-Erinc-Cengiz]]<br>
@@ -27,16 +27,17 @@ We are Computer Engineering students working on an offline-first disaster prepar
 
 ---
 
-## 📅 Meeting Reports
-- [Meeting Report 1 - 16.02.2026](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-1-%E2%80%90-16.02.2026)
+## 📅 Weekly Meetings
+- [Weekly Meeting 1 - (16.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-1-%E2%80%90-16.02.2026)
 
 ## 🧪 Lab Reports
 - [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/12-02-2026-%E2%80%90-Lab01-Report)
 
 ## 📁 Project
 
-### Elicitation Questions
 - [[Elicitation Questions|https://github.com/bounswe/bounswe2026group6/wiki/Elicitation-Questions-%E2%80%90-Neighborhood-Emergency-Preparedness-Hub]]
+
+- [[Requirements|https://github.com/bounswe/bounswe2026group6/wiki/Requirements]]
 
 
 
