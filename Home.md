@@ -19,6 +19,7 @@ We are Computer Engineering students working on an offline-first disaster prepar
 - [[Gülce Tahtasız|https://github.com/bounswe/bounswe2026group6/wiki/G%C3%BClce-Tahtas%C4%B1z]]<br>
 - [[Kagan Can|https://github.com/bounswe/bounswe2026group6/wiki/Kagan-Can]]<br>
 - [[Mehmet Can Gürbüz|https://github.com/bounswe/bounswe2026group6/wiki/Mehmet-Can-G%C3%BCrb%C3%BCz]]<br>
+- [[Alper Kartkaya|https://github.com/bounswe/bounswe2026group6/wiki/Alper-Kartkaya]]<br>
 
 
 
