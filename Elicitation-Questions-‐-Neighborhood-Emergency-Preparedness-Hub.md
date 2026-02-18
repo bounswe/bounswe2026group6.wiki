@@ -22,7 +22,6 @@
 * What information must a help request include, such as type of help, urgency level, number of people affected, time window, approximate location, and additional notes?
 * How should the system determine which help requests are most urgent or important?
 * What information must a help offer include, such as skill or resource, capacity, availability window, transportation availability, and coverage area?
-* Which elements of a help offer are essential?
 * Should volunteers select requests manually, should the system suggest matches automatically, or should coordinators assign help?
 * What factors should influence prioritization, such as urgency level, vulnerability, distance, or resource availability?
 * If multiple volunteers respond to the same request, how should the system behave?
@@ -33,13 +32,10 @@
 * What safeguards would make users feel confident using this system?
 
 
-* How will people communicate if the internet and phone lines are down?
 * Does the hub have its own power source, like solar panels or generators?
-* How do we track the emergency supplies?
 * How do we train the neighbors to be ready?
 * How do we help the elderly or people with disabilities?
 * How do we keep the community interested in the project during normal times?
 * How does this hub share information with official emergency services?
 * What is the biggest challenge the project is facing right now?
 * What does a "successful" hub look like to you after six months?
-* In a real emergency, what is the most important thing this hub must provide?
