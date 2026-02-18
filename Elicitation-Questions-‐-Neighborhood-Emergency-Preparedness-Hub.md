@@ -10,7 +10,7 @@
 * What is the intended coverage of the system: an apartment building, a residential complex, a neighborhood, a district, or a larger area?
 * Approximately how many users are expected to use the hub at the same time? 
 
-* How should users identify themselves and describe their capabilities and resources in the system?
+* Should users identify themselves and describe their capabilities and resources in the system?
 * Should these declarations be self-reported or require verification?
 
 * What does "working offline" mean in practice? Should we assume that phone lines are also unavailable, or only that there is no internet connection?
@@ -20,7 +20,6 @@
 * Should sensitive information be visible only to the user, shared only after a confirmed match, or accessible to authorized coordinators during emergencies?
 
 * What information must a help request include, such as type of help, urgency level, number of people affected, time window, approximate location, and additional notes?
-* How should the system determine which help requests are most urgent or important?
 * What information must a help offer include, such as skill or resource, capacity, availability window, transportation availability, and coverage area?
 * Should volunteers select requests manually, should the system suggest matches automatically, or should coordinators assign help?
 * What factors should influence prioritization, such as urgency level, vulnerability, distance, or resource availability?
@@ -32,10 +31,6 @@
 * What safeguards would make users feel confident using this system?
 
 * Does the hub have its own power source, like solar panels or generators?
-* How do we train the neighbors to be ready?
-* How do we help the elderly or people with disabilities?
-* How do we keep the community interested in the project during normal times?
-* How does this hub share information with official emergency services?
 * What is the biggest challenge the project is facing right now?
 * What does a "successful" hub look like to you after six months?
 
