@@ -38,3 +38,5 @@
 * How does this hub share information with official emergency services?
 * What is the biggest challenge the project is facing right now?
 * What does a "successful" hub look like to you after six months?
+
+* When the app matches people who need help with available helpers, what should the app consider to ensure an appropriate match, besides matching relevant skills/resources? (for example, keeping a trust profile based on previous contributions of the helper or confirmation by trusted people/organizations), and should these factors be used to fit helpers to different needs (medical, supplies, transport, shelter)?
