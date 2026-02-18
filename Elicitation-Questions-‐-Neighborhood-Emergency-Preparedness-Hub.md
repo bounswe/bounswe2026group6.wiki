@@ -31,7 +31,6 @@
 * What risks or misuse scenarios are most concerning, such as fake help requests, false skill declarations, abuse or harassment, misinformation, or privacy violations?
 * What safeguards would make users feel confident using this system?
 
-
 * Does the hub have its own power source, like solar panels or generators?
 * How do we train the neighbors to be ready?
 * How do we help the elderly or people with disabilities?
