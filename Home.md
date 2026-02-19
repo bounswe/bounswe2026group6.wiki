@@ -39,6 +39,11 @@ We are Computer Engineering students working on an offline-first disaster prepar
 
 - [[Requirements|https://github.com/bounswe/bounswe2026group6/wiki/Requirements]]
 
+### Scenarios
+* Scenario 1
+* Scenario 2
+* Scenario 3
+
 
 
 ---
