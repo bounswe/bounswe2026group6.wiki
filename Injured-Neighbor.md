@@ -55,3 +55,8 @@
 - **1.6** The system shall display the request status (Pending Sync / Synced / Matched / Resolved).
 - **1.7** The system shall match help requests to helpers using need type and proximity when data is available.
 - **1.8** The system shall warn users when critical request info is missing (e.g., location or need type).
+
+---
+
+## Mock-up
+![Home]()
