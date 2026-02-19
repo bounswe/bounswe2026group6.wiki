@@ -27,6 +27,7 @@
 ## 🎦 Scenarios and Mock-ups
 
 - [Scenario 1: Injured Neighbor](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor)
+- [Scenario 2: Unregistered User Help Request](https://github.com/bounswe/bounswe2026group6/wiki/unregistered-user-help-request)
 
 ## 📁 Project
 
