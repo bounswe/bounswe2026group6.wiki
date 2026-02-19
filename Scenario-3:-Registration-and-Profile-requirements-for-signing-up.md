@@ -2,7 +2,7 @@
 
 |  |  |
 |---|---|
- | **Rena Çayır**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
+| <img width="150" height="150" alt="Gemini_Generated_Image_llr49cllr49cllr4" src="https://github.com/user-attachments/assets/ed40a4f5-33ef-4e77-a468-2031e18c5e5a" /> | **Rena Çayır**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
 
 ---
 
@@ -70,6 +70,7 @@ Pre-Conditions
 - **1.1.5.2** The system shall securely store all personal and health-related data.
 - **1.1.5.3** The system shall encrypt sensitive user information.
 - **1.1.5.4** Users shall be able to delete their account and associated personal data.
+
 
 
 ![WhatsApp Image 2026-02-19 at 14 15 27](https://github.com/user-attachments/assets/d5051d96-c70b-46ef-bbba-623fb13b78a5)
