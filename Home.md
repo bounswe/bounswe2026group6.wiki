@@ -32,6 +32,7 @@ We are Computer Engineering students working on an offline-first disaster prepar
 
 ## 🧪 Lab Reports
 - [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/12.02.2026-%E2%80%90-Lab01-Report)
+- [Lab 2 Report (19/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/19-02-2026-%E2%80%90-Lab02-Report)
 
 ## 📁 Project
 
