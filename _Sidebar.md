@@ -29,6 +29,8 @@
 
 - [Scenario 1: Injured Neighbor](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor)
 - [Scenario 2: Volunteer Users Help Offer](https://github.com/bounswe/bounswe2026group6/wiki/Scenerio-2:-Volunteer-Users-Help-Offer)
+- [[Scenario 3: Registration and Profile requirements for signing up|https://github.com/bounswe/bounswe2026group6/wiki/Scenario-3:-Registration-and-Profile-requirements-for-signing-up]]
+
 
 ## 📁 Project
 
