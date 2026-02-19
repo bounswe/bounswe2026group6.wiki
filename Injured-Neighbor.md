@@ -12,7 +12,7 @@
 - Wants to see nearby verified/available helpers
 - Wants to communicate with matched helpers even with intermittent connectivity
 - Wants to track the status of her request (pending / matched / resolved)
-- Wants to share critical info with neighbors (optional)
+- Wants to share critical info with helpers during emergency
 
 ---
 
