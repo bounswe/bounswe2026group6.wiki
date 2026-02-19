@@ -26,7 +26,7 @@
 
 ## 🎦 Scenarios and Mock-ups
 
-- [Injured Neighbor](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor)
+- [Scenario 1: Injured Neighbor](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor)
 
 ## 📁 Project
 
