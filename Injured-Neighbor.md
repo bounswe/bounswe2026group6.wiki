@@ -2,7 +2,7 @@
 
 |  |  |
 |---|---|
-| ![User photo](path/to/photo.png) | **Ayşe Yılmaz**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
+| **Ayşe Yılmaz**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
 
 ---
 
