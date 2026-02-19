@@ -2,7 +2,7 @@
 
 |  |  |
 |---|---|
-| **Ayşe Yılmaz**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
+| <img width="150" height="150" alt="Screenshot 2026-02-19 at 14 58 14" src="https://github.com/user-attachments/assets/9176e7ff-7806-49f6-88c4-c14569ea68a1" /> | **Ayşe Yılmaz**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
 
 ---
 
