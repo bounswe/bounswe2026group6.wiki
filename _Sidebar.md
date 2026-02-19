@@ -22,14 +22,14 @@
 - [Weekly Meeting 1 (16.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-1-%E2%80%90-16.02.2026)
 
 ## 🧪 Lab Reports
-- [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/12-02-2026-%E2%80%90-Lab01-Report)
+- [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/12.02.2026-%E2%80%90-Lab01-Report)
 - [Lab 2 Report (19/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/19-02-2026-%E2%80%90-Lab02-Report)
 
 ## 🎦 Scenarios and Mock-ups
 
 - [Scenario 1: Injured Neighbor](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor)
 - [Scenario 2: Volunteer Users Help Offer](https://github.com/bounswe/bounswe2026group6/wiki/Scenerio-2:-Volunteer-Users-Help-Offer)
-- [[Scenario 3: User Registration and Profile Setup|https://github.com/bounswe/bounswe2026group6/wiki/Scenario-3:-Registration-and-Profile-requirements-for-signing-up]]
+- [[Scenario 3: Registration and Profile requirements for signing up|https://github.com/bounswe/bounswe2026group6/wiki/Scenario-3:-Registration-and-Profile-requirements-for-signing-up]]
 
 
 ## 📁 Project
