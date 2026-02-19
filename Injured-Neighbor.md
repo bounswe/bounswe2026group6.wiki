@@ -59,4 +59,23 @@
 ---
 
 ## Mock-up
-![Home]()
+
+<table>
+  <tr>
+    <td>
+      <img width="243" height="471" alt="Screenshot 2026-02-19 at 14 38 11" src="https://github.com/user-attachments/assets/509f9d92-2b31-43ba-a65f-e67489b3787e" />
+    </td>
+    <td>
+      <img width="243" height="471" alt="Screenshot 2026-02-19 at 14 38 19" src="https://github.com/user-attachments/assets/1d0b3f9d-4f69-4539-86a3-2ac0e949c842" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img width="243" height="471" alt="Screenshot 2026-02-19 at 14 38 29" src="https://github.com/user-attachments/assets/8b975e78-f590-4b7d-9965-8d817e7932a4" />
+    </td>
+    <td>
+      <img width="243" height="471" alt="Screenshot 2026-02-19 at 14 38 40" src="https://github.com/user-attachments/assets/49a7deeb-51c2-45f1-8efe-2701fa13f144" />
+    </td>
+  </tr>
+</table>
+
