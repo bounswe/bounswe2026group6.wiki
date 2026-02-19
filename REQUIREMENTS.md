@@ -40,4 +40,31 @@
 - **1.1.5.3** The system shall encrypt sensitive user information.
 - **1.1.5.4** Users shall be able to delete their account and associated personal data.
 
+## 1.2 Availability and Help Assignment Requirements
+
+### 1.2.1 Availability Management
+
+1.2.1.1 Users shall be able to declare their availability to provide help by activating an “Available to Help” status.
+
+1.2.1.2 Users shall be able to deactivate their availability status at any time.
+
+---
+
+### 1.2.2 Offline Support and Synchronization
+
+1.2.2.1 The system shall store changes to availability status locally when internet connectivity is unavailable.
+
+1.2.2.2 The system shall synchronize locally stored availability status updates automatically when internet connectivity is restored.
+
+---
+
+### 1.2.3 Automatic Assignment and Matching
+
+1.2.3.1 The system shall automatically evaluate active help requests for assignment to available users.
+
+1.2.3.2 The system shall assign help requests to available users based on declared skills and urgency level of the request.
+
+1.2.3.3 The system shall assign a help request only if the user’s declared skills match the required skill category of the request.
+
+
 
