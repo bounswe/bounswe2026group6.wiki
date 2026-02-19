@@ -33,7 +33,7 @@
 - **1.1.4.2** Users shall be able to share their current location (optional).
 - **1.1.4.3** Users shall be able to update their location information.
 
-### 1.1.5 Location Information
+### 1.1.5 Privacy and Security
 
 - **1.1.5.1** Users shall be able to control which personal information is publicly visible.
 - **1.1.5.2** The system shall securely store all personal and health-related data.
