@@ -2,7 +2,7 @@
 
 |  |  |
 |---|---|
-| ![User photo](path/to/photo.png) | **Rena Çayır**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
+ | **Rena Çayır**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
 
 ---
 
@@ -70,3 +70,10 @@ Pre-Conditions
 - **1.1.5.2** The system shall securely store all personal and health-related data.
 - **1.1.5.3** The system shall encrypt sensitive user information.
 - **1.1.5.4** Users shall be able to delete their account and associated personal data.
+
+
+![WhatsApp Image 2026-02-19 at 14 15 27](https://github.com/user-attachments/assets/d5051d96-c70b-46ef-bbba-623fb13b78a5)
+
+![WhatsApp Image 2026-02-19 at 14 15 24](https://github.com/user-attachments/assets/e409de92-8bc1-48c1-81dd-577681919cdc)
+
+![WhatsApp Image 2026-02-19 at 14 15 24 (1)](https://github.com/user-attachments/assets/f0f9a55a-e70b-4288-8f9e-9e47ce9d3a5c)
