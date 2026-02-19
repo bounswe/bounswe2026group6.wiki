@@ -24,7 +24,7 @@
 ## 🧪 Lab Reports
 - [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/12-02-2026-%E2%80%90-Lab01-Report)
 
-🎦 Scenarios and Mock-ups
+## 🎦 Scenarios and Mock-ups
 
 - [Injured Neighbor](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor)
 
