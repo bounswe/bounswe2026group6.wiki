@@ -47,9 +47,3 @@ State what have done.
 | [Action description] | [Name / Everyone] | [DD/MM/YYYY] | 
 
 
----
-
-## 📍 Reviewer
-
-- **Reviewer:** [Name]  
-- **Review Date:** [DD/MM/YYYY]
