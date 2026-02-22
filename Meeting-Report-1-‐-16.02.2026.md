@@ -61,5 +61,5 @@
 | Create issue templates – Bug & Feature Request | Rojhat | 19/02/2026 | 
 | Create issue templates – Documentation & General Questions | Mehmet Can | 19/02/2026 | 
 | Prepare custom sidebar & review meeting note | Berat | 19/02/2026 | 
-| Prepare meeting notes template & take meeting notes  | Gülce | Ongoing | 
+| Prepare meeting notes template & take meeting notes  | Gülce | 19/02/2026 | 
 
