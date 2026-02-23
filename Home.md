@@ -27,7 +27,7 @@ We are Computer Engineering students working on an offline-first disaster prepar
 
 ---
 
-## 📅 Weekly Meetings
+## 📅 Weekly Meetings (wed 20.30)
 - [Weekly Meeting 1 - (16.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-1-%E2%80%90-16.02.2026)
 
 ## 🧪 Lab Reports
