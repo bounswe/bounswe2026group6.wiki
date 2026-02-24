@@ -1,8 +1,8 @@
-# User Profile
+![alt](url)# User Profile
 
-|  |  |
+
 |---|---|
-| <img width="150" height="150" alt="Gemini_Generated_Image_llr49cllr49cllr4" src="https://github.com/user-attachments/assets/ed40a4f5-33ef-4e77-a468-2031e18c5e5a" /> | **Rena Çayır**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
+| <img width="150" height="150" alt="Gemini_Generated_Image_llr49cllr49cllr4" src="https://github.com/user-attachments/assets/6856f48b-90d6-43f0-95d3-a6aa59279f99" /> | **Rena Çayır**  <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters |
 
 ---
 
