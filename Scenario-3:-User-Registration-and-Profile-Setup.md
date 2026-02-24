@@ -1,9 +1,4 @@
-# User Profile
-
-|  |  |
-
-|---|---|
-| <img width="150" height="150" alt="Gemini_Generated_Image_fufkhsfufkhsfufk" src="https://github.com/user-attachments/assets/aa1e0b43-be0e-476d-94b5-26c9b5228493" /> | **Ferhat Yılmaz**  <br> **Doctor** <br> **Male** <br> Lives in the neighborhood <br> Wants to offer help fast during an emergency <br> Has limited internet access during disasters |
+# User Profile | | | |---|---| | <img width="150" height="150" alt="Gemini_Generated_Image_llr49cllr49cllr4" src="https://github.com/user-attachments/assets/ed40a4f5-33ef-4e77-a468-2031e18c5e5a" /> | **Rena Çayır** <br> **Resident / Community Member** <br> **Female** <br> Lives in the neighborhood <br> Wants to get help fast during an emergency <br> Has limited internet access during disasters
 
 
 ## Goals
