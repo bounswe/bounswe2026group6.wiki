@@ -40,10 +40,11 @@
 ---
 
 ## Criteria
-- **REQ-01 (SHALL):** A user shall be able to declare availability to provide help.
-- **REQ-02 (SHALL):** The system shall store availability status locally when offline.
-- **REQ-03 (SHALL):** The system shall synchronize availability status when connectivity is restored.
-- **REQ-04 (SHALL):** The system shall automatically assign help requests to available users based on skill match and urgency.
+- **REQ-1.2.1.1 (SHALL):** A user shall be able to declare availability to provide help.
+- **REQ-1.2.2.1 (SHALL):** The system shall store availability status locally when offline.
+- **REQ-1.2.2.2 (SHALL):** The system shall synchronize availability status when connectivity is restored.
+- **REQ-1.2.3.1 (SHALL):** The system shall be able to evaluate active help requests.
+- **REQ-1.2.3.2 (SHALL):** The system shall automatically assign help requests to available users based on skill match and urgency.
 
 <img width="250" height="500" alt="mockup" src="https://github.com/user-attachments/assets/db464aad-6ecb-4a0d-be5e-8e10fee934f6" />
 <img width="250" height="500" alt="Ekran Resmi 2026-02-25 12 54 41" src="https://github.com/user-attachments/assets/684b0c31-5f6b-4bfb-b194-8bd5db4bbd3a" />
