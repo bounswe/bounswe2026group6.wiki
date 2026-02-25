@@ -68,6 +68,7 @@ Pre-Conditions
 - **1.1.5.3** The system shall encrypt sensitive user information.
 - **1.1.5.4** Users shall be able to delete their account and associated personal data.
 
+## Mock-Up
 
 
 ![WhatsApp Image 2026-02-19 at 14 15 27](https://github.com/user-attachments/assets/d5051d96-c70b-46ef-bbba-623fb13b78a5)
