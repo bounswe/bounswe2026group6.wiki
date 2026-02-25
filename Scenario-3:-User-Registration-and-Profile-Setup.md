@@ -24,7 +24,7 @@ Pre-Conditions
 
 ---
 
-## Scenario
+## Main Flow
 - Opens the application
 - Selects Sign-Up
 - Enters email and creates password
