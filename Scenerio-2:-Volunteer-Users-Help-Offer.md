@@ -46,3 +46,5 @@
 - **REQ-04 (SHALL):** The system shall automatically assign help requests to available users based on skill match and urgency.
 
 <img width="299" height="612" alt="mockup" src="https://github.com/user-attachments/assets/db464aad-6ecb-4a0d-be5e-8e10fee934f6" />
+<img width="304" height="606" alt="Ekran Resmi 2026-02-25 12 54 41" src="https://github.com/user-attachments/assets/684b0c31-5f6b-4bfb-b194-8bd5db4bbd3a" />
+<img width="292" height="602" alt="Ekran Resmi 2026-02-25 12 58 40" src="https://github.com/user-attachments/assets/61263fa2-b822-4254-8ab1-8998db172e10" />
