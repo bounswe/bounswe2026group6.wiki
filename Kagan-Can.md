@@ -1,7 +1,7 @@
 # 👤 Kagan Can
 
 ## 🧾 About Me
-I am a **[Computer Engineering Student]** at **[Bogazici University]**.
+I am a **computer engineering student** at **Bogazici University**.
 
 ---
 
@@ -13,8 +13,8 @@ I am a **[Computer Engineering Student]** at **[Bogazici University]**.
 ---
 
 ## 🎯 Interests
-- [Artificial Intelligence]
-- [Swimming]
+- Artificial Intelligence
+- Swimming
 
 ---
 
