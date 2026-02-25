@@ -71,8 +71,22 @@ Pre-Conditions
 ## Mock-Up
 
 
-![WhatsApp Image 2026-02-19 at 14 15 27](https://github.com/user-attachments/assets/d5051d96-c70b-46ef-bbba-623fb13b78a5)
 
-![WhatsApp Image 2026-02-19 at 14 15 24](https://github.com/user-attachments/assets/e409de92-8bc1-48c1-81dd-577681919cdc)
+<img width="1000" height="600" alt="firstpage" src="https://github.com/user-attachments/assets/56978d89-a440-4e66-92e0-99245bebb0f2" />
 
-![WhatsApp Image 2026-02-19 at 14 15 24 (1)](https://github.com/user-attachments/assets/f0f9a55a-e70b-4288-8f9e-9e47ce9d3a5c)
+
+
+<img width="1000" height="600" alt="signup" src="https://github.com/user-attachments/assets/28bfa707-f237-4201-ad3d-ef07f4720243" />
+
+
+
+<img width="1000" height="600" alt="emailverification" src="https://github.com/user-attachments/assets/62e3b5e1-f1ad-4c97-9d09-3503905ed328" />
+
+<img width="1000" height="600" alt="compprofileson" src="https://github.com/user-attachments/assets/c338d5a6-54b1-4dcd-a504-ffdc3bc429ec" />
+
+
+<img width="1000" height="600" alt="profilesonson" src="https://github.com/user-attachments/assets/f03fcbe2-2357-4045-a24e-049257ca0376" />
+
+
+
+<img width="1000" height="600" alt="privacysettings" src="https://github.com/user-attachments/assets/8982a67f-b5db-48c3-926c-56739e19b989" />
