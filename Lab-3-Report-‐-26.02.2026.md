@@ -20,8 +20,6 @@ CMPE354.01 Rules :
 - Every contribution must include a Markdown link to an Issue, Commit, or Pull Request: [Title/ID](URL).
 -->
 
-## Individual Contributions
-
 ### Berat Sayın – Alper Kartkaya
 
 - Analyzed the predefined Account & Health Profile scenario and mapped it into structured system behavior.
