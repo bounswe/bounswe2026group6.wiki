@@ -43,4 +43,4 @@ The following ambiguities were identified in the scenario description. The diagr
 
 **Ambiguity:** The detailed criteria and internal logic of the automatic matching process were not explicitly defined.  
 
-**Assumption:** The system performs automatic matching based on predefined conditions such as availability and request compatibility. The internal evaluation logic is abstracted and represented as a single use case in the diagram.
+**Assumption:** The matching process is treated as a single system action in the diagram, without detailing its internal decision logic.
