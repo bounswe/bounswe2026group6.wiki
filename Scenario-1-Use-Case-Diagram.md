@@ -6,10 +6,6 @@
 
 The following ambiguities were identified in the scenario description. The diagram was constructed based on the assumptions listed below:
 
-### 1. Assignment Mechanism
-**Ambiguity:** It was not explicitly stated whether helpers manually accept or reject assignments.  
-**Assumption:** Assignment is fully automatic. Helpers do not accept or decline requests. The system assigns requests to available helpers based on predefined criteria.
-
 ### 2. Helper Availability
 **Ambiguity:** The nature of availability control was not specified.  
 **Assumption:** Availability is binary (Available / Not Available). Only helpers marked as “Available” are considered for automatic assignment.
