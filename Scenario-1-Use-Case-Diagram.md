@@ -1,4 +1,4 @@
-# Use Case Diagram 1 (Initial) – [Sub-group 2]
+# Use Case Diagram 1 – Sub-group 2
 
 <img width="1731" height="750" alt="scenario1_use_case_diagram" src="https://github.com/user-attachments/assets/4b3a4329-dff7-44b6-856c-f7a49cc86b5e" />
 
