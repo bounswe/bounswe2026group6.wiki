@@ -47,14 +47,13 @@
 
 ## Criteria
 
-- **1.1** Users shall be able to create a help request while offline.
-- **1.2** Users shall be able to choose a need type for their help request.
-- **1.3** Users shall be able to enter a short description for their help request.
-- **1.4** The system shall store help requests locally until connectivity is available.
-- **1.5** The system shall synchronize pending help requests automatically when connectivity returns.
-- **1.6** The system shall display the request status (Pending Sync / Synced / Matched / Resolved).
-- **1.7** The system shall match help requests to helpers using need type and proximity when data is available.
-- **1.8** The system shall warn users when critical request info is missing (e.g., location or need type).
+- **1.2.2.3** Users shall be able to create a help request while offline.
+- **1.2.2.4** Users shall be able to choose a need type for their help request.
+- **1.2.2.5** Users shall be able to enter a short description for their help request.
+- **1.2.2.6** The system shall warn users when critical request info is missing (e.g., location or need type).
+- **1.2.2.7** The system shall store help requests locally until connectivity is available.
+- **1.2.2.8** The system shall synchronize pending help requests automatically when connectivity returns.
+- **1.2.3.4** The system shall display the request status (Pending Sync / Synced / Matched / Resolved).
 
 ---
 
