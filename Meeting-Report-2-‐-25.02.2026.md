@@ -56,6 +56,6 @@
 | Research offline communication approaches (peer-to-peer, neighborhood integration) and draft requirements | Mehmet Can, Kağan, Alper | 05/03/2026 |
 | Define online scenario details and draft requirements | Berat, Gülce | 05/03/2026 |
 | Research verification methods for incoming information and draft requirements | Rojhat, Ethem | 05/03/2026 |
-| Create personal wiki page template and close related issues | Kağan | 05/03/2026 | 
+| Create personal wiki page template for closing related issues | Kağan | 05/03/2026 | 
 
 
