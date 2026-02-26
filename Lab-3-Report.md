@@ -24,42 +24,27 @@
 
 ### Ethem Erinç Cengiz – Kağan Can – Mehmet Can Gürbüz
 
-- Developed the scenario2: “Volunteer Users Help Offer” 
-
-- Defined the Doctor persona, including goals and pre-conditions. 
-
-- Structured and organized the “Availability and Help Assignment Requirements” section (1.2). 
-
-- Converted scenario outcomes into enumerated SRS-compliant functional requirements. 
-
-- Defined availability declaration, offline synchronization, and automatic assignment logic. 
-
-- Designed the main dashboard mock-up including:
-  - “I Am Available to Help” toggle
-  - Help status section
-  - Profile summary layout. 
-
-- Ensured alignment between scenario steps, mock-ups, and functional requirements. 
-
-- Reviewed and refined requirement consistency across the SRS document. 
+- Analyzed the help request lifecycle within an offline-first PWA architecture.
+- Modeled the complete request creation flow, including location provision, request form completion, validation, and submission behavior.
+- Structured offline handling logic by modeling local request storage and deferred synchronization mechanisms.
+- Designed synchronization behavior (“Sync Pending Requests when online”) and its interaction with automatic assignment logic.
+- Modeled automatic helper assignment based on need type, proximity, and availability as a system-driven process.
+- Defined notification behavior as a mandatory outcome of the assignment process using «include» relationships.
+- Integrated device-level and external actors (Device Location Service, Network Connectivity) into the system boundary to reflect real-world dependencies.
+- Modeled periodic background location updates and last-known-location usage for offline compatibility.
+- Structured resident-side and helper-side interactions separately (request tracking, availability management, skill updates).
+- Refined include/extend relationships to distinguish between mandatory flows (assignment, validation, notification) and conditional behaviors (location usage, cancellation).
+- Ensured alignment between offline-first design principles, automatic matching logic, and system-level requirements.
+- Participated in diagram review and structural refinement to maintain consistency with other scenarios.
 
 ### Rojhat Delibaş – Gülce Tahtasız
 
-- Developed the scenario3: “User Registration and Profile Setup.” 
-
-- Defined the user persona, including goals related to secure data storage and emergency visibility control. 
-
-- Structured the complete registration flow, including email verification and profile completion steps. 
-
-- Identified and formalized personal information, health information, and location requirements (1.1.2 – 1.1.5). 
-
-- Defined privacy configuration behavior, including emergency-only visibility of health data. 
-
-- Designed the mock-ups for:
-  - Sign-Up screen
-  - Profile information form
-  - Privacy settings configuration page 
-
-- Ensured alignment between scenario flow, SRS structure, and privacy/security requirements. 
-
-- Participated in peer review and requirement refinement discussions across all scenarios. 
+- Analyzed the predefined help request lifecycle scenario and formalized the interaction between Requester and Volunteer roles.
+- Modeled the end-to-end request handling process, including request creation, automatic matching, and assignment notification.
+- Structured system-driven processes (Auto Match & Assign, Assignment Notification) separately from user-initiated actions.
+- Designed conditional behavior for availability synchronization using «extend» to reflect online-dependent logic.
+- Modeled volunteer-side request management, including viewing assigned requests, accepting or rejecting assignments.
+- Defined status transition logic (In Progress / Resolved) and represented mandatory system updates using «include» relationships.
+- Ensured proper separation between user-triggered use cases and internal system processes in accordance with UML standards.
+- Refined use case relationships (include / extend) to accurately reflect mandatory vs. conditional behavior.
+- Participated in diagram review and consistency checks to align the flow with overall system requirements.
