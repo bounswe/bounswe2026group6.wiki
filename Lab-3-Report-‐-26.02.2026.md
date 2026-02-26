@@ -28,6 +28,8 @@ CMPE354.01 Rules :
 - Created the Use Case Diagram for this scenario.
 - Used «include» and «extend» relationships where necessary.
 - Modeled the interaction with the Email Service for verification.
+- Identified ambiguities in the scenario (mandatory vs. optional profile fields, privacy configuration timing, emergency-only visibility rules, and update permissions).
+- Documented design assumptions regarding connectivity requirements, minimum registration fields, optional live location sharing, and external email verification.
 - Participated in peer review and diagram improvements.
 
 ### Sub-group 2: Ethem Erinç Cengiz – Kağan Can – Mehmet Can Gürbüz
@@ -49,6 +51,8 @@ CMPE354.01 Rules :
 - Represented status updates (In Progress / Resolved).
 - Modeled availability declaration and synchronization.
 - Refined use case relationships to match the scenario logic.
+- Identified ambiguities in the scenario related to assignment notifications, volunteer interaction flow, and request lifecycle.
+- Documented corresponding design assumptions to clarify status transitions and interaction behavior.
 - Participated in peer review and diagram improvements.
 
 ---
