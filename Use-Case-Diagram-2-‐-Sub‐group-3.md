@@ -1,6 +1,7 @@
 # Use Case Diagram 2 - Sub-group 3
 
-![PHOTO-2026-02-26-14-22-51](https://github.com/user-attachments/assets/7127e7f4-4eb6-428e-b351-ed160186dea2)
+![WhatsApp Image 2026-02-26 at 17 37 20](https://github.com/user-attachments/assets/05b9b8cd-aa56-4765-b7c6-dd53d7fd36ba)
+
 
 ## Note on Ambiguities and Assumptions
 
