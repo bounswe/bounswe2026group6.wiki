@@ -35,7 +35,7 @@ The following ambiguities were identified in the scenario description. The diagr
 
 **Ambiguity:** The request state transitions were not formally described in detail.  
 
-**Assumption:** Accepting a request updates its status to “In Progress,” and completing the task updates it to “Resolved.” Rejecting a request results in a separate status update reflecting rejection.
+**Assumption:** Accepting a request updates its status to “Accepted.” Rejecting a request keeps the request in the “In Progress” state.
 
 ---
 
