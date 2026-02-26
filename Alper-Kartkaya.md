@@ -17,7 +17,7 @@ I'm an undergraduate computer engineering student at Bogazici University.
 ---
 
 ## 🫠 Fond
-- Books, coffee, OTB chess, le français, music, vibe coding, theatre, flâneurin'
+- Books, coffee, OTB chess, le français, music, theatre, vibe coding, flâneurin'
 
 ---
 
