@@ -38,7 +38,7 @@
 
 - [Use Case Diagram For Scenario 1](https://github.com/bounswe/bounswe2026group6/wiki/sc1)
 - [Use Case Diagram For Scenario 2](https://github.com/bounswe/bounswe2026group6/wiki/sc2)
-- [Use Case Diagram For Scenario 3](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-%E2%80%90-Scenerio-3)
+- [Use Case Diagram 3 ‐ [Sub‐group 1]](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-%E2%80%90-Scenerio-3)
 
 ## 📁 Project
 
