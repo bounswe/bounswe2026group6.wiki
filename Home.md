@@ -42,10 +42,17 @@ We are Computer Engineering students working on an offline-first disaster prepar
 
 - [[Requirements|https://github.com/bounswe/bounswe2026group6/wiki/Requirements]]
 
-### 🎦 Scenarios and Mock-ups
-* [[Scenario 1: Injured Neighbor|https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor]]
-* [[Scenario 2: Volunteer Users Help Offer|https://github.com/bounswe/bounswe2026group6/wiki/Scenerio-2:-Volunteer-Users-Help-Offer]]
-* [[Scenario 3: User Registration and Profile Setup|https://github.com/bounswe/bounswe2026group6/wiki/Scenario-3:-User-Registration-and-Profile-Setup]]
+## 🎦 Scenarios and Mock-ups
+- [[Scenario 1: Injured Neighbor|https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor]]
+- [[Scenario 2: Volunteer Users Help Offer|https://github.com/bounswe/bounswe2026group6/wiki/Scenerio-2:-Volunteer-Users-Help-Offer]]
+- [[Scenario 3: User Registration and Profile Setup|https://github.com/bounswe/bounswe2026group6/wiki/Scenario-3:-User-Registration-and-Profile-Setup]]
+
+## 📄 Use Case Diagrams
+
+- [Use Case Diagram For Scenario 1](https://github.com/bounswe/bounswe2026group6/wiki/sc1)
+- [Use Case Diagram For Scenario 2](https://github.com/bounswe/bounswe2026group6/wiki/sc2)
+- [Use Case Diagram For Scenario 3](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-%E2%80%90-Scenerio-3)
+
 
 
 
