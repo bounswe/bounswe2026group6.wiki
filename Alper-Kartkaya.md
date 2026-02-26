@@ -1,4 +1,4 @@
-## 🧾 About Me
+## 👤 About Me
 I'm an undergraduate computer engineering student at Bogazici University.
 
 ---
