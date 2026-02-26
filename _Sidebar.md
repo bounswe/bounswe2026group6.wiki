@@ -34,6 +34,12 @@
 - [Scenario 2: Volunteer Users Help Offer](https://github.com/bounswe/bounswe2026group6/wiki/Scenerio-2:-Volunteer-Users-Help-Offer)
 - [Scenario 3: User Registration and Profile Setup](https://github.com/bounswe/bounswe2026group6/wiki/Scenario-3:-User-Registration-and-Profile-Setup)
 
+## 🎦 Use Case Diagrams
+
+- [Use Case Diagram For Scenario 1]()
+- [Use Case Diagram For Scenario 2]()
+- [Use Case Diagram For Scenario 3]()
+
 
 ## 📁 Project
 
