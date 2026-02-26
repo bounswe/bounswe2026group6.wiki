@@ -36,10 +36,9 @@
 
 ## 📄 Use Case Diagrams
 
-- [Use Case Diagram For Scenario 1]()
+- [Use Case Diagram For Scenario 1](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor-use-case)
 - [Use Case Diagram For Scenario 2]()
 - [Use Case Diagram For Scenario 3]()
-
 
 ## 📁 Project
 
