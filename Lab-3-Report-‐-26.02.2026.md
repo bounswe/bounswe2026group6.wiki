@@ -20,7 +20,7 @@ CMPE354.01 Rules :
 - Every contribution must include a Markdown link to an Issue, Commit, or Pull Request: [Title/ID](URL).
 -->
 
-### Berat Sayın – Alper Kartkaya
+## Sub-group 1: Berat Sayın – Alper Kartkaya
 
 - Analyzed the predefined Account & Health Profile scenario and mapped it into structured system behavior.
 - Identified core functional components related to account creation, profile completion, health data entry, and privacy configuration.
@@ -30,7 +30,7 @@ CMPE354.01 Rules :
 - Ensured consistency between the scenario narrative and UML modeling.
 - Participated in diagram refinement and peer review discussions for alignment with overall system architecture.
 
-### Ethem Erinç Cengiz – Kağan Can – Mehmet Can Gürbüz
+## Sub-group 2: Ethem Erinç Cengiz – Kağan Can – Mehmet Can Gürbüz
 
 - Analyzed the help request lifecycle within an offline-first PWA architecture.
 - Modeled the complete request creation flow, including location provision, request form completion, validation, and submission behavior.
@@ -45,7 +45,7 @@ CMPE354.01 Rules :
 - Ensured alignment between offline-first design principles, automatic matching logic, and system-level requirements.
 - Participated in diagram review and structural refinement to maintain consistency with other scenarios.
 
-### Rojhat Delibaş – Gülce Tahtasız
+## Sub-group 3: Rojhat Delibaş – Gülce Tahtasız 
 
 - Analyzed the predefined help request lifecycle scenario and formalized the interaction between Requester and Volunteer roles.
 - Modeled the end-to-end request handling process, including request creation, automatic matching, and assignment notification.
