@@ -1,1 +1,2 @@
-<img width="897" height="662" alt="lab3" src="https://github.com/user-attachments/assets/82049671-ac34-4d80-8b79-ccea68dd8821" />
+
+<img width="878" height="662" alt="lab3 (1)" src="https://github.com/user-attachments/assets/f4a1fa75-c342-46aa-8d77-69bb6989397f" />
