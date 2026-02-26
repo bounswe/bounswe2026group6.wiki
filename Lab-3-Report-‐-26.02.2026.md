@@ -38,6 +38,8 @@ CMPE354.01 Rules :
 - Included external actors such as Device Location Service and Network.
 - Modeled automatic assignment and notification as system actions.
 - Revised include/extend relationships based on scenario assumptions.
+- Identified ambiguities in the scenario (offline handling, cancellation, location updates, status lifecycle, notification logic) and explicitly documented corresponding design assumptions.
+- Defined assumptions regarding cancellation flow, periodic location updates, automatic notifications, and internal status transitions.
 - Participated in peer review and diagram improvements.
 
 ### Sub-group 3: Rojhat Delibaş – Gülce Tahtasız 
