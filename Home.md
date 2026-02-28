@@ -48,7 +48,7 @@ We are Computer Engineering students working on an offline-first disaster prepar
 - [Scenario 3: User Registration and Profile Setup](https://github.com/bounswe/bounswe2026group6/wiki/Scenario-3:-User-Registration-and-Profile-Setup)
 
 ## 📄 Use Case Diagrams
-
+- [Use Case Diagram (Final)](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-(Final))
 - [Use Case Diagram for Scenerio 1 ‐ Sub‐group 2](https://github.com/bounswe/bounswe2026group6/wiki/Scenario-1-Use-Case-Diagram)
 - [Use Case Diagram for Scenerio 2 ‐ Sub‐group 3](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-2-%E2%80%90-Sub%E2%80%90group-3)
 - [Use Case Diagram for Scenerio 3 ‐ Sub‐group 1](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-3-%E2%80%90-Sub%E2%80%90group-1)
