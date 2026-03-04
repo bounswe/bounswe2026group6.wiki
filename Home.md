@@ -55,5 +55,5 @@ We are Computer Engineering students working on an offline-first disaster prepar
 
 ## 📄 Class Diagram
 
-- [Class Diagram (Final)](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
+- [Class Diagram](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
 ---
