@@ -16,16 +16,26 @@ CMPE354.01 Rules :
 -->
 
 Kagan Can
-- _No specific contributions for this lab._
+- Modeled the online “Declare Availability” flow.
+- Added backend sync, request evaluation**, and auto-assignment steps.
+- Included the assignment/standby outcomes and notification delivery to the volunteer.
+- Added the sequence diagram showing online availability declaration. [#51](https://github.com/bounswe/bounswe2026group6/issues/51)
+
 
 Ethem Erinç Cengiz
-- _No specific contributions for this lab._
+- Modeled view assigned request (limited info) with the required precondition.
+- Added the cancel flow and backend re-evaluation + re-assignment.
+- Included the mark request resolved path and status update confirmation.
+- Added the sequence diagram "View Assigned Request, Cancel & Re-evaluation". [#49](https://github.com/bounswe/bounswe2026group6/issues/49)
 
 Rojhat Delibaş
 * Designed the Sign Up and Email Verification sequence diagram, illustrating the interaction between the user, system, and email service during the registration process, and ensuring consistency with the system’s authentication and user management components. [#52](https://github.com/bounswe/bounswe2026group6/issues/52)
 
 Mehmet Can Gürbüz
-- _No specific contributions for this lab._
+- Modeled offline-first availability declaration.
+- Added local storage of availability and sync when connectivity is restored.
+- Included evaluation, auto-assignment, and the notification** sent after reconnection.
+- Added the sequence diagram showing offline local storage of availability. [#50](https://github.com/bounswe/bounswe2026group6/issues/50)
 
 Alper Kartkaya
 - _No specific contributions for this lab._
