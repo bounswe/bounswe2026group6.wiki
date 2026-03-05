@@ -46,7 +46,7 @@ Alper Kartkaya
 - _No specific contributions for this lab._
 
 Berat Sayın
-- _No specific contributions for this lab._
+- Created a sequence diagram for the injured neighbor scenario covering the sequence from the sync is restored until the request is resolved. [#54](https://github.com/bounswe/bounswe2026group6/issues/54)
 
 Gülce Tahtasız
 - Modeled the Complete Profile Setup sequence diagram for the account and health profile flow.
