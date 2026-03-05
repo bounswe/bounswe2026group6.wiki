@@ -55,6 +55,9 @@ We are Computer Engineering students working on an offline-first disaster prepar
 - [Use Case Diagram for Scenerio 3 ‐ Sub‐group 1](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-3-%E2%80%90-Sub%E2%80%90group-1)
 
 ## 📄 Class Diagram
-
 - [Class Diagram](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
+
+## Sequence Diagrams
+- [Sequence Diagram - Alper Kartkaya](https://github.com/bounswe/bounswe2026group6/wiki/sequence-diagram-alper-kartkaya)
+
 ---
