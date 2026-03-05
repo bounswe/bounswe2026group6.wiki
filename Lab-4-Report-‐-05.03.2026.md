@@ -29,10 +29,11 @@ Ethem Erinç Cengiz
 - Added the sequence diagram "View Assigned Request, Cancel & Re-evaluation". [#49](https://github.com/bounswe/bounswe2026group6/issues/49)
 
 Rojhat Delibaş
--Modeled the Sign Up and Email Verification flow.
--Added the email verification request and verification link validation steps.
--Included the account activation process after successful email verification.
--Added the sequence diagram showing the Sign Up & Email Verification process. [#52](https://github.com/bounswe/bounswe2026group6/issues/52)
+
+- Modeled the Sign Up and Email Verification flow.
+- Added the email verification request and verification link validation steps.
+- Included the account activation process after successful email verification.
+- Added the sequence diagram showing the Sign Up & Email Verification process. [#52](https://github.com/bounswe/bounswe2026group6/issues/52)
 
 Mehmet Can Gürbüz
 - Modeled offline-first availability declaration.
