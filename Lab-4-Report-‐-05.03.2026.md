@@ -53,7 +53,7 @@ Gülce Tahtasız
 - Ensured that all interactions correspond to the defined classes (UserProfile, HealthInfo, PhysicalInfo, LocationProfile, PrivacySettings) and remain consistent with the class diagram.
 - Clarified the sequence of profile data entry and privacy configuration during the profile setup process.
 - Added the sequence diagram “Complete Profile Setup”. [#53](https://github.com/bounswe/bounswe2026group6/issues/53)
-
+    
 ---
 
 **Date:** 05/03/2026
