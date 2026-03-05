@@ -37,6 +37,7 @@ Mehmet Can Gürbüz
 - Included evaluation, auto-assignment, and the notification** sent after reconnection.
 - Added the sequence diagram showing offline local storage of availability. [#50](https://github.com/bounswe/bounswe2026group6/issues/50)
 
+
 Alper Kartkaya
 - _No specific contributions for this lab._
 
