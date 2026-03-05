@@ -48,7 +48,7 @@
 - [Class Diagram](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
 
 ## Sequence Diagrams
-- [Sequence Diagram - Alper Kartkaya](https://github.com/bounswe/bounswe2026group6/wiki/sequence-diagram-alper-kartkaya)
+- [Sequence Diagram - Alper Kartkaya](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Use-Case-of-Scenerio-1-%E2%80%90-Alper-Kartkaya)
 - [Sequence Diagram - Kağan Can](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-Declare-Availability-&-Auto%E2%80%90Assignment-(Online))
 - [Sequence Diagram - Mehmet Can Gürbüz](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-Offline-Availability-Declaration-&-Sync)
 - [Sequence Diagram - Ethem Erinç Cengiz](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-View-Assigned-Request,-Cancel-&-Re%E2%80%90evaluation)
