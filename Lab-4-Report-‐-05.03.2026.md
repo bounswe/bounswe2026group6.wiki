@@ -22,7 +22,7 @@ Ethem Erinç Cengiz
 - _No specific contributions for this lab._
 
 Rojhat Delibaş
-- _No specific contributions for this lab._
+• Designed the Sign Up and Email Verification sequence diagram, illustrating the interaction between the user, system, and email service during the registration process, and ensuring consistency with the system’s authentication and user management components. [#52](https://github.com/bounswe/bounswe2026group6/issues/52)
 
 Mehmet Can Gürbüz
 - _No specific contributions for this lab._
