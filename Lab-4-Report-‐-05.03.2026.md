@@ -43,7 +43,8 @@ Mehmet Can Gürbüz
 
 
 Alper Kartkaya
-- _No specific contributions for this lab._
+- Created a sequence diagram illustrating the flow user encounters when requesting help offline. [#48](https://github.com/bounswe/bounswe2026group6/issues/48)
+- Designed the diagram in a way that it fully complies with the scenerio we previously worked on. [#26](https://github.com/bounswe/bounswe2026group6/issues/26)
 
 Berat Sayın
 - Created a sequence diagram for the injured neighbor scenario covering the sequence from the sync is restored until the request is resolved. [#54](https://github.com/bounswe/bounswe2026group6/issues/54)
