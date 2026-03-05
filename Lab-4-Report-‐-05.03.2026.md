@@ -34,8 +34,7 @@ Berat Sayın
 - _No specific contributions for this lab._
 
 Gülce Tahtasız
-- _No specific contributions for this lab._
-
+* Designed the Complete Profile Setup sequence diagram, ensuring that all interactions align with the defined classes (UserProfile, HealthInfo, PhysicalInfo, LocationProfile, and PrivacySettings) and maintain UML consistency with the class diagram. [#53](https://github.com/bounswe/bounswe2026group6/issues/53)
 
 ---
 
