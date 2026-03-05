@@ -48,7 +48,7 @@
 - [Class Diagram](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
 
 ## Sequence Diagrams
-- [Sequence Diagram](https://github.com/bounswe/bounswe2026group6/wiki/sequence-diagram-alper-kartkaya)
+- [Sequence Diagram - Alper Kartkaya](https://github.com/bounswe/bounswe2026group6/wiki/sequence-diagram-alper-kartkaya)
 
 ## 📁 Project
 
