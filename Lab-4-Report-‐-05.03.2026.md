@@ -17,7 +17,7 @@ CMPE354.01 Rules :
 
 Kagan Can
 - Modeled the online “Declare Availability” flow.
-- Added backend sync, request evaluation**, and auto-assignment steps.
+- Added backend sync, request evaluation, and auto-assignment steps.
 - Included the assignment/standby outcomes and notification delivery to the volunteer.
 - Added the sequence diagram showing online availability declaration. [#51](https://github.com/bounswe/bounswe2026group6/issues/51)
 
