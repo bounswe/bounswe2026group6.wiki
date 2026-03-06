@@ -5,8 +5,8 @@
 ### 1.1.1 User Expertise and Resources
 
 - **1.1.1.1** Users shall be able to specify their profession or area of expertise.
-- **1.1.1.2** Users shall be able to list expertise fields they possess.
-- **1.1.1.3** Users shall be able to list resources they can offer.
+- **1.1.1.2** Users shall be able to declare the areas in which they have knowledge, training, or expertise.
+- **1.1.1.3** Users shall be able to specify the resources or supplies they are willing to provide.
 - **1.1.1.4** The system shall support verification of user-provided professional or expertise information.
 - **1.1.1.5** Users shall be able to update their listed expertise fields and offered resources after registration.
 - **1.1.1.6** The system shall distinguish verified expertise information from unverified user-provided expertise information.
@@ -50,8 +50,8 @@
 
 ### 1.1.7 Reporting and Notifications
 
-- **1.1.7.1** The system shall allow users to report inappropriate or harmful users or content.
-- **1.1.7.2** Users shall receive notifications based on their proximity and relevance when emergency events or assignments occur.
+- **1.1.7.1** The system shall provide a mechanism for users to flag harmful, abusive, or inappropriate content or behavior.
+- **1.1.7.2** The system shall notify users about relevant emergencies or assignments by considering factors such as proximity and contextual relevance.
 
 ---
 
@@ -88,15 +88,15 @@
 
 ### 1.2.4 Help Request Details and Interaction
 
-- **1.2.4.1** Users shall be able to view help request details including description and urgency level.
-- **1.2.4.2** Users shall be able to view the location of a help request on a map.
-- **1.2.4.3** Users shall be able to create an offer of help by specifying category, skill or resource, description, and availability.
+- **1.2.4.1** Users shall be able to access the essential details of a help request, including its description and urgency level.
+- **1.2.4.2** The system shall present the geographic location of a help request through a map-based view.
+- **1.2.4.3** Users shall be able to submit an offer to help by indicating the relevant category, skill or resource, a short description, and their availability.
 - **1.2.4.4** Users shall be able to view the assigned helper information for their matched help requests.
 - **1.2.4.5** Users shall be able to view their own submitted help requests and track their current status.
 
 ### 1.2.5 Communication Between Matched Users
 
-- **1.2.5.1** The system shall provide a messaging or contact mechanism between matched users, namely the requester and the assigned helper.
+- **1.2.5.1** The system shall enable direct communication or contact between a requester and the helper assigned to that request.
 - **1.2.5.2** The system shall restrict communication or contact access so that it is available only between matched users.
 
 ---
@@ -142,33 +142,33 @@
 
 ## 2.2 Availability and Resilience
 
-- **2.2.1** The system shall operate in a degraded mode when connectivity is unavailable, preserving access to cached critical data.
-- **2.2.2** The system shall tolerate intermittent connectivity without data loss, retrying synchronization using exponential backoff.
-- **2.2.3** The system shall recover gracefully from crashes, restoring the last consistent state upon next launch.
-- **2.2.4** The system shall prevent permanent data loss caused by temporary network failures.
+- **2.2.1** When network access is unavailable, the system shall continue operating in a limited but usable mode by relying on cached critical information.
+- **2.2.2** The system shall handle unstable connectivity without losing user data and shall retry failed synchronization attempts using an exponential backoff strategy.
+- **2.2.3** Following an application failure or crash, the system shall restore the most recent consistent state when reopened.
+- **2.2.4** Temporary communication failures shall not result in irreversible loss of critical data.
 
 ## 2.3 Offline-First and Data Integrity
 
-- **2.3.1** The system shall store offline changes locally and synchronize them automatically when connectivity returns.
-- **2.3.2** The system shall implement deterministic conflict resolution using timestamps, versioning, or a defined merge strategy.
-- **2.3.3** The system shall maintain consistency between local device storage and backend data.
+- **2.3.1** The system shall keep user changes in local storage while offline and synchronize them automatically once connectivity is re-established.
+- **2.3.2** The system shall resolve synchronization conflicts through a predefined and deterministic strategy such as timestamps, version comparison, or merge rules.
+- **2.3.3** The system shall preserve consistency between locally stored information and server-side data after synchronization.
 
 ## 2.4 Security and Privacy
 
-- **2.4.1** The system shall use TLS encryption for all network communications.
-- **2.4.2** The system shall enforce role-based access control for administrative operations.
-- **2.4.3** The system shall minimize personal data collection where possible.
+- **2.4.1** All data exchanged between clients and backend services shall be protected through encrypted network communication.
+- **2.4.2** The system shall restrict administrative capabilities through role-based authorization controls.
+- **2.4.3** The system shall avoid collecting unnecessary personal information whenever a less intrusive alternative is sufficient.
 - **2.4.4** The system shall protect sensitive local data on the mobile device using platform-supported secure storage mechanisms where applicable.
 
 ## 2.5 Usability and Accessibility
 
-- **2.5.1** The system shall provide clear offline indicators and visible synchronization status to users.
+- **2.5.1** The user interface shall clearly indicate offline operation and current synchronization state.
 
 ## 2.6 Reliability of Critical Features
 
-- **2.6.1** The system shall timestamp all emergency events using a consistent time source and handle possible clock drift during offline use.
+- **2.6.1** The system shall record emergency-related events using a consistent timestamping approach and account for possible clock differences during offline usage.
 
 ## 2.7 Compatibility and Portability
 
-- **2.7.1** The system shall support low-end mobile devices without loss of core functionality.
-- **2.7.2** The system shall operate under constrained network conditions, including high latency and packet loss, without breaking critical flows.
+- **2.7.1** Core features of the system shall remain usable on lower-end mobile devices.
+- **2.7.2** The system shall continue supporting critical user flows under poor network conditions such as high latency or packet loss.
