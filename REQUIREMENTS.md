@@ -19,7 +19,7 @@
 - **1.1.2.4** Users shall be able to provide their phone number during registration.
 - **1.1.2.5** Users shall be required to accept the terms and conditions during registration.
 
-### 1.1.3 Personal Information
+### 1.1.3 Physical Information
 
 - **1.1.3.1** Users shall be able to enter their height and weight during registration.
 - **1.1.3.2** Users shall be able to provide their date of birth.
@@ -31,8 +31,9 @@
 - **1.1.4.1** Users shall be able to enter their medical history during registration.
 - **1.1.4.2** Users shall be able to specify chronic diseases (if any).
 - **1.1.4.3** Users shall be able to specify allergies (if any).
-- **1.1.4.4** Users shall be able to update their health information at any time.
-- **1.1.4.5** Users shall be able to choose whether their health information is visible to other users or remains private.
+- **1.1.4.4** Users shall be able to enter their medications (if any).
+- **1.1.4.5** Users shall be able to enter their blood type.
+- **1.1.4.6** Users shall be able to update their health information at any time.
 
 ### 1.1.5 Location Information
 
@@ -47,6 +48,7 @@
 - **1.1.6.3** The system shall encrypt sensitive user information.
 - **1.1.6.4** Users shall be able to delete their account and associated personal data.
 - **1.1.6.5** Users shall be able to choose whether their precise location, approximate location, or no location information is visible to other users.
+- **1.1.6.6** Users shall be able to choose whether their health information is visible to other users or remains private.
 
 ### 1.1.7 Reporting and Notifications
 
@@ -59,8 +61,8 @@
 
 ### 1.2.1 Availability Management
 
-- **1.2.1.1** Users shall be able to declare their availability to provide help by activating an “Available to Help” status.
-- **1.2.1.2** Users shall be able to deactivate their availability status at any time.
+- **1.2.1.1**  Volunteer users shall be able to declare their availability to provide help by activating an “Available to Help” status.
+- **1.2.1.2** Volunteer users shall be able to deactivate their availability status at any time.
 
 ### 1.2.2 Offline Support and Synchronization
 
