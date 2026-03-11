@@ -1,1 +1,1 @@
-![class_diagram](https://github.com/user-attachments/assets/c7b5db08-e726-4134-9057-8ac84db39f98)
+<img width="1666" height="715" alt="Screenshot 2026-03-11 at 20 13 42" src="https://github.com/user-attachments/assets/1cd0055d-04b6-43b9-90a7-ab7671b9caa1" />
