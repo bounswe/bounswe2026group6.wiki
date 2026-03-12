@@ -1,41 +1,70 @@
 # Lab 5 Report
 
+## Stub App Completion
+
+All team members successfully completed their individual tasks for the stub application.
+
+## Planning Situation
+
+At this stage of the project, the team has started organizing the development workflow and defining the initial structure of the application.
+
+## Conventions
+
+The team agreed on the following development conventions:
+
+Commit Naming:
+- feat: new feature
+- fix: bug fix
+- docs: documentation changes
+- chore: maintenance tasks
+
+Branch Naming:
+- feature/<feature-name>
+- bugfix/<issue-name>
+
+Merge Policy:
+- tests pass
+- documentation updated
+- builds succeed
+
+## Team Structure and Roles
+
+The team selected Option A: Specialized Sub-Teams**. 
+The detailed assignment of members to Frontend, Backend, and DevOps teams has not been finalized yet and will be decided in upcoming meetings.
+
+## Implementation Plan
+
+Implementation Plan (MVP + Final Milestone): [Implementation Plan](https://github.com/bounswe/bounswe2026group6/wiki/Implementation-Plan)
+
 ## Individual Contributions
 
-<!--
-(this part is an HTML comment,
-It’s only there as a note for you while editing.)
-CMPE354.01 Rules :
-- List only attendees (exclude absent members).
-- If present but inactive: write "No specific contributions for this lab."
-- List members in alphabetical order by surname.
-- Maximum 5 bullet points per person.
-- Be brief and explanatory; do not write paragraphs.
-- Use action-oriented language (e.g., Fixed, Documented, Implemented).
-- Every contribution must include a Markdown link to an Issue, Commit, or Pull Request: [Title/ID](URL).
--->
-
 Kagan Can
-- _No specific contributions for this lab._
+- Implemented Button 4 functionality using a public JSON API.
+- Integrated the API call into the stub application interface.
 
 Ethem Erinç Cengiz
-- _No specific contributions for this lab._
+- Implemented Button 5 functionality using a Random Joke public API.
+- Integrated the API response display within the stub application.
 
 Rojhat Delibaş
-- _No specific contributions for this lab._
+- Implemented Button 1 functionality using a public API.
+- Connected the API call to the stub application button handler.
 
 Mehmet Can Gürbüz
-- _No specific contributions for this lab._
+- Implemented Button 3 functionality using the Open-Meteo Weather API.
+- Displayed weather information retrieved from the API.
 
 Alper Kartkaya
-- _No specific contributions for this lab._
+- Implemented Button 7 functionality using a Random Joke API.
+- Created and configured the Dockerfile for the stub application container.
 
 Berat Sayın
-- _No specific contributions for this lab._
+- Implemented Button 6 functionality using a Random Advice API.
+- Integrated the API response into the stub application button.
 
 Gülce Tahtasız
-- _No specific contributions for this lab._
-
+- Implemented Button 2 functionality using the Random Advice API.
+- Added API fetch logic and displayed the returned advice in the interface.
 
 ---
 
