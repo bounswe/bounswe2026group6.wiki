@@ -31,6 +31,7 @@
 - [Lab 2 Report (19/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/19-02-2026-%E2%80%90-Lab02-Report)
 - [Lab 3 Report (26/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-3-Report-%E2%80%90-26.02.2026)
 - [Lab 4 Report (05/03/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-4-Report-%E2%80%90-05.03.2026)
+- [Lab 5 Report (05/03/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-5-Report-%E2%80%90-12.03.2026)
 
 
 ## 🎦 Scenarios and Mock-ups
