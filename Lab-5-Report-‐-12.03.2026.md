@@ -30,7 +30,13 @@ Merge Policy:
 ## Team Structure and Roles
 
 The team selected Option A: Specialized Sub-Teams**. 
-The detailed assignment of members to Frontend, Backend, and DevOps teams has not been finalized yet and will be decided in upcoming meetings.
+devops/frontend - Kağan Can
+devops/backend - Mehmet Can Gürbüz
+frontend - Gülce Tahtasız
+frontend - Ethem Erinç Cengiz
+backend - Rojhat Delibaş
+backend - Alper Kartkaya
+backend - Berat Sayın
 
 ## Implementation Plan
 
