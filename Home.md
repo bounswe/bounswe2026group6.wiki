@@ -47,6 +47,8 @@ We are Computer Engineering students working on an offline-first disaster prepar
 
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group6/wiki/Elicitation-Questions-%E2%80%90-Neighborhood-Emergency-Preparedness-Hub)
 - [Requirements](https://github.com/bounswe/bounswe2026group6/wiki/Requirements)
+- [[Implementation Plan|https://github.com/bounswe/bounswe2026group6/wiki/Implementation-Plan]]
+
 
 ## 🎦 Scenarios and Mock-ups
 - [Scenario 1: Injured Neighbor](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor)
@@ -62,14 +64,13 @@ We are Computer Engineering students working on an offline-first disaster prepar
 ## 📄 Class Diagram
 - [Class Diagram](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
 
-## Sequence Diagrams
+## 📄 Sequence Diagrams
 - [Sequence Diagram - Alper Kartkaya](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Use-Case-of-Scenerio-1-%E2%80%90-Alper-Kartkaya)
 - [Sequence Diagram - Kağan Can](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-Declare-Availability-&-Auto%E2%80%90Assignment-(Online))
 - [Sequence Diagram - Mehmet Can Gürbüz](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-Offline-Availability-Declaration-&-Sync)
 - [Sequence Diagram - Ethem Erinç Cengiz](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-View-Assigned-Request,-Cancel-&-Re%E2%80%90evaluation)
 - [Sequence Diagram - Berat Sayın](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-the-Use%E2%80%90Case-of-Scenario-1-(From-sync-is-restored-until-the-request-is-resolved))
 - [Sequence Diagram - Gülce Tahtasız](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-3-%E2%80%90-Complete-Profile-Setup)
-
 
 
 ---
