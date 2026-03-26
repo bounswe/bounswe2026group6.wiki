@@ -31,7 +31,7 @@ Alper Kartkaya
 - _No specific contributions for this lab._
 
 Berat Sayın
-- _No specific contributions for this lab._
+- Split his backend sub-issue [#90](https://github.com/bounswe/bounswe2026group6/issues/90) into some more sub-issues [#113](https://github.com/bounswe/bounswe2026group6/issues/113), [#114](https://github.com/bounswe/bounswe2026group6/issues/114), [#116](https://github.com/bounswe/bounswe2026group6/issues/116), [#118](https://github.com/bounswe/bounswe2026group6/issues/118) and [#119](https://github.com/bounswe/bounswe2026group6/issues/119)
 
 Gülce Tahtasız
 - _No specific contributions for this lab._
