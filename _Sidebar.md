@@ -70,7 +70,7 @@
 
 
 ## Test Plan & Coverage
-- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-and-Coverage)
+- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-&-Coverage)
 
 
 
