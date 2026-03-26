@@ -19,7 +19,10 @@ CMPE354.01 Rules :
 -->
 
 Kagan Can
-- _No specific contributions for this lab._
+- Contributed to defining the test plan for the project
+- Helped design the testing strategy, including API testing, integration testing, and use of mock data
+- Participated in determining test coverage based on user acceptance criteria
+- Identified key user scenarios that the MVP must support to be considered successful
 
 Ethem Erinç Cengiz
 - _No specific contributions for this lab._
