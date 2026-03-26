@@ -31,7 +31,8 @@ Alper Kartkaya
 - _No specific contributions for this lab._
 
 Berat Sayın
-- Split his backend sub-issue [#90](https://github.com/bounswe/bounswe2026group6/issues/90) into some more sub-issues [#113](https://github.com/bounswe/bounswe2026group6/issues/113), [#114](https://github.com/bounswe/bounswe2026group6/issues/114), [#116](https://github.com/bounswe/bounswe2026group6/issues/116), [#118](https://github.com/bounswe/bounswe2026group6/issues/118) and [#119](https://github.com/bounswe/bounswe2026group6/issues/119)
+- Split the backend sub-issue [#90](https://github.com/bounswe/bounswe2026group6/issues/90) into the detailed distinct sub-issues [#113](https://github.com/bounswe/bounswe2026group6/issues/113), [#114](https://github.com/bounswe/bounswe2026group6/issues/114), [#116](https://github.com/bounswe/bounswe2026group6/issues/116), [#118](https://github.com/bounswe/bounswe2026group6/issues/118) and [#119](https://github.com/bounswe/bounswe2026group6/issues/119).
+- Added the created sub-issues to the project roadmap with the end dates.
 
 Gülce Tahtasız
 - _No specific contributions for this lab._
