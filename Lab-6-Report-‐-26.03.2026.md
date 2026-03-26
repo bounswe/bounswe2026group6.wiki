@@ -26,7 +26,9 @@ Kagan Can
 - Reviewed and organized issues within the project roadmap to ensure proper planning and tracking
 
 Ethem Erinç Cengiz
-- _No specific contributions for this lab._
+- Split the frontend sub-issue [#83](https://github.com/bounswe/bounswe2026group6/issues/83), and [#85](https://github.com/bounswe/bounswe2026group6/issues/85)
+- Added the created sub-issues to the project roadmap with the end dates.
+
 
 Rojhat Delibaş
 - Created Post-MVP feature issues [#122](https://github.com/bounswe/bounswe2026group6/issues/122), [#124](https://github.com/bounswe/bounswe2026group6/issues/124), [#128](https://github.com/bounswe/bounswe2026group6/issues/128), [#131](https://github.com/bounswe/bounswe2026group6/issues/131), [#138](https://github.com/bounswe/bounswe2026group6/issues/138) to extend the system beyond MVP
@@ -52,9 +54,7 @@ Berat Sayın
 - Created MVP backend issues [#140](https://github.com/bounswe/bounswe2026group6/issues/140) and [#142](https://github.com/bounswe/bounswe2026group6/issues/142).
 
 Gülce Tahtasız
-- _No specific contributions for this lab._
-
-
+- Split the frontend sub-issue [#84](https://github.com/bounswe/bounswe2026group6/issues/84), and [#85](https://github.com/bounswe/bounswe2026group6/issues/85)
 ---
 
 **Date:** 26/03/2026  
