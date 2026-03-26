@@ -45,6 +45,7 @@ Alper Kartkaya
 Berat Sayın
 - Split the backend sub-issue [#90](https://github.com/bounswe/bounswe2026group6/issues/90) into the detailed distinct sub-issues [#113](https://github.com/bounswe/bounswe2026group6/issues/113), [#114](https://github.com/bounswe/bounswe2026group6/issues/114), [#116](https://github.com/bounswe/bounswe2026group6/issues/116), [#118](https://github.com/bounswe/bounswe2026group6/issues/118) and [#119](https://github.com/bounswe/bounswe2026group6/issues/119).
 - Added the created sub-issues to the project roadmap with the end dates.
+- Created MVP backend issues [#140](https://github.com/bounswe/bounswe2026group6/issues/140) and [#142](https://github.com/bounswe/bounswe2026group6/issues/142).
 
 Gülce Tahtasız
 - _No specific contributions for this lab._
