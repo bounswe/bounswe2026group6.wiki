@@ -32,7 +32,7 @@ Mehmet Can Gürbüz
 - _No specific contributions for this lab._
 
 Alper Kartkaya
-- _No specific contributions for this lab._
+- - Splitted his backend sub-issue [#89](https://github.com/bounswe/bounswe2026group6/issues/89) into some more sub-issues [#133](https://github.com/bounswe/bounswe2026group6/issues/133), [#135](https://github.com/bounswe/bounswe2026group6/issues/135), [#136](https://github.com/bounswe/bounswe2026group6/issues/136) and [#137](https://github.com/bounswe/bounswe2026group6/issues/137).
 
 Berat Sayın
 - Split the backend sub-issue [#90](https://github.com/bounswe/bounswe2026group6/issues/90) into the detailed distinct sub-issues [#113](https://github.com/bounswe/bounswe2026group6/issues/113), [#114](https://github.com/bounswe/bounswe2026group6/issues/114), [#116](https://github.com/bounswe/bounswe2026group6/issues/116), [#118](https://github.com/bounswe/bounswe2026group6/issues/118) and [#119](https://github.com/bounswe/bounswe2026group6/issues/119).
