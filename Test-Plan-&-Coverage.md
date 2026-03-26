@@ -74,7 +74,7 @@ API tests will verify:
 - proper error responses
 - consistency of backend state after requests
 
-## 4. End-to-End Testing
+### 4. End-to-End Testing
 
 End-to-end testing will verify complete workflows across the system, including frontend, backend, and final user-visible outcomes.
 
