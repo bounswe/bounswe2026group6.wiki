@@ -44,6 +44,7 @@ Mehmet Can Gürbüz
 Alper Kartkaya
 - Splitted his backend sub-issue [#89](https://github.com/bounswe/bounswe2026group6/issues/89) into some more sub-issues [#133](https://github.com/bounswe/bounswe2026group6/issues/133), [#135](https://github.com/bounswe/bounswe2026group6/issues/135), [#136](https://github.com/bounswe/bounswe2026group6/issues/136) and [#137](https://github.com/bounswe/bounswe2026group6/issues/137).
 - Added the issues above to the [roadmap](https://github.com/orgs/bounswe/projects/159/views/1) in the projects page.
+- Helped organize the testing strategy creating the related issue [#149](https://github.com/bounswe/bounswe2026group6/issues/149).
 
 Berat Sayın
 - Split the backend sub-issue [#90](https://github.com/bounswe/bounswe2026group6/issues/90) into the detailed distinct sub-issues [#113](https://github.com/bounswe/bounswe2026group6/issues/113), [#114](https://github.com/bounswe/bounswe2026group6/issues/114), [#116](https://github.com/bounswe/bounswe2026group6/issues/116), [#118](https://github.com/bounswe/bounswe2026group6/issues/118) and [#119](https://github.com/bounswe/bounswe2026group6/issues/119).
