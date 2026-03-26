@@ -32,7 +32,10 @@ Rojhat Delibaş
 - Added these issues to the project plan and roadmap
 
 Mehmet Can Gürbüz
-- _No specific contributions for this lab._
+- Contributed to defining the overall test plan and structure
+- Assisted in specifying testing strategies such as unit testing, integration testing, and API testing
+- Helped define acceptance criteria from a user perspective
+- Contributed to identifying critical use cases and scenarios for MVP validation
 
 Alper Kartkaya
 - Splitted his backend sub-issue [#89](https://github.com/bounswe/bounswe2026group6/issues/89) into some more sub-issues [#133](https://github.com/bounswe/bounswe2026group6/issues/133), [#135](https://github.com/bounswe/bounswe2026group6/issues/135), [#136](https://github.com/bounswe/bounswe2026group6/issues/136) and [#137](https://github.com/bounswe/bounswe2026group6/issues/137).
