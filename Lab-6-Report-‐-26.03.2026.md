@@ -31,6 +31,8 @@ Ethem Erinç Cengiz
 Rojhat Delibaş
 - Created Post-MVP feature issues [#122](https://github.com/bounswe/bounswe2026group6/issues/122), [#124](https://github.com/bounswe/bounswe2026group6/issues/124), [#128](https://github.com/bounswe/bounswe2026group6/issues/128), [#131](https://github.com/bounswe/bounswe2026group6/issues/131), [#138](https://github.com/bounswe/bounswe2026group6/issues/138) to extend the system beyond MVP
 - Added these issues to the project plan and roadmap
+- Finalized the Lab 6 report by organizing and completing all required sections [#112](https://github.com/bounswe/bounswe2026group6/issues/112)
+
 
 Mehmet Can Gürbüz
 - Contributed to defining the overall test plan and structure [#117](https://github.com/bounswe/bounswe2026group6/issues/117)
