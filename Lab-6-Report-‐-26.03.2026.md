@@ -23,6 +23,7 @@ Kagan Can
 - Helped design the testing strategy, including API testing, integration testing, and use of mock data
 - Participated in determining test coverage based on user acceptance criteria
 - Identified key user scenarios that the MVP must support to be considered successful
+- Reviewed and organized issues within the project roadmap to ensure proper planning and tracking
 
 Ethem Erinç Cengiz
 - _No specific contributions for this lab._
@@ -36,6 +37,7 @@ Mehmet Can Gürbüz
 - Assisted in specifying testing strategies such as unit testing, integration testing, and API testing
 - Helped define acceptance criteria from a user perspective
 - Contributed to identifying critical use cases and scenarios for MVP validation
+- Reviewed and refined the placement of issues in the project roadmap
 
 Alper Kartkaya
 - Splitted his backend sub-issue [#89](https://github.com/bounswe/bounswe2026group6/issues/89) into some more sub-issues [#133](https://github.com/bounswe/bounswe2026group6/issues/133), [#135](https://github.com/bounswe/bounswe2026group6/issues/135), [#136](https://github.com/bounswe/bounswe2026group6/issues/136) and [#137](https://github.com/bounswe/bounswe2026group6/issues/137).
