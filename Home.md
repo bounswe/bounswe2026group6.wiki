@@ -73,5 +73,8 @@ We are Computer Engineering students working on an offline-first disaster prepar
 - [Sequence Diagram - Berat Sayın](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-the-Use%E2%80%90Case-of-Scenario-1-(From-sync-is-restored-until-the-request-is-resolved))
 - [Sequence Diagram - Gülce Tahtasız](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-3-%E2%80%90-Complete-Profile-Setup)
 
+## Test Plan & Coverage
+- [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-and-Coverage)
+
 
 ---
