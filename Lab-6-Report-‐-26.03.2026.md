@@ -1,5 +1,8 @@
 # Lab 6 Report
 
+## Test Plan & Coverage
+https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-&-Coverage
+
 ## Individual Contributions
 
 <!--
