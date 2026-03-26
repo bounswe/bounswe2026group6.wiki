@@ -19,7 +19,7 @@ CMPE354.01 Rules :
 -->
 
 Kagan Can
-- Contributed to defining the test plan for the project
+- Contributed to defining the test plan for the project [#117](https://github.com/bounswe/bounswe2026group6/issues/117)
 - Helped design the testing strategy, including API testing, integration testing, and use of mock data
 - Participated in determining test coverage based on user acceptance criteria
 - Identified key user scenarios that the MVP must support to be considered successful
@@ -33,7 +33,7 @@ Rojhat Delibaş
 - Added these issues to the project plan and roadmap
 
 Mehmet Can Gürbüz
-- Contributed to defining the overall test plan and structure
+- Contributed to defining the overall test plan and structure [#117](https://github.com/bounswe/bounswe2026group6/issues/117)
 - Assisted in specifying testing strategies such as unit testing, integration testing, and API testing
 - Helped define acceptance criteria from a user perspective
 - Contributed to identifying critical use cases and scenarios for MVP validation
