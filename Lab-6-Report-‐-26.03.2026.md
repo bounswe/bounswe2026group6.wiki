@@ -55,6 +55,8 @@ Berat Sayın
 
 Gülce Tahtasız
 - Split the frontend sub-issue [#84](https://github.com/bounswe/bounswe2026group6/issues/84), and [#85](https://github.com/bounswe/bounswe2026group6/issues/85)
+- Added the created sub-issues to the project roadmap with the end dates.
+
 ---
 
 **Date:** 26/03/2026  
