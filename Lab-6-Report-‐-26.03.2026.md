@@ -25,7 +25,7 @@ Ethem Erinç Cengiz
 - _No specific contributions for this lab._
 
 Rojhat Delibaş
-- Created Post-MVP feature issues [#122](https://github.com/bounswe/bounswe2026group6/issues/122) to extend the system beyond MVP
+- Created Post-MVP feature issues [#122](https://github.com/bounswe/bounswe2026group6/issues/122) [#124](https://github.com/bounswe/bounswe2026group6/issues/124) [#128](https://github.com/bounswe/bounswe2026group6/issues/128) to extend the system beyond MVP
 - Added these issues to the project plan and roadmap
 
 Mehmet Can Gürbüz
