@@ -1,3 +1,3 @@
-# MVP DEMO PLAN
+# MVP Demo Plan
 
 # Individual Contributions
