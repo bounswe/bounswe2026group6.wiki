@@ -3,7 +3,9 @@
 The demo is structured to demonstrate how the NEPH platform enables interaction between users who need help and users who are available to provide assistance. The flow is designed around a realistic emergency scenario and includes both mobile and web interfaces.
 
 The demo consists of three main parts:
-
+1. Web – Information and Profile Interface
+2. Mobile – Helper Availability
+3. Mobile – Request Creation and Matching
 
 
 ## USER SCENARIOS
@@ -87,12 +89,12 @@ This setup allows us to avoid time spent on login and ensures a smooth demo flow
 
 
 ## ROLE ASSIGNMENTS
-	•	Rojhat Delibaş – Presenter (Introduction and Web Interface)
-	•	Kağan Can – Presenter (Helper Availability – Mobile)
-	•	Alper Kartkaya – Presenter (Request Creation – Mobile)
-	•	Berat Sayın – Presenter (Matching Logic Explanation)
-	•	Ethem – Runs the application during the demo
-	•	Mehmet Can Gürbüz – Observer (monitors audience reactions and takes notes)
-	•	Gülce Tahtasız – Timekeeper (ensures the demo stays within the allocated time)
+- Kağan Can – Presenter (Introduction and Web Interface)
+- Rojhat Delibaş – Presenter (Helper Availability – Mobile)
+- Alper Kartkaya – Presenter (Request Creation – Mobile)
+- Berat Sayın – Presenter (Matching Logic Explanation)
+- Ethem – Runs the application during the demo
+- Mehmet Can Gürbüz – Observer (monitors audience reactions and takes notes)
+- Gülce Tahtasız – Timekeeper 
 
 
