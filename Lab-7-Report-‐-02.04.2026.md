@@ -1,6 +1,7 @@
 # Lab 7 Report
 
 ## MVP Demo Plan
+[Mvp Demo Plan](https://github.com/bounswe/bounswe2026group6/wiki/MVP-Demo-Plan)
 
 ## Individual Contributions
 
