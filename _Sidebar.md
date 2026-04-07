@@ -41,7 +41,6 @@
 
 
 ## 🎦 Scenarios and Mock-ups
-
 - [Scenario 1: Injured Neighbor](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor)
 - [Scenario 2: Volunteer Users Help Offer](https://github.com/bounswe/bounswe2026group6/wiki/Scenerio-2:-Volunteer-Users-Help-Offer)
 - [Scenario 3: User Registration and Profile Setup](https://github.com/bounswe/bounswe2026group6/wiki/Scenario-3:-User-Registration-and-Profile-Setup)
@@ -65,13 +64,14 @@
 - [Sequence Diagram - Rojhat Delibaş](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-3-%E2%80%90-Sign-Up-and-Email-Verification)
 
 
-## 📁 Project
+## 💻 Implementation Plan
+- [[Implementation Plan|https://github.com/bounswe/bounswe2026group6/wiki/Implementation-Plan]]
 
+## 📁 Project
 - [[Elicitation Questions|https://github.com/bounswe/bounswe2026group6/wiki/Elicitation-Questions-%E2%80%90-Neighborhood-Emergency-Preparedness-Hub]]
 - [[Requirements|https://github.com/bounswe/bounswe2026group6/wiki/Requirements]]
 - [[Project Plan|https://github.com/bounswe/bounswe2026group6/wiki/Project-Plan]]
 - [[Communication Plan|https://github.com/bounswe/bounswe2026group6/wiki/Communication-Plan]]
-- [[Implementation Plan|https://github.com/bounswe/bounswe2026group6/wiki/Implementation-Plan]]
 - [[Test Plan & Coverage|https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-&-Coverage]]
 - [[Responsibility Assignment Matrix|https://github.com/bounswe/bounswe2026group6/wiki/Responsibility-Assignment-Matrix]]
 
