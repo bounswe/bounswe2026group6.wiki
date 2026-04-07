@@ -65,8 +65,8 @@
 
 ## 💻 Implementation Plan
 - [[Implementation Plan|https://github.com/bounswe/bounswe2026group6/wiki/Implementation-Plan]]
-- [[MVP Milestone|https://github.com/bounswe/bounswe2026group6/wiki/MVP-Milestone]]
-- [[Final Milestone|https://github.com/bounswe/bounswe2026group6/wiki/Final-Milestone]]
+- [[MVP Plan|https://github.com/bounswe/bounswe2026group6/wiki/MVP-Plan]]
+- [[Final Milestone Plan|https://github.com/bounswe/bounswe2026group6/wiki/Final-Milestone-Plan]]
 
 ## 📁 Project
 - [[Elicitation Questions|https://github.com/bounswe/bounswe2026group6/wiki/Elicitation-Questions-%E2%80%90-Neighborhood-Emergency-Preparedness-Hub]]
