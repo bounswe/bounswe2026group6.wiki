@@ -30,7 +30,7 @@ By the end of the MVP, the following core scenarios should be working:
 4. A volunteer can toggle their availability status.
 5. The system can display open help requests and basic assignment behavior.
 6. Users can view their active requests and assigned tasks.
-8. On the web side, users can access preparedness content such as emergency numbers and news.
+7. On the web side, users can access preparedness content such as emergency numbers and news.
 
 ---
 
