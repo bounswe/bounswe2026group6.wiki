@@ -44,7 +44,6 @@ By the end of the MVP, the following core scenarios should be working:
 - Basic assignment and reassignment logic
 - Foundational service structure for notifications and synchronization
 - PostgreSQL-based persistent data model
-- Deployed backend environment accessible by client applications
 
 ### 4.2 Android Deliverables
 - Authentication screens (sign up, login, session handling)
@@ -70,6 +69,7 @@ By the end of the MVP, the following core scenarios should be working:
 - Basic testing and smoke-check flows
 - README / SETUP instructions
 - Stabilization and bug fixing before demo
+- Project deployment
 
 ---
 
@@ -151,11 +151,11 @@ By the end of the MVP, the following core scenarios should be working:
 
 | Week | Focus | Planned Output |
 |---|---|---|
-| Week 1 | Project foundation and authentication | Repo structure, environment setup, backend skeleton, auth endpoints, Android/web auth screens |
-| Week 2 | Profile and help request flow | Profile APIs and UI, request creation flow, request data model, basic request listing |
-| Week 3 | Offline-first architecture and sync foundation | Local storage strategy, queued actions, sync logic prototype, Android offline behavior baseline |
-| Week 4 | Assignment logic and admin basics | Volunteer readiness flow, assignment endpoints, active task screens, basic admin panel |
-| Week 5 | Integration, testing, stabilization, and demo preparation | Bug fixing, deployment checks, smoke tests, documentation cleanup, final MVP demo scenario |
+| Week 1 | Project foundation and authentication | Repo structure, environment setup, backend skeleton, authentication endpoints, Android/web authentication screens |
+| Week 2 | Profile management and help request flow | Profile APIs and UI, request creation flow, request data model, and basic request listing |
+| Week 3 | Volunteer availability and request coordination | Volunteer readiness flow, request status tracking, assignment logic foundation, and active task screens |
+| Week 4 | Web information pages and backend integration | Emergency numbers page, news/announcements section, client-backend integration, and end-to-end flow improvements |
+| Week 5 | Integration, testing, stabilization, and demo preparation | Bug fixing, deployment checks, smoke tests, documentation cleanup, and final MVP demo scenario |
 
 ---
 
@@ -167,8 +167,6 @@ By the end of the MVP, the following core scenarios should be working:
 - Profile endpoints
 - Request endpoints
 - Volunteer / assignment logic
-- Admin endpoints
-- Deployment and API reliability checks
 
 ### Android
 - Navigation and screen setup
@@ -176,26 +174,22 @@ By the end of the MVP, the following core scenarios should be working:
 - Profile screens
 - Help request screen
 - Volunteer / assignment screens
-- Offline cache and sync client logic
-- Notification UI integration
 
 ### Web
 - Landing page
 - Authentication pages
 - Profile page
 - Emergency numbers page
-- Gathering areas map page
 - News page
-- Admin panel UI
 - API integration and form handling
 
-### DevOps / QA
+### DevOps
 - Environment configuration
 - CI/CD setup
 - Test flows
-- Deployment verification
 - Demo scenario validation
 - Documentation updates
+- Deployment and API reliability checks
 
 ---
 
@@ -206,9 +200,7 @@ The MVP will be considered complete when the following conditions are met:
 - The Android and web applications are deployed or in a demo-ready state
 - The backend is accessible in a live environment
 - The authentication, profile, help request, volunteer readiness, and basic assignment flows work end to end
-- The emergency numbers, gathering areas map, and news sections on the web are functional
-- The basic version of the admin panel is accessible
-- At least one offline/sync scenario can be demonstrated
+- The emergency numbers, news sections on the web are functional
 - The team can present a realistic end-to-end usage scenario during the demo
 
 ---
@@ -219,7 +211,6 @@ In this MVP, the priority is not depth of features but **working core scenarios*
 
 - Functionality will be prioritized over visual perfection
 - Basic assignment logic will be implemented instead of advanced recommendation/matching systems
-- Extensive moderation and advanced analytics will be left for the final milestone
-- Offline support will not be fully comprehensive, but will be developed to support core usage scenarios
+- Extensive moderation, offline support and advanced analytics will be left for the final milestone
 
 With this approach, the team aims to deliver an MVP that is both technically feasible and clearly demonstrates the project idea.
