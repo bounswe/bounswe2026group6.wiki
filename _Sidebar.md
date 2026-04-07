@@ -29,7 +29,6 @@
 - [Weekly Meeting 7 (01.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-7-%E2%80%90-01.04.2026)
 
 
-
 ## 🧪 Lab Reports
 - [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/12.02.2026-%E2%80%90-Lab01-Report)
 - [Lab 2 Report (19/02/2026)](https://github.com/bounswe/bounswe2026group6/wiki/19-02-2026-%E2%80%90-Lab02-Report)
@@ -66,6 +65,8 @@
 
 ## 💻 Implementation Plan
 - [[Implementation Plan|https://github.com/bounswe/bounswe2026group6/wiki/Implementation-Plan]]
+- [[MVP Milestone|https://github.com/bounswe/bounswe2026group6/wiki/MVP-Milestone]]
+- [[Final Milestone|https://github.com/bounswe/bounswe2026group6/wiki/Final-Milestone]]
 
 ## 📁 Project
 - [[Elicitation Questions|https://github.com/bounswe/bounswe2026group6/wiki/Elicitation-Questions-%E2%80%90-Neighborhood-Emergency-Preparedness-Hub]]
