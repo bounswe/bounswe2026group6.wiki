@@ -30,9 +30,7 @@ By the end of the MVP, the following core scenarios should be working:
 4. A volunteer can toggle their availability status.
 5. The system can display open help requests and basic assignment behavior.
 6. Users can view their active requests and assigned tasks.
-7. The application can support basic usage under limited connectivity.
-8. On the web side, users can access preparedness content such as emergency numbers, gathering area maps, and news.
-9. An admin user can perform basic management actions.
+8. On the web side, users can access preparedness content such as emergency numbers and news.
 
 ---
 
@@ -45,7 +43,6 @@ By the end of the MVP, the following core scenarios should be working:
 - Volunteer availability status API
 - Basic assignment and reassignment logic
 - Foundational service structure for notifications and synchronization
-- Basic admin management endpoints
 - PostgreSQL-based persistent data model
 - Deployed backend environment accessible by client applications
 
@@ -55,8 +52,6 @@ By the end of the MVP, the following core scenarios should be working:
 - Help request creation flow
 - Volunteer availability control
 - Active requests / assignments screen
-- Basic notification display
-- Offline-first support through local cache / queued action logic
 - Demo-ready working debug/release build
 
 ### 4.3 Web Deliverables
@@ -64,9 +59,7 @@ By the end of the MVP, the following core scenarios should be working:
 - Authentication pages
 - Profile page
 - Emergency numbers page
-- Gathering areas map page
 - News / announcements section
-- Basic version of the admin panel
 - Core data flows connected to the backend
 - Deployed web version
 
@@ -75,7 +68,7 @@ By the end of the MVP, the following core scenarios should be working:
 - Environment variable and configuration setup
 - Basic CI/CD pipeline
 - Basic testing and smoke-check flows
-- README / setup / deployment instructions
+- README / SETUP instructions
 - Stabilization and bug fixing before demo
 
 ---
@@ -90,7 +83,6 @@ By the end of the MVP, the following core scenarios should be working:
 - Login
 - Logout
 - Token/session handling
-- Basic role-based access infrastructure
 
 **Done criteria:**
 - A new user can register
@@ -140,25 +132,11 @@ By the end of the MVP, the following core scenarios should be working:
 - The system can match open requests
 - Assignment information is visible on relevant user screens
 
-## 5.5 Offline-First Foundation
-**Goal:** Support basic use even when connectivity is weak.
-
-**Scope:**
-- Local data caching
-- Queueing pending actions
-- Synchronization when the connection returns
-
-**Done criteria:**
-- Most recently available core data can be viewed offline
-- At least some user actions can be queued
-- Data consistency is preserved after synchronization
-
-## 5.6 Information Access on Web
+## 5.5 Information Access on Web
 **Goal:** Make preparedness and informational content accessible on the web.
 
 **Scope:**
 - Emergency numbers
-- Gathering areas map
 - News / announcements
 - Simple navigation and accessible UI
 
@@ -166,19 +144,6 @@ By the end of the MVP, the following core scenarios should be working:
 - Users can access this information on the web
 - Map and information pages are functional
 - Content is presented clearly and in an organized way
-
-## 5.7 Admin Basics
-**Goal:** Enable basic management of system data.
-
-**Scope:**
-- Viewing users and requests
-- Basic editing / management actions
-- Initial-level content management
-
-**Done criteria:**
-- Only authorized users can access the admin panel
-- Basic management actions work
-- The admin flow can be demonstrated during the demo
 
 ---
 
