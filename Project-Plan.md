@@ -114,8 +114,3 @@ By the end of the term, the team aims to deliver a platform that demonstrates th
 The MVP establishes the core system. The final milestone builds on that foundation and moves the project closer to a more complete and polished product.
 
 ---
-
-## 10. Related Planning Pages
-
-- [MVP Plan](./MVP-Plan)
-- [Final Milestone Plan](./Final-Milestone-Plan)
