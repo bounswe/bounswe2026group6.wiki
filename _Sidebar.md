@@ -64,7 +64,6 @@
 
 
 ## 💻 Implementation Plan
-- [[Implementation Plan|https://github.com/bounswe/bounswe2026group6/wiki/Implementation-Plan]]
 - [[MVP Plan|https://github.com/bounswe/bounswe2026group6/wiki/MVP-Plan]]
 - [[Final Milestone Plan|https://github.com/bounswe/bounswe2026group6/wiki/Final-Milestone-Plan]]
 
