@@ -73,9 +73,6 @@
 - [[Implementation Plan|https://github.com/bounswe/bounswe2026group6/wiki/Implementation-Plan]]
 - [[Responsibility Assignment Matrix|https://github.com/bounswe/bounswe2026group6/wiki/Responsibility-Assignment-Matrix]]
 - [[Communication Plan|https://github.com/bounswe/bounswe2026group6/wiki/Communication-Plan]]
-
-
-## Test Plan & Coverage
 - [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-&-Coverage)
 
 
