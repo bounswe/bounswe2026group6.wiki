@@ -75,6 +75,8 @@
 - [[Test Plan & Coverage|https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-&-Coverage]]
 - [[Responsibility Assignment Matrix|https://github.com/bounswe/bounswe2026group6/wiki/Responsibility-Assignment-Matrix]]
 
+## 🚀 Alpha Release
+- [[Alpha Release|https://github.com/bounswe/bounswe2026group6/wiki/Alpha-Release]]
 
 
 
