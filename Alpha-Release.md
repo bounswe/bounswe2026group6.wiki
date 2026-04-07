@@ -6,7 +6,7 @@ This release represents an early working version of the project and is intended 
 
 ## Release Link
 
-**GitHub Pre-release:** [PLACEHOLDER_FOR_RELEASE_LINK](PLACEHOLDER_FOR_RELEASE_LINK)
+**GitHub Pre-release:** [Pre-release Link](https://github.com/bounswe/bounswe2026group6/releases/tag/mvp-milestone)
 
 ## Purpose of This Alpha Release
 
