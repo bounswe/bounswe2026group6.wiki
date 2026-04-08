@@ -6,7 +6,7 @@
 
 - **Date:** 08/04/2026  
 - **Location:** Google Meet  
-- **Duration:** 20.30 - 21:00  
+- **Duration:** 20.30 - 21:30
 - **Note Taker:** Ethem Erinç Cengiz
 
 ---
