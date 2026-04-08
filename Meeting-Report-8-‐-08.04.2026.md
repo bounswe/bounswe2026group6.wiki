@@ -70,14 +70,10 @@
 
 ## ✅ Actions
 
+
 | Item | Responsible Person | Deadline |
 |------|--------------------|----------|
-| Plan presentation flow and assign demo responsibilities | Everyone | 08/04/2026 |
-| Create demo users required for the presentation | Everyone | 08/04/2026 |
-| Test the main demo flows | Everyone | 08/04/2026 |
-| Clean remaining unnecessary mock data in the database | Everyone | 08/04/2026 |
-| Create scripts for representers | Everyone | 08/04/2026 |
-| Evaluate current project status before MVP | Everyone | 08/04/2026 |
-| Make internal MVP self-evaluation | Everyone | 08/04/2026 |
-| Discuss post-MVP improvements and possible changes | Everyone | 08/04/2026 |
-| Prepare meeting report notes | Everyone | 08/04/2026 |
+| Prepare for the MVP | Everyone | 09/04/2026 |
+| Prepare for their representer parts | Kağan Can, Berat Sayın, Rojhat Delibaş, Alper Kartkaya| 09/04/2026 |
+| Reinforce the project flows that will be used in the MVP | Ethem Erinç Cengiz | 09/04/2026 |
+| Prepare meeting report notes | Ethem Erinç Cengiz | 08/04/2026 |
