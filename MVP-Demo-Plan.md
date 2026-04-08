@@ -33,7 +33,7 @@ Scenario 3: User Creates a Help Request (Mobile)
 
 ## SCRIPT 
 
-0:00 – 2:30 (Rojhat): Scenario 1: Introduction + Web Interface
+0:00 – 2:30 (Kagan): Scenario 1: Introduction + Web Interface
 - Introduces the NEPH platform and its purpose.
 - Starts the demo already logged into the web.
 - Navigates to the home page and highlights announcements and emergency contact numbers.
@@ -41,7 +41,7 @@ Scenario 3: User Creates a Help Request (Mobile)
 - Explains that the web platform is mainly used for information and profile management.
 
 
-2:30 – 4:00 (Kagan): Scenario 2 – Helper Becomes Available (Mobile)
+2:30 – 4:00 (Rojhat): Scenario 2 – Helper Becomes Available (Mobile)
 - Switches to the mobile application (doctor user already logged in).
 - Navigates to the home screen.
 - Activates the “Available to Help” button.
