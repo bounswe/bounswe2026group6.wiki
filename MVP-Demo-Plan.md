@@ -68,7 +68,7 @@ Scenario 3: User Creates a Help Request (Mobile)
 We created three users to support our demo scenario:
 - Doctor User (Dr. Ayşe Yılmaz): A helper who is marked as “Available to Help”.
 - Requester User (Mehmet Kaya): A user who creates a help request.
-- Web User (Elif Demir): A user who accesses the system via the web interface for profile management and information viewing.
+- Web User (Nil Peri): A user who accesses the system via the web interface for profile management and information viewing.
 
 
 
@@ -76,7 +76,7 @@ We created three users to support our demo scenario:
 
 - Dr. Ayşe Yılmaz is already logged into the system and marked as “Available to Help” before the demo begins.
 - Mehmet Kaya is already authenticated on the mobile application to quickly create a help request.
-- Elif Demir is already logged into the web interface to demonstrate profile editing and access to announcements and emergency contact numbers.
+- Nil Peri is already logged into the web interface to demonstrate profile editing and access to announcements and emergency contact numbers.
 
 This setup allows us to avoid time spent on login and ensures a smooth demo flow.
 
