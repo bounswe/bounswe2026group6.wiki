@@ -76,7 +76,7 @@
 - [[Test Plan & Coverage|https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-&-Coverage]]
 - [[Responsibility Assignment Matrix|https://github.com/bounswe/bounswe2026group6/wiki/Responsibility-Assignment-Matrix]]
 - [[Unit Test Reports|https://github.com/bounswe/bounswe2026group6/wiki/Unit-Test-Reports]]
-- [[API-Documentation-with-Examples|https://github.com/bounswe/bounswe2026group6/wiki/API-Documentation-with-Examples]]
+- [[API Documentation with Examples|https://github.com/bounswe/bounswe2026group6/wiki/API-Documentation-with-Examples]]
 
 ## 🚀 Alpha Release
 - [[Alpha Release|https://github.com/bounswe/bounswe2026group6/wiki/Alpha-Release]]
