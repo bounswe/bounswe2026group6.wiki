@@ -77,6 +77,7 @@
 - [[Responsibility Assignment Matrix|https://github.com/bounswe/bounswe2026group6/wiki/Responsibility-Assignment-Matrix]]
 - [[Unit Test Reports|https://github.com/bounswe/bounswe2026group6/wiki/Unit-Test-Reports]]
 - [[API Documentation with Examples|https://github.com/bounswe/bounswe2026group6/wiki/API-Documentation-with-Examples]]
+- [[UX Design|https://github.com/bounswe/bounswe2026group6/wiki/UX-Design]]
 
 ## 🚀 Alpha Release
 - [[Alpha Release|https://github.com/bounswe/bounswe2026group6/wiki/Alpha-Release]]
