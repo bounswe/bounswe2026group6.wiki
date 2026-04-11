@@ -75,6 +75,7 @@
 - [[Communication Plan|https://github.com/bounswe/bounswe2026group6/wiki/Communication-Plan]]
 - [[Test Plan & Coverage|https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-&-Coverage]]
 - [[Responsibility Assignment Matrix|https://github.com/bounswe/bounswe2026group6/wiki/Responsibility-Assignment-Matrix]]
+- [[Unit Test Reports|https://github.com/bounswe/bounswe2026group6/wiki/Unit-Test-Reports]]
 
 ## 🚀 Alpha Release
 - [[Alpha Release|https://github.com/bounswe/bounswe2026group6/wiki/Alpha-Release]]
