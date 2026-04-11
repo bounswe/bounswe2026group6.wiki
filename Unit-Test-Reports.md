@@ -187,33 +187,7 @@ The front-end does not currently have generated automated unit test results. For
 
 ### Current Test Configuration
 
-The Android project includes the default Android test runner configuration:
-
-```gradle
-testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
-```
-
-However, no project-owned unit test files were found under the Android project.
-
-### Test File Discovery
-
-No files matching common Android unit test naming patterns were found:
-
-```text
-*Test.kt
-*Test.java
-*Spec.kt
-```
-
-### Result Summary
-
-| Metric | Result |
-| --- | --- |
-| Status | Not implemented yet |
-| Test runner | Android test runner configured |
-| Project-owned unit test files | 0 |
-| Executed unit tests | 0 |
-| Failed tests | Not applicable |
+Test configuration for mobile has not been implemented in the scope of MVP. JUnit for pure Kotlin unit tests, and Compose UI testing for screen-level UI behavior are planned to be implemented.
 
 ### Current Mobile Verification Approach
 
@@ -227,27 +201,6 @@ The mobile implementation is organized around feature screens and reusable Compo
 | Shared UI components | Buttons, inputs, display cards, selection controls |
 | Navigation | App navigation graph and route definitions |
 
-### Recommended Future Mobile Unit Test Setup
-
-Recommended test targets:
-
-| Area | Suggested Tests |
-| --- | --- |
-| Auth validation | Email format, password rules, required fields |
-| Repository logic | API request construction and response parsing |
-| Profile formatting | Blood type, location, profile display formatting |
-| Navigation routes | Route constants and navigation path behavior |
-| Compose UI components | Input state, button state, validation messages |
-
-Recommended tools:
-
-- JUnit for pure Kotlin unit tests
-- MockK or Mockito for repository tests
-- Compose UI testing for screen-level UI behavior
-
-### Mobile Assessment
-
-The mobile project has a clear feature and component structure, but no generated automated unit test results yet. For milestone reporting, this should be recorded as an implementation gap and next-step item.
 
 ## 4. Overall Unit Test Status
 
@@ -255,10 +208,10 @@ The mobile project has a clear feature and component structure, but no generated
 | --- | --- | --- |
 | Back-end | Passing | 211 unit tests passed across 12 Jest suites |
 | Front-end | Not configured | No project-owned unit test runner or test files yet |
-| Mobile | Not implemented yet | Android test runner exists, but no project-owned unit tests yet |
+| Mobile | Not implemented yet | No unit tests yet |
 
 ## 5. Conclusion
 
-The back-end currently has a complete generated unit test report with all tests passing. The front-end and mobile layers do not yet have generated automated unit test results because project-owned unit tests have not been configured or implemented for those layers.
+The back-end currently has a complete generated unit test report with all tests passing. The front-end and mobile layers do not yet have generated automated unit test results.
 
-For the next milestone, the recommended action is to add lightweight unit test setups for both front-end and mobile, focusing first on validation utilities, reusable components, and critical user flows.
+For the next milestone, what is planned is to add lightweight unit test setups for both front-end and mobile, focusing first on validation utilities, reusable components, and critical user flows.
