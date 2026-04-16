@@ -39,15 +39,7 @@ As a platform designed for emergency help and community support, accessibility i
 - **ARIA**: Implement appropriate WAI-ARIA roles and labels for complex UI components in the Next.js and Android applications.
 - **Validation**: Integrate accessibility auditing tools (like `axe-core`) into the CI/CD pipeline and conduct manual screen-reader testing.
 
-## 4. ISO 8601 (Date and Time)
-### Why we chose it?
-To avoid ambiguity across different time zones and locales, a strict temporal standard is required. ISO 8601 is the international standard for representing dates and times, ensuring consistency between the PostgreSQL database, Node.js backend, and the Web/Android clients.
-
-### How we plan to integrate it?
-- **Consistency**: All timestamps sent via the API and stored in the database will use the `YYYY-MM-DDTHH:mm:ssZ` format (UTC).
-- **Frontend**: The Web and Android clients will parse these strings using standard libraries (e.g., `date-fns` or native `java.time`) to display localized times to the user.
-
-## 5. RFC 7519 (JSON Web Token - JWT)
+## 4. RFC 7519 (JSON Web Token - JWT)
 ### Why we chose it?
 JWT is the industry standard for secure, stateless authentication. It allows the backend to verify the user's identity without storing session state on the server, which is essential for scalability and cross-platform (Web/Mobile) compatibility.
 
