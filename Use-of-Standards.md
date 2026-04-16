@@ -1,48 +1,105 @@
 # Use of Standards
 
-This document outlines the specific standards adopted for the project, the rationale for their selection, and the plan for their integration into the system.
+This document explains the standards selected for the project, why they were chosen, and how they will be used in the system.
 
-## 1. Schema.org (JSON-LD)
-### Why we chose it?
-Schema.org provides a universally recognized vocabulary for structured data on the web. By using it, we ensure that our core entities—such as User Profiles, News Announcements, and Help Requests—are machine-readable and interoperable with search engines and other third-party services.
+## 1. Schema.org with JSON-LD
 
-### How we plan to integrate it?
-- **User Profiles**: Map the `user_profiles` and `physical_info` tables to the [Person](https://schema.org/Person) and [MedicalCondition](https://schema.org/MedicalCondition) schemas.
-- **News**: Implement the [NewsArticle](https://schema.org/NewsArticle) schema for all announcements.
-- **Help Requests**: Use the [ServiceRequest](https://schema.org/ServiceRequest) or [AskAction](https://schema.org/AskAction) vocabulary to define the nature and status of help requests.
-- **Implementation**: The backend API will include `@context` and `@type` fields in JSON responses where applicable. The web frontend (Next.js) will inject JSON-LD scripts into the `<head>` of entity-specific pages.
+### Which standard did we select?
+We selected the Schema.org vocabulary together with JSON-LD representation.
+
+### Why did we choose it?
+Schema.org provides a common way to describe web data in a machine-readable form. JSON-LD allows us to represent that structured data in JSON format. This helps us describe important project entities in a standard and understandable way.
+
+### Which specific terms or structures are relevant?
+- `@context`
+- `@type`
+- `Person`
+- `NewsArticle`
+- `AskAction`
+- `Place`
+- `GeoCoordinates`
+- Common properties such as `name`, `description`, `telephone`, and `datePublished`
+
+### How do we plan to integrate it?
+- **User Profiles**: Public profile information will be represented using the `Person` type.
+- **News and Announcements**: Announcement pages will use the `NewsArticle` type.
+- **Help Requests**: Help requests will be represented using `AskAction`.
+- **Location Information**: Location-related data will use `Place` and `GeoCoordinates`.
+- **Implementation**: The web frontend will add JSON-LD scripts to relevant pages, and the backend may provide matching structured fields in API responses where needed.
 
 ## 2. GeoJSON (RFC 7946)
-### Why we chose it?
-The project relies heavily on geographic coordinates for help requests and location-based profiles. GeoJSON is the industry standard for encoding geographic data structures in JSON, supported by almost all mapping libraries (e.g., Leaflet, Google Maps) and spatial databases (PostGIS).
 
-### How we plan to integrate it?
-- **API Responses**: Any endpoint returning location data (e.g., `/api/help-requests`, `/api/profiles/location`) will format coordinates following the GeoJSON `Point` structure:
-  ```json
-  {
-    "type": "Feature",
-    "geometry": {
-      "type": "Point",
-      "coordinates": [longitude, latitude]
-    },
-    "properties": { ... }
+### Which standard did we select?
+We selected GeoJSON.
+
+### Why did we choose it?
+Our project uses geographic data for help requests, gathering areas, and user-related location information. GeoJSON is a standard JSON-based format for representing geographic data, and it is widely supported by map libraries and location-based tools.
+
+### Which specific terms or structures are relevant?
+- `Feature`
+- `geometry`
+- `Point`
+- `coordinates`
+- `properties`
+
+### How do we plan to integrate it?
+- **API Responses**: Endpoints that return map-related data will use the GeoJSON `Feature` structure.
+- **Coordinates**: Locations will be represented as `Point` objects with `[longitude, latitude]` coordinates.
+- **Metadata**: Additional information such as urgency or request type will be placed under `properties`.
+- **Implementation**: The frontend map components will read this format directly when showing help requests or gathering areas.
+
+Example:
+```json
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [longitude, latitude]
+  },
+  "properties": {
+    "needType": "medical",
+    "urgency": "high"
   }
-  ```
-- **Database**: Ensure PostGIS queries (if used) or standard SQL queries return data that is easily transformable into this standard.
+}
+```
 
 ## 3. W3C WCAG 2.1 (Level AA)
-### Why we chose it?
-As a platform designed for emergency help and community support, accessibility is not optional. Adhering to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA ensures that users with visual, auditory, motor, or cognitive disabilities can effectively use the service.
 
-### How we plan to integrate it?
-- **Frontend Development**: Use semantic HTML elements, provide sufficient color contrast, and ensure all interactive elements are keyboard-accessible.
-- **ARIA**: Implement appropriate WAI-ARIA roles and labels for complex UI components in the Next.js and Android applications.
-- **Validation**: Integrate accessibility auditing tools (like `axe-core`) into the CI/CD pipeline and conduct manual screen-reader testing.
+### Which standard did we select?
+We selected the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA.
+
+### Why did we choose it?
+This project is intended for emergency use and should be usable by as many people as possible. WCAG 2.1 Level AA helps us design the system so that users with different accessibility needs can still use the platform effectively.
+
+### Which specific terms or structures are relevant?
+- Sufficient color contrast
+- Keyboard accessibility
+- Alternative text for meaningful visuals
+- Clear labels for form elements
+- Visible focus indicators
+
+### How do we plan to integrate it?
+- **Frontend Development**: We will use semantic HTML and accessible UI components.
+- **Interaction Design**: Buttons, forms, and navigation elements will be usable with a keyboard.
+- **Accessibility Support**: We will use ARIA labels only where necessary.
+- **Validation**: We will use tools such as `axe-core` and also perform manual accessibility checks.
 
 ## 4. RFC 7519 (JSON Web Token - JWT)
-### Why we chose it?
-JWT is the industry standard for secure, stateless authentication. It allows the backend to verify the user's identity without storing session state on the server, which is essential for scalability and cross-platform (Web/Mobile) compatibility.
 
-### How we plan to integrate it?
-- **Authentication Flow**: Upon successful login, the backend issues a signed JWT.
-- **Security**: The token is sent in the `Authorization: Bearer <token>` header for subsequent requests. On the web, it will be stored in an `HttpOnly` cookie or secure storage; on Android, in EncryptedSharedPreferences.
+### Which standard did we select?
+We selected JSON Web Token (JWT).
+
+### Why did we choose it?
+The project needs a standard way to handle authentication across web and mobile clients. JWT is widely used for this purpose and supports stateless authentication between the client and the backend.
+
+### Which specific terms or structures are relevant?
+- JWT token
+- Claims
+- Signature
+- `Authorization: Bearer <token>` header
+
+### How do we plan to integrate it?
+- **Login**: After a successful login, the backend will create a signed JWT.
+- **Authenticated Requests**: The client will send this token in the `Authorization` header.
+- **Web Client**: The token will be handled securely on the web side.
+- **Android Client**: The token will be stored using secure Android storage mechanisms.
