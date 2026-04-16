@@ -12,20 +12,20 @@
 ## Individual Contributions
 
 - **Berat Sayın**  
-  Contributed to **Part I - Use of Standards**, including researching and selecting relevant standards and documenting their usage in the system.
+  Contributed to **Part I - Use of Standards**, including researching and selecting relevant standards and documenting their usage in the system. [#296](https://github.com/bounswe/bounswe2026group6/issues/296)
 
 - **Alper Kartkaya**  
-  Contributed to **Part I - Use of Standards**, focusing on identifying appropriate standards and explaining integration strategies.
+  Contributed to **Part I - Use of Standards**, focusing on identifying appropriate standards and explaining integration strategies. [#296](https://github.com/bounswe/bounswe2026group6/issues/296)
 
 - **Gülce Tahtasız**  
-  Responsible for **Part II - Project Retrospective**, including evaluating project progress and documenting team reflections.
+  Responsible for **Part II - Project Retrospective**, including evaluating project progress and documenting team reflections. [#297](https://github.com/bounswe/bounswe2026group6/issues/297)
 
 - **Ethem Erinç Cengiz**  
-  Contributed to **Part III - Revised Plan**, including revising the work plan and updating tasks based on MVP feedback.
+  Contributed to **Part III - Revised Plan**, including revising the work plan and updating tasks based on MVP feedback. [#298](https://github.com/bounswe/bounswe2026group6/issues/298)
 
 - **Mehmet Can Gürbüz**  
-  Contributed to **Part III - Revised Plan**, focusing on task breakdown, issue updates, and planning next steps.
+  Contributed to **Part III - Revised Plan**, focusing on task breakdown, issue updates, and planning next steps. [#298](https://github.com/bounswe/bounswe2026group6/issues/298)
 
 - **Kağan Can**  
-  Contributed to all parts by providing support, reviewing the work, and ensuring overall consistency across the report.
+  Contributed to all parts by providing support, reviewing the work, and ensuring overall consistency across the report. [#298](https://github.com/bounswe/bounswe2026group6/issues/298)
 
