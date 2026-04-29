@@ -37,6 +37,7 @@ We are Computer Engineering students working on an offline-first disaster prepar
 - [Weekly Meeting 7 - (01.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-7-%E2%80%90-01.04.2026)
 - [Weekly Meeting 8 - (08.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-8-%E2%80%90-08.04.2026)
 - [Weekly Meeting 9 - (15.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-9-%E2%80%90-15.04.2026)
+- [Weekly Meeting 10 - (29.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-10-%E2%80%90-29.04.2026)
 
 
 ## 🧪 Lab Reports
