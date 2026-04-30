@@ -265,7 +265,7 @@
 - Created and contributed an example acceptance test for discovering gathering areas using geolocation [#377](https://github.com/bounswe/bounswe2026group6/issues/377)
 
 **Alper Kartkaya**
-- Contributed to defining the acceptance testing strategy
+- Contributed to defining the [acceptance testing strategy](https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Testing-Strategy)
 - Helped structure acceptance tests and determine evaluation criteria from a user perspective
 - Created and contributed an example acceptance test for authorization and access control [#379](https://github.com/bounswe/bounswe2026group6/issues/379) 
 
