@@ -4,9 +4,9 @@
 
 _fill here_
 
-# Acceptance Testing Strategy
+## Acceptance Testing Strategy
 
-## Purpose
+### Purpose
 
 The purpose of acceptance testing is to verify that the Neighborhood Emergency
 Preparedness Hub (NEPH) satisfies user and stakeholder expectations before it is
@@ -23,7 +23,7 @@ Acceptance testing will focus on realistic scenarios involving:
 - helpers or volunteers who provide resources, skills, or assistance,
 - administrators who manage emergency-related information and announcements.
 
-## Acceptance Testing Approach
+### Acceptance Testing Approach
 
 The acceptance testing strategy will be both **scenario-based** and
 **requirements-based**. Each major user scenario will be converted into one or
@@ -46,7 +46,7 @@ The strategy includes:
   critical tasks without confusion and receive clear feedback after important
   actions.
 
-## Test Case Structure
+### Test Case Structure
 
 Each acceptance test case will follow a consistent structure so that tests are
 easy to understand, execute, and trace.
@@ -67,7 +67,7 @@ easy to understand, execute, and trace.
 | Defect Link | Link to the GitHub issue if the test fails |
 | Notes | Extra observations, questions, or follow-up items |
 
-## Acceptance Criteria
+### Acceptance Criteria
 
 The system will be considered acceptable if the following conditions are met:
 
@@ -80,9 +80,9 @@ The system will be considered acceptable if the following conditions are met:
 - Unauthorized users cannot access protected features or data.
 - Failed tests are documented with reproducible steps and linked defect reports.
 
-## Main Acceptance Test Areas
+### Main Acceptance Test Areas
 
-### 1. User Registration and Authentication
+#### 1. User Registration and Authentication
 
 Acceptance tests will verify that users can create accounts, log in, log out,
 and access only the features allowed for their role.
@@ -95,7 +95,7 @@ Example criteria:
 - Unauthorized users shall not access protected pages or API endpoints.
 - Admin-only pages and endpoints shall reject non-admin users.
 
-### 2. User Profile and Preparedness Information
+#### 2. User Profile and Preparedness Information
 
 Acceptance tests will verify that users can maintain useful preparedness
 information, including contact information, health information, skills,
@@ -109,7 +109,7 @@ Example criteria:
 - Sensitive user information shall not be shown to unauthorized users.
 - Location-sharing settings shall be clear and controllable by the user.
 
-### 3. Helper Availability
+#### 3. Helper Availability
 
 Acceptance tests will verify that users who are willing to help can mark
 themselves as available or unavailable.
@@ -122,7 +122,7 @@ Example criteria:
 - The system should remind helpers if they remain available for a long time,
   where reminder functionality is enabled.
 
-### 4. Help Request Creation
+#### 4. Help Request Creation
 
 Acceptance tests will verify that users can create help requests with the
 required information.
@@ -136,7 +136,7 @@ Example criteria:
 - The created request shall appear in the relevant request list.
 - Guest-created requests shall behave according to the supported guest flow.
 
-### 5. Help Request Matching and Assignment
+#### 5. Help Request Matching and Assignment
 
 Acceptance tests will verify that the system connects users who need help with
 suitable helpers.
@@ -152,7 +152,7 @@ Example criteria:
 - Request status changes shall be reflected correctly for the requester and
   helper.
 
-### 6. Notifications
+#### 6. Notifications
 
 Acceptance tests will verify in-app notifications and push-notification behavior
 where push delivery is enabled.
@@ -180,7 +180,7 @@ Example criteria:
 - Delivery failures shall not prevent the underlying emergency workflow from
   continuing.
 
-### 7. Offline and Synchronization Behavior
+#### 7. Offline and Synchronization Behavior
 
 Acceptance tests will verify that the mobile application behaves reasonably
 during network problems.
@@ -196,7 +196,7 @@ Example criteria:
 - Synchronization conflicts shall not silently overwrite important user data.
 - Failed sync operations shall remain visible or recoverable where supported.
 
-### 8. Gathering Areas and Location Features
+#### 8. Gathering Areas and Location Features
 
 Acceptance tests will verify that users can discover location-based emergency
 information.
@@ -211,7 +211,7 @@ Example criteria:
 - Location search and reverse-geocoding behavior shall provide usable feedback
   when the provider is unavailable or returns no result.
 
-### 9. Admin Announcements and Emergency Information
+#### 9. Admin Announcements and Emergency Information
 
 Acceptance tests will verify that administrators can manage emergency-related
 information and that non-admin users cannot perform admin actions.
@@ -225,7 +225,7 @@ Example criteria:
   targeted notification behavior is implemented.
 - Non-admin users shall not create official announcements.
 
-### 10. Admin Emergency Dashboard
+#### 10. Admin Emergency Dashboard
 
 Acceptance tests will verify that administrators can monitor emergency activity
 and operational status.
@@ -240,7 +240,7 @@ Example criteria:
 - Backend errors shall be shown with retry options and linked to defect reports
   when they block acceptance testing.
 
-## Defect Handling
+### Defect Handling
 
 When an acceptance test fails:
 
@@ -251,7 +251,7 @@ When an acceptance test fails:
 4. The test case status will be marked as **Fail** or **Blocked**.
 5. The test will be re-run after the defect is fixed.
 
-## Release Readiness Decision
+### Release Readiness Decision
 
 Acceptance testing should produce a release decision based on test results:
 
