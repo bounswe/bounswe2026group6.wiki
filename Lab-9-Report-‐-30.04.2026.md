@@ -11,7 +11,7 @@ _fill here_
 
 ## Data Strategy
 
-_fill here_
+[Data Strategy](https://github.com/bounswe/bounswe2026group6/wiki/Data-Strategy)
 
 ## Example Acceptance Tests
 
