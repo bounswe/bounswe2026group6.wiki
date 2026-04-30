@@ -2,8 +2,7 @@
 
 ## Requirements Review
 
-_fill here_
-
+[Requirements Review](https://github.com/bounswe/bounswe2026group6/wiki/Requirement-Review)
 
 ## Acceptance Testing Strategy
 
