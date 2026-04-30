@@ -17,6 +17,7 @@
 ### **Acceptance Test 1: User Registration & Profile Setup**
 **Feature:** User Management & Preparedness Profile  
 **Author:** Rojhat Delibaş  
+
 **Related Issues:** [#374](https://github.com/bounswe/bounswe2026group6/issues/374)
 
 **Description:** Verifies the end-to-end flow of a new user joining the platform, from registration to completing a detailed preparedness profile.
@@ -63,6 +64,7 @@
 ### **Acceptance Test 2: Emergency Help Request Submission**
 **Feature:** Help Request Creation  
 **Author:** Mehmet Can Gürbüz 
+
 **Related Issues:** [#375](https://github.com/bounswe/bounswe2026group6/issues/375)
 
 **Description:** Verifies that a resident in distress can navigate the multi-step help request process and successfully alert the community.
