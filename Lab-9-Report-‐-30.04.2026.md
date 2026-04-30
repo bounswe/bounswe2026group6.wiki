@@ -262,7 +262,7 @@
 **Kağan Can**
 - Conducted the requirements review by analyzing the current state of the system and identifying completed and missing requirements
 - Evaluated how the system aligns with initial project goals and defined priorities for final delivery
-- Created and contributed an example acceptance test for discovering gathering areas using geolocation
+- Created and contributed an example acceptance test for discovering gathering areas using geolocation [#377](https://github.com/bounswe/bounswe2026group6/issues/377)
 
 **Alper Kartkaya**
 - Contributed to defining the acceptance testing strategy
@@ -272,7 +272,7 @@
 **Berat Sayın**
 - Worked on the acceptance testing strategy alongside Alper
 - Defined test scenarios and ensured alignment with stakeholder expectations
-- Created and contributed an example acceptance test for admin dashboard monitoring
+- Created and contributed an example acceptance test for admin dashboard monitoring [#378](https://github.com/bounswe/bounswe2026group6/issues/378) 
 
 **Mehmet Can Gürbüz**
 - Contributed to defining the data strategy for the system
