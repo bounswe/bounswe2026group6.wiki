@@ -277,12 +277,13 @@
 **Mehmet Can Gürbüz**
 - Contributed to defining the data strategy for the system
 - Focused on generating and structuring test data for realistic testing scenarios
-- Created and contributed an example acceptance test for emergency help request submission
+- Created and contributed an example acceptance test for emergency help request submission [#375](https://github.com/bounswe/bounswe2026group6/issues/375)
+
 
 **Ethem Erinç Cengiz**
 - Worked on the data strategy alongside Mehmet Can
 - Helped define validation approaches to ensure test data reflects real-world usage
-- Created and contributed an example acceptance test for helper availability and matching
+- Created and contributed an example acceptance test for helper availability and matching [#376](https://github.com/bounswe/bounswe2026group6/issues/376)
 
 **Rojhat Delibaş**
 - Compiled and finalized the report by integrating all sections
