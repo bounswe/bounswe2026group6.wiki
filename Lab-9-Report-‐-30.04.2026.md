@@ -2,6 +2,8 @@
 
 ## Requirements Review
 
+_fill here_
+
 ## Acceptance Testing Strategy
 
 The purpose of acceptance testing is to verify that the Neighborhood Emergency Preparedness Hub satisfies user and stakeholder expectations before it is considered ready for release. Unit, integration, and system tests check whether the system is technically correct. Acceptance testing checks whether we are building the right product from the user and stakeholder perspective.
@@ -151,8 +153,14 @@ Example criteria:
 
 ## Data Strategy
 
+_fill here_
+
 ## Example Acceptance Tests
 
+_fill here_
+
 ## Individual Contributions
+
+_fill here_
 
 
