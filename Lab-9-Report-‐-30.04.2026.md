@@ -287,4 +287,4 @@
 **Rojhat Delibaş**
 - Compiled and finalized the report by integrating all sections
 - Ensured consistency and clarity across the document
-- Created and contributed an example acceptance test for user registration and profile setup
+- Created and contributed an example acceptance test for user registration and profile setup [#374](https://github.com/bounswe/bounswe2026group6/issues/374)
