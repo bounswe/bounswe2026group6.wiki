@@ -63,7 +63,7 @@
 ### **Acceptance Test 2: Emergency Help Request Submission**
 **Feature:** Help Request Creation  
 **Author:** Mehmet Can Gürbüz 
-**Related Issues:** N/A  
+**Related Issues:** [#375](https://github.com/bounswe/bounswe2026group6/issues/375)
 **Description:** Verifies that a resident in distress can navigate the multi-step help request process and successfully alert the community.
 
 **Prerequisites:**
@@ -106,7 +106,7 @@
 ### **Acceptance Test 3: Helper Availability and Matching**
 **Feature:** Matching & Assignment  
 **Author:** Ethem Erinç Cengiz  
-**Related Issues:** N/A  
+**Related Issues:** [#376](https://github.com/bounswe/bounswe2026group6/issues/376)
 **Description:** Verifies that a qualified volunteer can signal availability and receive a relevant emergency assignment.
 
 **Prerequisites:**
@@ -144,7 +144,7 @@
 ### **Acceptance Test 4: Discovery of Gathering Areas**
 **Feature:** Gathering Areas & Location Features  
 **Author:** Kağan Can  
-**Related Issues:** N/A  
+**Related Issues:** [#377](https://github.com/bounswe/bounswe2026group6/issues/377) 
 **Description:** Verifies that a user can explore safe zones, shelters, and assembly points during or before an emergency.
 
 **Prerequisites:**
@@ -179,7 +179,7 @@
 ### **Acceptance Test 5: Admin Emergency Dashboard Monitoring**
 **Feature:** Admin Dashboard  
 **Author:** Berat Sayın  
-**Related Issues:** N/A  
+**Related Issues:** [#378](https://github.com/bounswe/bounswe2026group6/issues/378) 
 **Description:** Verifies that a city coordinator can analyze community needs, monitor helper deployment, and view trends.
 
 **Prerequisites:**
@@ -214,7 +214,7 @@
 ### **Acceptance Test 6: Authorization and Access Control**
 **Feature:** System Security  
 **Author:** Alper Kartkaya 
-**Related Issues:** N/A  
+**Related Issues:** [#379](https://github.com/bounswe/bounswe2026group6/issues/379) 
 **Description:** Verifies that the platform strictly enforces role-based access to protect sensitive user and emergency data.
 
 **Prerequisites:**
