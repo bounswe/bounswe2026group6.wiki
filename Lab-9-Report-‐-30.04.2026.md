@@ -267,7 +267,7 @@
 **Alper Kartkaya**
 - Contributed to defining the acceptance testing strategy
 - Helped structure acceptance tests and determine evaluation criteria from a user perspective
-- Created and contributed an example acceptance test for authorization and access control
+- Created and contributed an example acceptance test for authorization and access control [#379](https://github.com/bounswe/bounswe2026group6/issues/379) 
 
 **Berat Sayın**
 - Worked on the acceptance testing strategy alongside Alper
