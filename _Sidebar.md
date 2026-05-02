@@ -82,6 +82,14 @@
 - [[API Documentation with Examples|https://github.com/bounswe/bounswe2026group6/wiki/API-Documentation-with-Examples]]
 - [[UX Design|https://github.com/bounswe/bounswe2026group6/wiki/UX-Design]]
 - [[Use of Standards | https://github.com/bounswe/bounswe2026group6/wiki/Use-of-Standards]]
+- [[Requirements Review | https://github.com/bounswe/bounswe2026group6/wiki/Requirement-Review]]
+- [[Data Strategy | https://github.com/bounswe/bounswe2026group6/wiki/Data-Strategy]]
+
+## 🧪 Acceptance Tests
+- [[Acceptance Testing Strategy | https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Testing-Strategy]]
+- [[Acceptance Test: Mobile Help Request Offline-First Flow | https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Test-Mobile-Help-Request-Offline-First-Flow]]
+
+
 
 ## 🚀 Alpha Release
 - [[Alpha Release|https://github.com/bounswe/bounswe2026group6/wiki/Alpha-Release]]
