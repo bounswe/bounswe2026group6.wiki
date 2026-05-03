@@ -66,7 +66,6 @@
 - [Sequence Diagram - Gülce Tahtasız](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-3-%E2%80%90-Complete-Profile-Setup)
 - [Sequence Diagram - Rojhat Delibaş](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-3-%E2%80%90-Sign-Up-and-Email-Verification)
 
-
 ## 💻 Implementation Plan
 - [[MVP Plan|https://github.com/bounswe/bounswe2026group6/wiki/MVP-Plan]]
 - [[Final Milestone Plan|https://github.com/bounswe/bounswe2026group6/wiki/Final-Milestone-Plan]]
@@ -88,8 +87,6 @@
 ## 🧪 Acceptance Tests
 - [[Acceptance Testing Strategy | https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Testing-Strategy]]
 - [[Acceptance Test: Mobile Help Request Offline-First Flow | https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Test-Mobile-Help-Request-Offline-First-Flow]]
-
-
 
 ## 🚀 Alpha Release
 - [[Alpha Release|https://github.com/bounswe/bounswe2026group6/wiki/Alpha-Release]]
