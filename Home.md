@@ -84,5 +84,11 @@ We are Computer Engineering students working on an offline-first disaster prepar
 ## Test Plan & Coverage
 - [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group6/wiki/Test-Plan-&-Coverage)
 
+## 🧪 Acceptance Tests
+- [[Acceptance Testing Strategy | https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Testing-Strategy]]
+- [[Acceptance Test: Mobile Help Request Offline-First Flow | https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Test-Mobile-Help-Request-Offline-First-Flow]]
+
+## 🚀 Alpha Release
+- [[Alpha Release|https://github.com/bounswe/bounswe2026group6/wiki/Alpha-Release]]
 
 ---
