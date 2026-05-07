@@ -34,21 +34,22 @@ The main message is:
 
 > NEPH connects preparedness and crisis response in one deployed cross-platform system.
 
+
 ## 4. Demo Structure
 
 Total target duration: **8 minutes**
 
 | Time | Speaker | Platform | Section | Purpose |
 |---|---|---|---|---|
-| 0:00–0:45 | Speaker 1 | Verbal / Web landing | Introduction | Explain NEPH’s vision and the demo scenario. |
-| 0:45–1:45 | Speaker 2 | Web | Admin overview | Show deployed web app and admin/coordinator perspective. |
-| 1:45–2:45 | Speaker 3 | Web | Admin request monitoring | Show realistic help requests and request statuses. |
-| 2:45–3:30 | Speaker 4 | Web | Admin preparedness data | Show emergency info, gathering areas, or user/profile-related admin visibility. |
-| 3:30–4:30 | Speaker 5 | Mobile | Registered citizen flow | Show profile-based mobile usage and logged-in request flow. |
-| 4:30–5:30 | Speaker 6 | Mobile | Guest/request tracking flow | Show guest request or My Help Requests flow. |
-| 5:30–6:45 | Speaker 7 | Mobile | Responder/assigned request flow | Show assigned request and responder-side coordination. |
-| 6:45–7:30 | Speaker 1 | Web + Mobile | Cross-platform summary | Connect web admin and mobile citizen/responder flows. |
-| 7:30–8:00 | Speaker 1 / All | Verbal | Closing and backup buffer | Summarize value and handle small delays/questions. |
+| 0:00–0:25 | Speaker 1 | Verbal / Web landing | Introduction | Briefly explain NEPH’s vision and demo scenario. |
+| 0:25–1:25 | Speaker 2 | Web | Admin overview | Show deployed web app and admin/coordinator perspective. |
+| 1:25–2:40 | Speaker 3 | Web | Admin request monitoring | Show active help requests, statuses, and request details. |
+| 2:40–3:25 | Speaker 4 | Web | Emergency information and gathering areas | Show preparedness features from the web side. |
+| 3:25–4:45 | Speaker 5 | Mobile | Registered citizen request flow | Show logged-in mobile user creating a help request with profile-based data. |
+| 4:45–6:05 | Speaker 6 | Mobile | Guest request and request tracking | Show guest accessibility and My Help Requests status tracking. |
+| 6:05–7:35 | Speaker 7 | Mobile | Responder assigned request flow | Show responder-side assigned request details and coordination value. |
+| 7:35–8:00 | Speaker 1 | Verbal | Closing | Summarize the deployed cross-platform emergency workflow. |
+
 
 ## 5. User Scenarios
 
@@ -210,163 +211,160 @@ Total target duration: **8 minutes**
 - Assignments can be surfaced to the right user.
 - Mobile is useful for on-the-ground coordination.
 
+
 ## 6. Detailed 8-Minute Script
 
-### 0:00–0:45 — Introduction
+### 0:00–0:25 — Introduction
 
 **Speaker 1:**
 
-“Today we will demonstrate NEPH, our Neighborhood Emergency Preparedness Hub. NEPH is designed for two moments: before a disaster, when residents prepare their emergency information, and during a disaster, when people need to request and coordinate help quickly.”
+“Today we will demonstrate NEPH, our Neighborhood Emergency Preparedness Hub. NEPH helps neighborhoods prepare before disasters and coordinate help during crisis situations.”
 
-“Our demo follows a realistic neighborhood crisis scenario. We will first show the web admin/coordinator side, then switch to the mobile app to show the citizen and responder experience.”
+“In this demo, we will first show the web admin/coordinator side, then switch to the mobile app to show how citizens and responders use NEPH during an emergency.”
 
 **Action:**
 
-- Show the deployed web application landing page or home page.
+- Show the deployed web application.
 - Make sure the HTTPS URL is visible.
 
 ---
 
-### 0:45–1:45 — Web Admin Overview
+### 0:25–1:25 — Web Admin Overview
 
 **Speaker 2:**
 
-“We start with the web application, which is deployed and accessible through a secure public URL. In our demo story, this web side is mainly used by an admin or coordinator who needs situational awareness during a crisis.”
+“We start from the deployed web application. In our scenario, the web platform is mainly used by an admin or coordinator who needs to monitor the neighborhood during a crisis.”
 
 **Action:**
 
 1. Open the already-authenticated admin session.
 2. Navigate to the admin dashboard or admin panel.
 3. Show the main admin overview.
+4. Briefly point out the main admin sections.
 
 **Speaker 2:**
 
-“From here, the coordinator can monitor the state of the neighborhood and access the main management areas of the system.”
+“This gives the coordinator a central place to understand what is happening and manage emergency-related information.”
 
 ---
 
-### 1:45–2:45 — Web Admin Help Request Monitoring
+### 1:25–2:40 — Web Admin Help Request Monitoring
 
 **Speaker 3:**
 
-“During an emergency, multiple residents may request help at the same time. The admin side helps coordinators review these requests with realistic information such as urgency, location, request type, and status.”
+“During an emergency, multiple residents may request help at the same time. The admin panel helps coordinators review these requests in a structured way.”
 
 **Action:**
 
-1. Open the help requests list in the admin panel.
-2. Show multiple pre-populated requests.
-3. Point out different statuses such as pending and assigned.
-4. Open one request detail page.
+1. Open the admin help requests list.
+2. Show multiple pre-populated realistic requests.
+3. Point out different request statuses such as pending, assigned, and resolved if available.
+4. Open one high-urgency request.
+5. Show request type, urgency, location, requester information, and description.
+6. If available, briefly show assignment/status management.
 
 **Speaker 3:**
 
-“This request has enough information for coordination: who needs help, where they are, what kind of help they need, and how urgent the situation is. This allows the system to support real emergency decision-making rather than just collecting form submissions.”
+“This request contains the key information needed for coordination: who needs help, where they are, what kind of help they need, and how urgent it is. Instead of scattered communication, NEPH gives coordinators a structured emergency view.”
 
 ---
 
-### 2:45–3:30 — Web Preparedness and Emergency Information
+### 2:40–3:25 — Web Emergency Information and Gathering Areas
 
 **Speaker 4:**
 
-“NEPH is not only useful after a disaster happens. It also helps residents and coordinators prepare before a crisis.”
+“NEPH is not only useful after a request is created. It also supports preparedness by keeping emergency information accessible.”
 
 **Action:**
 
-1. Open emergency information, emergency numbers, or gathering areas.
-2. Show gathering areas or map markers if available.
-3. Briefly show admin-managed emergency data if available.
+1. Open emergency information or emergency numbers.
+2. Open gathering areas or the map page if available.
+3. Show realistic emergency locations or preparedness data.
+4. If admin management exists, briefly show that this information can be maintained from the web side.
 
 **Speaker 4:**
 
-“These pages make essential information easy to access. In a real crisis, users should not have to search across different sources to find emergency numbers or gathering locations.”
+“In a real crisis, users should not waste time searching for emergency numbers or gathering locations. NEPH keeps this information inside the same platform.”
 
 ---
 
-### 3:30–4:30 — Mobile Registered Citizen Flow
+### 3:25–4:45 — Mobile Registered Citizen Request Flow
 
 **Speaker 5:**
 
-“Now we switch to the mobile app. Mobile is especially important because during a crisis, people are more likely to have their phones than access to a computer.”
+“Now we switch to the mobile app. Mobile is especially important during emergencies because users are more likely to have access to their phones than a computer.”
 
 **Action:**
 
 1. Open the mobile app as a registered resident.
 2. Show the home screen.
-3. Open the user profile briefly or mention that it has already been completed.
+3. Open the profile briefly or mention that the user already completed their profile.
 4. Navigate to Request Help.
-5. Show prefilled or profile-based information.
-6. Select request type, urgency, and description.
+5. Show that profile-based information is reused or prefilled.
+6. Select emergency need type, urgency, and description.
+7. Submit the request or show a prepared successful request state.
 
 **Speaker 5:**
 
-“This user prepared their profile before the crisis. Because of that, NEPH can reuse their information and make the request process faster. The user only needs to focus on the emergency-specific details.”
+“This user prepared their profile before the crisis. Because of that, the request flow becomes faster and less stressful. The user only needs to enter the emergency-specific details.”
 
 ---
 
-### 4:30–5:30 — Mobile Guest Request and Request Tracking
+### 4:45–6:05 — Mobile Guest Request and Request Tracking
 
 **Speaker 6:**
 
-“However, NEPH should also work for people who cannot log in. During a disaster, someone may forget their password, use another person’s device, or not have an account at all.”
+“NEPH also supports people who cannot log in. During a disaster, someone may forget their password, use another person’s phone, or not have an account yet.”
 
 **Action:**
 
-1. Show guest request flow if available.
-2. Show manual fields such as name, contact, and location.
-3. Submit or show prepared success state.
-4. Then open My Help Requests for a registered user.
+1. Show guest mode or the guest request flow.
+2. Open Request Help as a guest.
+3. Show manual fields such as name, contact information, and location.
+4. Select request type and urgency.
+5. Submit the request or show the prepared success state.
+6. Switch back to a registered user’s My Help Requests page.
+7. Show pending and assigned request examples.
 
 **Speaker 6:**
 
-“The guest flow makes sure that urgent help is not blocked behind authentication. For registered users, the My Help Requests page gives visibility after submission, so they can track whether their request is still pending or already assigned.”
+“The guest flow makes sure urgent help is not blocked behind authentication. For registered users, the My Help Requests page gives feedback after submission, so users can track whether their request is pending or assigned.”
 
 ---
 
-### 5:30–6:45 — Mobile Responder Assigned Request
+### 6:05–7:35 — Mobile Responder Assigned Request Flow
 
 **Speaker 7:**
 
-“The final part of the crisis flow is the responder side. NEPH should not only collect help requests; it should also help responders understand what they need to do.”
+“The final part of the emergency workflow is the responder side. NEPH should not only collect help requests; it should also help responders understand where to go and what kind of help is needed.”
 
 **Action:**
 
-1. Switch to a prepared responder account if needed.
-2. Open Assigned Request.
-3. Show requester details, location, urgency, and need type.
-4. Show relevant health or physical details if available.
-5. Explain how this supports response coordination.
+1. Open the mobile app as a prepared responder or assigned user.
+2. Navigate to Assigned Request.
+3. Show the assigned request details.
+4. Point out requester information, location, urgency, need type, and description.
+5. Show relevant health or physical information if available.
+6. Explain how the responder can use this information during the crisis.
 
 **Speaker 7:**
 
-“This view gives the responder the important information in one place. Instead of relying on scattered communication, the responder can see who needs help, where they are, and what kind of support is needed.”
+“This screen gives the responder the important details in one place. They can see who needs help, where the person is, how urgent the situation is, and what kind of support is needed.”
 
 ---
 
-### 6:45–7:30 — Cross-Platform Validation
+### 7:35–8:00 — Closing
 
 **Speaker 1:**
 
-“What we showed is one connected emergency workflow across platforms. The web app gives admins and coordinators visibility. The mobile app supports citizens and responders during the crisis. Both platforms are connected to the same deployed system and support the same emergency story.”
+“To summarize, NEPH is a deployed, cross-platform emergency preparedness and mutual-aid platform. The web app supports admins and coordinators, while the mobile app supports citizens and responders during the crisis.”
+
+“Our final demo shows one realistic emergency workflow: preparing information, requesting help, tracking requests, and coordinating response.”
 
 **Action:**
 
-- Briefly show web admin request list again.
-- Briefly show mobile request or assigned request screen again.
-- Emphasize that the data represents a shared crisis workflow.
+- End on the admin dashboard, mobile assigned request screen, or a clean final slide.
 
----
-
-### 7:30–8:00 — Closing
-
-**Speaker 1:**
-
-“To summarize, NEPH is a deployed, cross-platform emergency preparedness and mutual-aid platform. It helps residents prepare before disasters, request help quickly during crises, track their requests, and coordinate response through admin and responder workflows.”
-
-“Our final milestone demo focuses on realistic user scenarios, live deployed functionality, and meaningful emergency data.”
-
-**Action:**
-
-- End on NEPH home page, admin dashboard, or a clean summary slide.
 
 ## 7. Demo Data Strategy
 
