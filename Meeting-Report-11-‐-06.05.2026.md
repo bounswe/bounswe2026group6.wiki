@@ -17,7 +17,7 @@
 - [X] Kağan Can  
 - [X] Ethem Erinç Cengiz  
 - [X] Rojhat Delibaş  
-- [X] Mehmet Can Gürbüz  
+- [ ] Mehmet Can Gürbüz  
 - [X] Alper Kartkaya  
 - [X] Gülce Tahtasız  
 
