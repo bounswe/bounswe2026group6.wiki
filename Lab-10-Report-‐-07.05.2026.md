@@ -5,22 +5,21 @@
 ## Individual Contributions
 
 Kagan Can
-- _No specific contributions for this lab._
+- Defined the overall demo vision, core story, and 8-minute demo structure.
+- Prepared the introduction, cross-platform summary, and closing message.
 
 Ethem Erinç Cengiz
-- _No specific contributions for this lab._
+- Planned the web admin/coordinator demo scenarios.
+- Prepared the admin dashboard, help request monitoring, and request detail flow.
 
 Rojhat Delibaş
-- _No specific contributions for this lab._
+- Planned the mobile registered citizen and guest request scenarios.
+- Prepared the Request Help and My Help Requests demo flow.
 
 Mehmet Can Gürbüz
-- _No specific contributions for this lab._
+- Planned the mobile responder scenario and assigned request flow.
+- Defined the realistic demo users, help requests, and emergency data.
 
 Alper Kartkaya
-- _No specific contributions for this lab._
-
-Berat Sayın
-- _No specific contributions for this lab._
-
-Gülce Tahtasız
-- _No specific contributions for this lab._
+- Prepared role assignments, rehearsal checklist, backup plan, and final formatting.
+- Reviewed the final demo plan to ensure all required parts were included.
