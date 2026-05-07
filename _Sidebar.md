@@ -42,7 +42,7 @@
 - [Lab 7 Report (02/04/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-7-Report-%E2%80%90-02.04.2026)
 - [Lab 8 Report (16/04/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-8-Report-%E2%80%90-16.04.2026)
 - [Lab 9 Report (30/04/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-9-Report-%E2%80%90-30.04.2026)
-- [Lab 10 Report (30/04/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-10-Report-%E2%80%90-07.05.2026)
+- [Lab 10 Report (07/05/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-10-Report-%E2%80%90-07.05.2026)
 
 
 ## 🎦 Scenarios and Mock-ups
