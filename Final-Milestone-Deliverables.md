@@ -61,47 +61,85 @@ Other deliverables due date: 16.05.2026, 22:00
       At the beginning of the project, the team was divided mainly into backend and frontend subgroups. Later, we moved toward a more full-stack working style, where team members became more involved across backend, web, and mobile responsibilities. If we had adopted this approach earlier, integration problems could have been noticed sooner and team members would have had a better understanding of the whole system. 
 
 
-
-
-
 ---
 
-# 4. Progress Based on Teamwork
+## 4. Progress Based on Teamwork
 
-## 4.1 Team Member Contributions
+### 4.1 Team Contribution Summary
 
-| Member (Surname, Name) | Core Contributions | Related PRs | Related Issues |
-|---|---|---|---|
-|  |  |  |  |
-
-## 4.2 Status of Requirements
-
-| Requirement ID | Description | Status |
+| Team Member | Contributions (Summary) | Major PRs/Issues |
 |---|---|---|
-|  |  |  |
-
-Completed = implemented + tested + documented + deployed.
+| [Member Name] | [Summary of contributions] | [PR/Issue links] |
 
 ---
 
-## 4.3 API Endpoints
+### 4.2 Status of Requirements
 
-### 4.3.1 API Documentation
+#### Completed
+
+- 1.1.1: The system supports standard users and volunteer/admin coordination flows.
+- 1.1.2.1: Users can register with unique email addresses.
+- 1.1.2.2: Users can log in using email and password.
+- 1.1.2.3: Token-based authentication is implemented.
+- 1.1.2.4: Users can securely log out.
+- 1.1.2.5: Authentication is integrated across web and mobile clients.
+- 1.1.3.1: Users can create and view announcements/posts.
+- 1.1.3.2: Users can interact with emergency-related content.
+- 1.1.4.1: Users can create emergency help requests.
+- 1.1.4.2: Help requests support category, urgency, and location information.
+- 1.1.4.3: Users can browse and track help requests.
+- 1.1.4.4: Help request details include requester and status information.
+- 1.1.4.5: Help requests can be visualized on the map.
+- 1.1.4.6: Help requests support lifecycle/status tracking.
+- 1.1.5.1: Users can update availability status.
+- 1.1.5.2: Users can manage emergency-related profile information.
+- 1.1.5.3: Users can manage privacy and visibility settings.
+- 1.1.6.1: Safety circle functionality is implemented.
+- 1.1.7.1: The mobile application supports gathering area visibility and emergency information.
+- 1.1.7.2: Offline-oriented emergency information is partially supported.
+- 1.2.1: User data is protected using backend authentication and authorization.
+- 2.3.1: Offline/local persistence support exists for selected mobile flows.
+- 2.5.1: Role-based access control is implemented for admins and standard users.
+- 2.7.1: Multi-language support infrastructure exists for mobile/web interfaces.
+
+#### In Progress
+
+- 2.1.1: Performance optimization and startup-time validation are still under evaluation.
+- 2.2.1: Full degraded/offline mode coverage requires additional testing.
+- 2.2.2: Synchronization edge cases and retry behavior require additional validation.
+- 2.3.2: Conflict-resolution behavior for offline synchronization needs further refinement.
+- 2.5.2: Additional privacy/security hardening and deployment verification are ongoing.
+- 2.6.1: Background resource and battery consumption measurements are not finalized.
+- 2.8.1: Emergency-flow usability testing under degraded conditions requires more validation.
+- 2.9.1: Low-end Android device compatibility testing is still ongoing.
+
+#### Not Started
+
+- 2.4.1: Large-scale load testing for high concurrent-user counts has not been completed.
+- 2.4.2: Stress testing under burst traffic conditions has not been finalized.
+- 2.5.5: Dedicated crisis/privacy mode is not fully implemented as a separate feature.
+- 2.6.2: Dedicated low-power mode behavior is not finalized.
+
+---
+
+### 4.3 API Endpoints
+
+#### 4.3.1 API Documentation
 
 - [Swagger UI / OpenAPI Documentation]()
 
 ---
 
-### 4.3.2 Sample Usage Scenarios
+#### 4.3.2 Sample Usage Scenarios
 
-At least four scenarios should be provided.  
-At least three scenarios must demonstrate new functionality.
+At least four scenarios are provided below.  
+Most scenarios demonstrate newly implemented functionality beyond basic data retrieval.
 
 ---
 
-### Scenario 1
+### Scenario 1: Emergency Help Request Creation
 
 #### Endpoint
 
 ```http
-POST /api/communities/{id}/posts
+POST /api/help-requests
