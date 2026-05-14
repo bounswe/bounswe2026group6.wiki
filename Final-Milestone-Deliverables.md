@@ -120,6 +120,8 @@ Other deliverables due date: 16.05.2026, 22:00
 - 2.5.5: Dedicated crisis/privacy mode is not fully implemented as a separate feature.
 - 2.6.2: Dedicated low-power mode behavior is not finalized.
 
+Completed = implemented + tested + documented + deployed.
+
 ---
 
 ### 4.3 API Endpoints
@@ -132,14 +134,179 @@ Other deliverables due date: 16.05.2026, 22:00
 
 #### 4.3.2 Sample Usage Scenarios
 
-At least four scenarios are provided below.  
-Most scenarios demonstrate newly implemented functionality beyond basic data retrieval.
+##### Scenario 1 — Emergency Help Request Creation
+
+```bash
+# Endpoint
+POST /api/help-requests
+
+# Scenario Description
+A user creates a new emergency help request including urgency level, category, and location information.
+
+# Request
+curl -X POST "https://your-api-url/api/help-requests" \
+  -H "Authorization: Bearer <token>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "title": "Need Medical Assistance",
+    "description": "An injured person requires urgent help.",
+    "category": "medical",
+    "urgency": "high",
+    "latitude": 41.084,
+    "longitude": 29.050
+  }'
+
+# Response
+{
+  "message": "Help request created successfully",
+  "requestId": 15
+}
+```
+
+##### Scenario 2 — Nearby Users Visibility
+
+```bash
+# Endpoint
+GET /api/users/nearby
+
+# Scenario Description
+A user retrieves nearby visible users in the same residential/emergency area.
+
+# Request
+curl -X GET "https://your-api-url/api/users/nearby" \
+  -H "Authorization: Bearer <token>"
+
+# Response
+{
+  "users": [
+    {
+      "id": 8,
+      "name": "Sample User",
+      "distance": 120
+    }
+  ]
+}
+```
+
+##### Scenario 3 — Safety Circle Status Update
+
+```bash
+# Endpoint
+PATCH /api/safety-circle/status
+
+# Scenario Description
+A user updates their safety status so that connected safety-circle members can monitor their condition.
+
+# Request
+curl -X PATCH "https://your-api-url/api/safety-circle/status" \
+  -H "Authorization: Bearer <token>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "status": "safe"
+  }'
+
+# Response
+{
+  "message": "Safety status updated successfully"
+}
+```
+
+##### Scenario 4 — Gathering Area Discovery
+
+```bash
+# Endpoint
+GET /api/gathering-areas
+
+# Scenario Description
+A user retrieves nearby emergency gathering areas from the mobile application.
+
+# Request
+curl -X GET "https://your-api-url/api/gathering-areas" \
+  -H "Authorization: Bearer <token>"
+
+# Response
+{
+  "areas": [
+    {
+      "name": "Beşiktaş Gathering Area",
+      "capacity": 500
+    }
+  ]
+}
+```
 
 ---
 
-### Scenario 1: Emergency Help Request Creation
+## 5. Individual Contributions
 
-#### Endpoint
+### 5.1 [Team Member Name]
 
-```http
-POST /api/help-requests
+#### Responsibilities
+
+- [Responsibility 1]
+- [Responsibility 2]
+- [Responsibility 3]
+
+#### Main Contributions
+
+- [Contribution 1]
+- [Contribution 2]
+- [Contribution 3]
+
+#### Significant Issues
+
+##### Code-Related Issues
+
+- Issue #[ID]: [Issue Title] — [Brief explanation]
+- Issue #[ID]: [Issue Title] — [Brief explanation]
+- Issue #[ID]: [Issue Title] — [Brief explanation]
+
+##### Non-Code-Related Issues
+
+- Issue #[ID]: [Issue Title] — [Brief explanation]
+- Issue #[ID]: [Issue Title] — [Brief explanation]
+- Issue #[ID]: [Issue Title] — [Brief explanation]
+
+#### Pull Requests
+
+- PR #[ID]: [PR Title] — [Brief explanation]  
+  Conflict Resolution: [No conflict occurred / Explain resolution]
+
+- PR #[ID]: [PR Title] — [Brief explanation]  
+  Conflict Resolution: [No conflict occurred / Explain resolution]
+
+- PR #[ID]: [PR Title] — [Brief explanation]  
+  Conflict Resolution: [No conflict occurred / Explain resolution]
+
+#### AI Transparency & Documentation
+
+##### Tool Summary
+
+- [Tool Name]&#58; [How the tool was used]
+- [Tool Name]&#58; [How the tool was used]
+- [Tool Name]&#58; [How the tool was used]
+
+##### Prompts
+
+- [Link to prompts stored in GitHub Wiki]
+
+#### Individual Testing Efforts
+
+- [Test Name / Commit #ID] — [Brief explanation]
+- [Test Name / Commit #ID] — [Brief explanation]
+- [Test Name / Commit #ID] — [Brief explanation]
+
+#### Additional Information
+
+- [Additional notes]
+
+---
+
+## 6. Final Software Release & Setup
+
+### Release Information
+
+- Release Tag: `final-milestone`
+- Release Link: [Link to GitHub Release]
+- Live Deployment: [Link to deployed web application]
+- Mobile APK: [Link to APK file / GitHub Release asset]
