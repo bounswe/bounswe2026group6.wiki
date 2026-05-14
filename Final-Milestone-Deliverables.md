@@ -75,11 +75,7 @@ Other deliverables due date: 16.05.2026, 22:00
 
 ### 4.2 Status of Requirements
 
-# Requirements Implementation Status
-
-_Statuses are based on the current repository implementation: backend modules, web app, Android app, migrations, and release documentation._
-
-## Completed
+#### Completed
 
 | Requirement | Status | Notes |
 | --- | --- | --- |
@@ -161,7 +157,7 @@ _Statuses are based on the current repository implementation: backend modules, w
 | 2.7.1 | Completed | Core mobile flows are implemented with native Android/Compose and local persistence. |
 | 2.7.2 | Completed | Offline-first flows support poor connectivity conditions. |
 
-## In Progress / Partially Completed
+#### In Progress / Partially Completed
 
 | Requirement | Status | Notes |
 | --- | --- | --- |
@@ -177,7 +173,7 @@ _Statuses are based on the current repository implementation: backend modules, w
 | 1.3.3.5 | In Progress | Help requests can be resolved through request/assignment flows, but a dedicated admin resolve action is not clearly exposed. |
 | 2.4.4 | In Progress | Mobile uses local persistence/session storage, but platform-backed encryption for all sensitive local data is not fully clear. |
 
-## Not Started / Not Evident
+#### Not Started / Not Evident
 
 | Requirement | Status | Notes |
 | --- | --- | --- |
