@@ -75,54 +75,115 @@ Other deliverables due date: 16.05.2026, 22:00
 
 ### 4.2 Status of Requirements
 
-#### Completed
+# Requirements Implementation Status
 
-- 1.1.1: The system supports standard users and volunteer/admin coordination flows.
-- 1.1.2.1: Users can register with unique email addresses.
-- 1.1.2.2: Users can log in using email and password.
-- 1.1.2.3: Token-based authentication is implemented.
-- 1.1.2.4: Users can securely log out.
-- 1.1.2.5: Authentication is integrated across web and mobile clients.
-- 1.1.3.1: Users can create and view announcements/posts.
-- 1.1.3.2: Users can interact with emergency-related content.
-- 1.1.4.1: Users can create emergency help requests.
-- 1.1.4.2: Help requests support category, urgency, and location information.
-- 1.1.4.3: Users can browse and track help requests.
-- 1.1.4.4: Help request details include requester and status information.
-- 1.1.4.5: Help requests can be visualized on the map.
-- 1.1.4.6: Help requests support lifecycle/status tracking.
-- 1.1.5.1: Users can update availability status.
-- 1.1.5.2: Users can manage emergency-related profile information.
-- 1.1.5.3: Users can manage privacy and visibility settings.
-- 1.1.6.1: Safety circle functionality is implemented.
-- 1.1.7.1: The mobile application supports gathering area visibility and emergency information.
-- 1.1.7.2: Offline-oriented emergency information is partially supported.
-- 1.2.1: User data is protected using backend authentication and authorization.
-- 2.3.1: Offline/local persistence support exists for selected mobile flows.
-- 2.5.1: Role-based access control is implemented for admins and standard users.
-- 2.7.1: Multi-language support infrastructure exists for mobile/web interfaces.
+_Statuses are based on the current repository implementation: backend modules, web app, Android app, migrations, and release documentation._
 
-#### In Progress
+## Completed
 
-- 2.1.1: Performance optimization and startup-time validation are still under evaluation.
-- 2.2.1: Full degraded/offline mode coverage requires additional testing.
-- 2.2.2: Synchronization edge cases and retry behavior require additional validation.
-- 2.3.2: Conflict-resolution behavior for offline synchronization needs further refinement.
-- 2.5.2: Additional privacy/security hardening and deployment verification are ongoing.
-- 2.6.1: Background resource and battery consumption measurements are not finalized.
-- 2.8.1: Emergency-flow usability testing under degraded conditions requires more validation.
-- 2.9.1: Low-end Android device compatibility testing is still ongoing.
+| Requirement | Status | Notes |
+| --- | --- | --- |
+| 1.1.1.1 | Completed | Users can specify profession. |
+| 1.1.1.2 | Completed | Users can specify expertise areas. |
+| 1.1.1.5 | Completed | Expertise/profession fields can be updated after registration. |
+| 1.1.2.1 | Completed | Email/password sign-up exists. |
+| 1.1.2.2 | Completed | Email verification flow exists. |
+| 1.1.2.5 | Completed | Terms acceptance is required. |
+| 1.1.3.1 | Completed | Height/weight are supported in profile/physical info. |
+| 1.1.3.2 | Completed | Date of birth is supported. |
+| 1.1.3.3 | Completed | Gender is supported as optional profile data. |
+| 1.1.3.4 | Completed | Physical information can be updated. |
+| 1.1.4.1 | Completed | Medical history/conditions are supported. |
+| 1.1.4.2 | Completed | Chronic diseases are supported. |
+| 1.1.4.3 | Completed | Allergies are supported. |
+| 1.1.4.4 | Completed | Medications are supported. |
+| 1.1.4.5 | Completed | Blood type is supported. |
+| 1.1.4.6 | Completed | Health information can be updated. |
+| 1.1.5.1 | Completed | Country/city and administrative location fields are supported. |
+| 1.1.5.2 | Completed | Optional current location sharing is supported. |
+| 1.1.5.3 | Completed | Location information can be updated. |
+| 1.1.6.1 | Completed | Privacy settings control visible profile/location/health data. |
+| 1.1.6.4 | Completed | Account deletion / soft deletion flow exists. |
+| 1.1.6.5 | Completed | Location visibility controls exist. |
+| 1.1.6.6 | Completed | Health information visibility controls exist. |
+| 1.1.7.2 | Completed | Notification system supports assignments, announcements, and emergency-related updates. |
+| 1.2.1.1 | Completed | Volunteers can activate Available to Help status. |
+| 1.2.1.2 | Completed | Volunteers can deactivate availability. |
+| 1.2.2.1 | Completed | Availability changes are stored locally while offline. |
+| 1.2.2.2 | Completed | Availability changes sync after reconnect. |
+| 1.2.2.3 | Completed | Help requests can be created offline. |
+| 1.2.2.4 | Completed | Help request need type is supported. |
+| 1.2.2.5 | Completed | Help request description is supported. |
+| 1.2.2.6 | Completed | Low-context/default handling exists for missing request details. |
+| 1.2.2.7 | Completed | Help requests are stored locally until connectivity returns. |
+| 1.2.2.8 | Completed | Pending help requests synchronize automatically. |
+| 1.2.2.9 | Completed | Matching can occur after synced requests reach the backend. |
+| 1.2.2.10 | Completed | Mobile UI displays local/sync status. |
+| 1.2.2.11 | Completed | Offline sync worker handles automatic synchronization. |
+| 1.2.2.12 | Completed | Manual refresh/sync-like actions exist in relevant screens. |
+| 1.2.3.1 | Completed | Active help requests are evaluated for assignment. |
+| 1.2.3.2 | Completed | Assignment considers availability, distance, urgency, and expertise signals. |
+| 1.2.3.4 | Completed | Request status lifecycle is displayed. |
+| 1.2.3.5 | Completed | Assigned helper can cancel assignment. |
+| 1.2.3.6 | Completed | Requester/helper flows support resolving requests. |
+| 1.2.4.1 | Completed | Help request details and urgency are visible. |
+| 1.2.4.2 | Completed | Help requests have map/location views. |
+| 1.2.4.4 | Completed | Assigned helper information is visible to requester. |
+| 1.2.4.5 | Completed | Users can view and track their own help requests. |
+| 1.2.5.1 | Completed | Matched users can access contact information. |
+| 1.2.5.2 | Completed | Contact access is limited through assignment/request ownership flows. |
+| 1.3.1.1 | Completed | Web landing/home page exists. |
+| 1.3.1.2 | Completed | Emergency numbers page exists. |
+| 1.3.1.3 | Completed | Gathering areas map exists. |
+| 1.3.1.4 | Completed | News and announcements are available. |
+| 1.3.2.1 | Completed | Web login and profile update flows exist. |
+| 1.3.2.2 | Completed | Operational emergency actions are mainly mobile-focused. |
+| 1.3.3.1 | Completed | Admins can view registered users. |
+| 1.3.3.2 | Completed | Admins can view help requests/statuses. |
+| 1.3.3.3 | Completed | Admins can ban/suspend users. |
+| 1.3.3.6 | Completed | Admins can create/update/delete announcements. |
+| 1.3.3.7 | Completed | Admin stats and emergency overview endpoints exist. |
+| 1.4.1.1 | Completed | In-app notifications and notification list exist. |
+| 1.4.1.2 | Completed | Request and assignment statuses are displayed. |
+| 2.1.1 | Completed | Background sync is handled without blocking main UI flows. |
+| 2.2.1 | Completed | Mobile app supports cached/offline critical flows. |
+| 2.2.2 | Completed | Sync retry/backoff behavior exists through WorkManager policies. |
+| 2.2.3 | Completed | Room persistence restores local state after restart. |
+| 2.2.4 | Completed | Critical offline writes are persisted before sync. |
+| 2.3.1 | Completed | Offline local storage and later sync are implemented. |
+| 2.3.2 | Completed | Deterministic conflict/recovery policies exist. |
+| 2.3.3 | Completed | Local/server consistency is restored after synchronization. |
+| 2.4.1 | Completed | Production deployment uses HTTPS endpoints. |
+| 2.4.2 | Completed | Admin capabilities are protected by role-based middleware. |
+| 2.4.3 | Completed | Privacy controls and optional location sharing reduce unnecessary exposure. |
+| 2.5.1 | Completed | Offline/sync states are shown in mobile flows. |
+| 2.6.1 | Completed | Emergency events use consistent timestamps in backend/offline records. |
+| 2.7.1 | Completed | Core mobile flows are implemented with native Android/Compose and local persistence. |
+| 2.7.2 | Completed | Offline-first flows support poor connectivity conditions. |
 
-#### Not Started
+## In Progress / Partially Completed
 
-- 2.4.1: Large-scale load testing for high concurrent-user counts has not been completed.
-- 2.4.2: Stress testing under burst traffic conditions has not been finalized.
-- 2.5.5: Dedicated crisis/privacy mode is not fully implemented as a separate feature.
-- 2.6.2: Dedicated low-power mode behavior is not finalized.
+| Requirement | Status | Notes |
+| --- | --- | --- |
+| 1.1.1.3 | In Progress | Users can declare skills/expertise and volunteer categories, but a full “resources/supplies offered” workflow is limited. |
+| 1.1.1.4 | In Progress | Expertise has verification fields, but a complete verification workflow is not fully visible. |
+| 1.1.1.6 | In Progress | Verified/unverified expertise is represented in data, but end-to-end UX appears partial. |
+| 1.1.2.3 | In Progress | Full name is supported in profile completion, not necessarily in the initial sign-up step. |
+| 1.1.2.4 | In Progress | Phone number is supported in profile completion, not necessarily in the initial sign-up step. |
+| 1.1.6.2 | In Progress | Sensitive data is stored with access controls, but full secure-storage guarantees are not fully documented. |
+| 1.1.6.3 | In Progress | Passwords are hashed and HTTPS is used, but field-level encryption for personal/health data is not clearly implemented. |
+| 1.2.3.3 | In Progress | Matching considers expertise/availability, but strict matching against every skill/resource category is partial. |
+| 1.2.4.3 | In Progress | Users can become available and be assigned, but a separate “offer to help” submission flow is not fully implemented. |
+| 1.3.3.5 | In Progress | Help requests can be resolved through request/assignment flows, but a dedicated admin resolve action is not clearly exposed. |
+| 2.4.4 | In Progress | Mobile uses local persistence/session storage, but platform-backed encryption for all sensitive local data is not fully clear. |
 
-Completed = implemented + tested + documented + deployed.
+## Not Started / Not Evident
 
----
+| Requirement | Status | Notes |
+| --- | --- | --- |
+| 1.1.7.1 | Not Started | A full user-facing report/flag mechanism is not evident in current routes/UI. |
+| 1.3.3.4 | Not Started | Dedicated admin assignment override functionality is not evident. |
+
 
 ### 4.3 API Endpoints
 
