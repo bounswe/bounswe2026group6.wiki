@@ -9,18 +9,18 @@ Other deliverables due date: 16.05.2026, 22:00
 
 ## Weekly Meetings
 
-- [Weekly Meeting 1 (16.02.2026)]()
-- [Weekly Meeting 2 (25.02.2026)]()
-- [Weekly Meeting 3 (04.03.2026)]()
-- [Weekly Meeting 4 (11.03.2026)]()
-- [Weekly Meeting 5 (18.03.2026)]()
-- [Weekly Meeting 6 (25.03.2026)]()
-- [Weekly Meeting 7 (01.04.2026)]()
-- [Weekly Meeting 8 (08.04.2026)]()
-- [Weekly Meeting 9 (15.04.2026)]()
-- [Weekly Meeting 10 (29.04.2026)]()
-- [Weekly Meeting 11 (06.05.2026)]()
-- [Weekly Meeting 12 (13.05.2026)]()
+- [Weekly Meeting 1 (16.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-1-%E2%80%90-16.02.2026)
+- [Weekly Meeting 2 (25.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-2-%E2%80%90-25.02.2026)
+- [Weekly Meeting 3 (04.03.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-3-%E2%80%90-04.03.2026)
+- [Weekly Meeting 4 (11.03.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-3-%E2%80%90-04.03.2026)
+- [Weekly Meeting 5 (18.03.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-5-%E2%80%90-18.03.2026)
+- [Weekly Meeting 6 (25.03.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-6-%E2%80%90-25.03.2026)
+- [Weekly Meeting 7 (01.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-7-%E2%80%90-01.04.2026)
+- [Weekly Meeting 8 (08.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-8-%E2%80%90-08.04.2026)
+- [Weekly Meeting 9 (15.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-9-%E2%80%90-15.04.2026)
+- [Weekly Meeting 10 (29.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-10-%E2%80%90-29.04.2026)
+- [Weekly Meeting 11 (06.05.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-11-%E2%80%90-06.05.2026)
+- [Weekly Meeting 12 (13.05.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-12-%E2%80%90-13.05.2026)
 
 ---
 
