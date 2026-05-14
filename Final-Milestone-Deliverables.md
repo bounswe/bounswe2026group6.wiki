@@ -40,11 +40,7 @@ Other deliverables due date: 16.05.2026, 22:00
 
 # 3. Project Review
 
-## 3.1 Executive Summary
-
-## Project Review
-
-### Executive Summary
+## Executive Summary
 
 1. **Project Status Summary:**  
    The project reached its final milestone with the main backend, web, and Android mobile components implemented. NEPH provides an emergency coordination platform focused on disaster preparedness and response, including user authentication, profile and privacy management, emergency help requests, volunteer availability, safety circles, nearby visible users, gathering areas, notifications, and admin monitoring flows.
