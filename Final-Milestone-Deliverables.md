@@ -7,17 +7,20 @@ Other deliverables due date: 16.05.2026, 22:00
 
 # 1. Meeting Notes
 
-- [2026-02-18: Weekly Meeting #1]()
-- [2026-02-18: Customer Meeting #1]()
-- [2026-02-25: Stakeholder Meeting]()
-- [2026-02-25: Weekly Meeting #2]()
-- [2026-03-04: Weekly Meeting #3]()
-- [2026-03-11: Weekly Meeting #4]()
-- [2026-04-01: Weekly Meeting #5]()
-- [2026-04-15: Weekly Meeting #6]()
-- [2026-04-22: Weekly Meeting #7]()
-- [2026-04-29: Weekly Meeting #8]()
-- [2026-05-06: Weekly Meeting #9]()
+## Weekly Meetings
+
+- [Weekly Meeting 1 (16.02.2026)]()
+- [Weekly Meeting 2 (25.02.2026)]()
+- [Weekly Meeting 3 (04.03.2026)]()
+- [Weekly Meeting 4 (11.03.2026)]()
+- [Weekly Meeting 5 (18.03.2026)]()
+- [Weekly Meeting 6 (25.03.2026)]()
+- [Weekly Meeting 7 (01.04.2026)]()
+- [Weekly Meeting 8 (08.04.2026)]()
+- [Weekly Meeting 9 (15.04.2026)]()
+- [Weekly Meeting 10 (29.04.2026)]()
+- [Weekly Meeting 11 (06.05.2026)]()
+- [Weekly Meeting 12 (13.05.2026)]()
 
 ---
 
