@@ -42,29 +42,28 @@ Other deliverables due date: 16.05.2026, 22:00
 
 ## 3.1 Executive Summary
 
-### 3.1.1 Project Status Summary
+## Project Review
 
-Buraya genel proje durumunun özeti gelecek.
+### Executive Summary
 
-### 3.1.2 Status of Deliverables
+1. **Project Status Summary:**  
+   The project reached its final milestone with the main backend, web, and Android mobile components implemented. NEPH provides an emergency coordination platform focused on disaster preparedness and response, including user authentication, profile and privacy management, emergency help requests, volunteer availability, safety circles, nearby visible users, gathering areas, notifications, and admin monitoring flows.
 
-Buraya tüm deliverable’ların durumları gelecek.
+2. **Deliverable Status:**  
+   The final deliverables include the deployed web application, deployed backend API, Android APK release, final demo data, release notes, setup documentation, and project documentation. The system is available through the production web and backend deployments, while the Android application is delivered as a signed APK.
 
-### 3.1.3 Final Release Notes
+3. **Final Release Notes:**  
+   The final release includes the web admin/dashboard experience, backend API routes, Android mobile application, Docker-based local deployment setup, PostgreSQL migration flow, and final Boğaziçi demo seed data. The release supports emergency help request creation, volunteer assignment visibility, assigned request tracking, safety status updates, safety circles, nearby user awareness, gathering area discovery, announcements, and notification-related flows.
 
-Buraya v1.0.0 final release notları gelecek.
+4. **Process Improvements:**  
+   Throughout the project, the team improved its Git workflow, issue and pull request management, subgroup coordination, API-contract discipline, documentation quality, and testing practices. Backend, web, and mobile subgroups became more aligned over time through shared data contracts, integration testing, and release-focused verification.
 
-### 3.1.4 Process Changes Since Previous Milestones
+5. **Final Milestone Demo Reflections:**  
+   The final milestone demo showed that the main user journeys work across the project components. The demo scenarios connected mobile emergency flows, volunteer response, safety circle awareness, nearby residential-area users, gathering areas, admin coordination, announcements, and live help request visibility. Preparing the demo also helped the team identify final data needs, UI polish points, and the importance of having reliable demo seed data.
 
-Buraya süreçte yapılan değişiklikler ve etkileri gelecek.
+6. **What Could Have Been Done Differently:**  
+   The team could have started integration and cross-platform testing earlier, especially between backend APIs and Android flows. More frequent synchronization between backend, web, and mobile subgroups would have reduced last-minute compatibility checks. In addition, demo data preparation could have been planned earlier so that scenario-specific users, locations, statuses, and assignments were ready before the final presentation week.
 
-### 3.1.5 Final Milestone Demo Reflections
-
-Buraya demo sonrası refleksiyonlar gelecek.
-
-### 3.1.6 What Could Have Been Done Differently at the Start
-
-Buraya proje başlangıcında farklı yapılabilecek şeyler gelecek.
 
 ---
 
