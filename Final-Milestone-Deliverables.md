@@ -28,12 +28,12 @@ Other deliverables due date: 16.05.2026, 22:00
 
 ## 2.1 Final SRS
 
-[Software Requirements Specification]()
+[Software Requirements Specification](https://github.com/bounswe/bounswe2026group6/wiki/Requirements)
 
 ## 2.2 Final Design
 
-- [UML Class Diagrams]()
-- [Use Case Diagrams]()
+- [UML Class Diagrams](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
+- [Use Case Diagrams](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-(Final))
 - [Sequence Diagrams]()
 
 ---
