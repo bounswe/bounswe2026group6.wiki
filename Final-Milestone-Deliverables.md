@@ -58,7 +58,10 @@ Other deliverables due date: 16.05.2026, 22:00
    The final milestone demo showed that the main user journeys work across the project components. The demo scenarios connected mobile emergency flows, volunteer response, safety circle awareness, nearby residential-area users, gathering areas, admin coordination, announcements, and live help request visibility. Preparing the demo also helped the team identify final data needs, UI polish points, and the importance of having reliable demo seed data.
 
 6. **What Could Have Been Done Differently:**  
-   The team could have started integration and cross-platform testing earlier, especially between backend APIs and Android flows. More frequent synchronization between backend, web, and mobile subgroups would have reduced last-minute compatibility checks. In addition, demo data preparation could have been planned earlier so that scenario-specific users, locations, statuses, and assignments were ready before the final presentation week.
+      At the beginning of the project, the team was divided mainly into backend and frontend subgroups. Later, we moved toward a more full-stack working style, where team members became more involved across backend, web, and mobile responsibilities. If we had adopted this approach earlier, integration problems could have been noticed sooner and team members would have had a better understanding of the whole system. 
+
+
+
 
 
 ---
