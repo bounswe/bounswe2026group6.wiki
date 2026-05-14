@@ -34,7 +34,7 @@ Other deliverables due date: 16.05.2026, 22:00
 
 - [UML Class Diagrams](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
 - [Use Case Diagrams](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-(Final))
-- [Sequence Diagrams]()
+- [Sequence Diagrams]() : link required
 
 ---
 
