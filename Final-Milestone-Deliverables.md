@@ -354,6 +354,167 @@ curl -X POST "https://api.neph.app/api/notifications/admin/broadcast/emergency" 
 
 ---
 
+## 4. User Interface / User Experience
+
+### 4.1 UI Code References
+
+The repository code links for the implemented web and Android user interface designs are provided in the following wiki page:
+
+- [Final UI UX Code References](https://github.com/bounswe/bounswe2026group6/wiki/Final-UI-UX-Code-References)
+
+### 4.2 Screenshots of New or Significantly Modified Interfaces
+
+Screenshots of the new or significantly modified interfaces developed in the final milestone are provided below.
+
+#### Web Application Screenshots
+
+- Admin emergency overview: [Screenshot link required]
+- Admin emergency history: [Screenshot link required]
+- Admin emergency analytics / insights: [Screenshot link required]
+- Admin deployment monitoring: [Screenshot link required]
+- Admin announcements management: [Screenshot link required]
+- Gathering areas map: [Screenshot link required]
+- News / announcements page: [Screenshot link required]
+- Privacy and security page: [Screenshot link required]
+
+#### Android Mobile Application Screenshots
+
+- Home screen with safety and emergency actions: [Screenshot link required]
+- Request help flow: [Screenshot link required]
+- My help requests / request tracking: [Screenshot link required]
+- Assigned request screen: [Screenshot link required]
+- Safety circles screen: [Screenshot link required]
+- Nearby visible users screen: [Screenshot link required]
+- Gathering areas screen: [Screenshot link required]
+- Notifications screen: [Screenshot link required]
+- Privacy and security screen: [Screenshot link required]
+
+---
+
+## 5. Utilized Standards
+
+### 5.1 Summary
+
+The project applies the following W3C and web-related standards in the final release:
+
+| Standard | Where It Is Applied | Evidence |
+| --- | --- | --- |
+| WCAG 2.1 | Web and Android UI accessibility decisions such as readable labels, clear validation messages, contrast, predictable navigation, and structured forms | [Final UI UX Code References](https://github.com/bounswe/bounswe2026group6/wiki/Final-UI-UX-Code-References) |
+| HTML Living Standard / Semantic HTML | Web application pages, form structure, layout structure, and navigational elements | [Web app source](https://github.com/bounswe/bounswe2026group6/tree/main/web/src) |
+| WAI-ARIA / Accessible Interaction Patterns | Buttons, inputs, form controls, navigation components, and interactive UI elements | [Web UI components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui) |
+| Responsive Web Design Principles | Web pages and shared layout components for different viewport sizes | [Web layout components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/layout) |
+
+### 5.2 Deep Dive
+
+#### WCAG 2.1
+
+**Standard:** WCAG 2.1  
+**Relevant code:**  
+- [Web UI components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui)
+- [Android shared UI components](https://github.com/bounswe/bounswe2026group6/tree/main/android/app/src/main/java/com/neph/ui/components)
+
+**Implementation evidence:**  
+The UI uses clear section headings, readable labels, direct validation messages, high-contrast text/background combinations, predictable button placement, and grouped forms. These choices support users who may interact with the system under emergency conditions.
+
+**Reasoning:**  
+Since NEPH is used for emergency preparedness and response, accessibility and clarity are critical. WCAG-aligned design choices reduce cognitive load and make core flows easier to complete quickly.
+
+#### Semantic HTML and Accessible Web Structure
+
+**Standard:** HTML Living Standard / Semantic HTML  
+**Relevant code:**  
+- [Web pages](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/app)
+- [Web layout components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/layout)
+
+**Implementation evidence:**  
+The web application is organized into page-level routes, reusable layout components, form components, navigation components, and section-based content structures.
+
+**Reasoning:**  
+Semantic and structured page composition improves maintainability, readability, navigation, and accessibility across the web application.
+
+#### WAI-ARIA / Accessible Interaction Patterns
+
+**Standard:** WAI-ARIA  
+**Relevant code:**  
+- [Buttons](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/buttons)
+- [Inputs](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/inputs)
+- [Selection controls](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/selection)
+
+**Implementation evidence:**  
+Reusable UI controls are used consistently for buttons, inputs, checkboxes, radio groups, toggles, dropdowns, and text areas.
+
+**Reasoning:**  
+Using consistent accessible interaction patterns helps users understand how to complete actions across authentication, profile, privacy, admin, and emergency flows.
+
+---
+
+## 6. Testing & Quality Assurance
+
+### 6.1 Test Execution Summary
+
+Verbose test reports for the final release are provided below.
+
+| Layer | Report Format | Report Link |
+| --- | --- | --- |
+| Backend API | XML / HTML | [Backend test report link required] |
+| Web Application | XML / HTML | [Web test report link required] |
+| Mobile Application | XML / HTML | [Android test report link required] |
+
+### 6.2 New Test Evidence
+
+#### Backend API Tests
+
+Relevant backend tests include unit and integration coverage for authentication, profiles, help requests, availability, assignments, notifications, announcements, safety status, safety circles, gathering areas, operational location, location, and admin emergency monitoring.
+
+- [Backend unit tests](https://github.com/bounswe/bounswe2026group6/tree/main/backend/tests/unit)
+- [Backend integration tests](https://github.com/bounswe/bounswe2026group6/tree/main/backend/tests/integration)
+
+#### Web Application Tests
+
+Relevant web tests cover final user flows such as admin dashboard views, admin users, admin history, admin insights, deployment monitoring, gathering areas, help request map, profile/privacy, navigation, onboarding, news fallback, theme toggle, and password reset.
+
+- [Web E2E tests](https://github.com/bounswe/bounswe2026group6/tree/main/web/e2e)
+
+#### Mobile Application Tests
+
+Relevant Android tests cover offline sync, request help, profile/location payloads, safety status, safety circles, nearby users, gathering areas, help request map filtering, assigned request mapping, notifications-related flows, onboarding, and authenticated E2E behavior.
+
+- [Android unit tests](https://github.com/bounswe/bounswe2026group6/tree/main/android/app/src/test)
+- [Android instrumentation / E2E tests](https://github.com/bounswe/bounswe2026group6/tree/main/android/app/src/androidTest)
+
+### 6.3 Impact Analysis
+
+#### Coverage
+
+The final test suite covers critical new functionality including safety status updates, safety circles, nearby visible users, announcements, notifications, admin emergency monitoring, gathering areas, offline synchronization, and mobile request-help flows.
+
+#### Bug Detection
+
+The tests helped catch regressions and edge cases around validation, request payload mapping, offline synchronization, location handling, admin data views, and mobile/web integration behavior.
+
+#### Readiness
+
+The combination of backend integration tests, web E2E tests, Android unit tests, and Android instrumentation tests provides confidence that the final release is stable enough for the official final milestone release.
+
+---
+
+## 7. Demo Reflections & Notes
+
+The final demo focused on realistic emergency preparedness and response scenarios across the web, backend, and Android application. The demo showed that the main user journeys work together across components, including help request creation, volunteer availability, assigned request tracking, safety status updates, safety circle awareness, nearby visible users, gathering areas, announcements, notifications, and admin monitoring.
+
+### Notes Taken During Demo Preparation
+
+- Demo scenarios required carefully prepared seed data so that safety circles, nearby users, location visibility, and help request flows could be shown reliably.
+- Privacy settings were important for the nearby users scenario because users should only appear when visibility rules allow it.
+- Admin dashboards and announcement flows helped demonstrate the web-side operational role of the system.
+- Mobile flows were especially important for emergency actions such as requesting help, viewing assignments, checking safety status, and finding gathering areas.
+
+### Reflections
+
+Preparing the final demo helped the team identify the importance of end-to-end data consistency between backend, web, and mobile clients. It also showed that emergency-domain features are most convincing when demonstrated as connected workflows rather than isolated screens. The team learned that demo readiness depends not only on implemented features, but also on realistic mock data, stable deployment, clear UI states, and well-documented setup instructions.
+
+---
+
 ## 5. Individual Contributions
 
 ### 5.1 [Team Member Name]
