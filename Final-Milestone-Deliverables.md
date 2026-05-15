@@ -185,110 +185,170 @@ Other deliverables due date: 16.05.2026, 22:00
 
 #### 4.3.1 API Documentation
 
-- [Swagger UI / OpenAPI Documentation]()
+- [API Documentation](https://github.com/bounswe/bounswe2026group6/wiki/Final-API-Documentation)
 
 ---
 
 #### 4.3.2 Sample Usage Scenarios
 
-##### Scenario 1 — Emergency Help Request Creation
+##### Scenario 1: User Checks In to a Safety Circle
+
+**Endpoint:** `PATCH /api/safety-circles/{circleId}/check-in`
+
+**Scenario Description:** A user marks themselves as safe, shares their location, and the circle detail is returned with updated member safety information.
+
+**Request**
 
 ```bash
-# Endpoint
-POST /api/help-requests
-
-# Scenario Description
-A user creates a new emergency help request including urgency level, category, and location information.
-
-# Request
-curl -X POST "https://your-api-url/api/help-requests" \
-  -H "Authorization: Bearer <token>" \
+curl -X PATCH "https://api.neph.app/api/safety-circles/demo_scenario2_circle_alper_family/check-in" \
+  -H "Authorization: Bearer <ACCESS_TOKEN>" \
   -H "Content-Type: application/json" \
   -d '{
-    "title": "Need Medical Assistance",
-    "description": "An injured person requires urgent help.",
-    "category": "medical",
-    "urgency": "high",
-    "latitude": 41.084,
-    "longitude": 29.050
+    "status": "safe",
+    "shareLocationConsent": true,
+    "note": "I am safe near the gathering area.",
+    "location": {
+      "latitude": 41.0842,
+      "longitude": 29.0211,
+      "accuracyMeters": 18,
+      "source": "gps",
+      "capturedAt": "2026-05-15T10:05:00.000Z"
+    }
   }'
-
-# Response
-{
-  "message": "Help request created successfully",
-  "requestId": 15
-}
 ```
 
-##### Scenario 2 — Nearby Users Visibility
+**Response**
 
-```bash
-# Endpoint
-GET /api/users/nearby
-
-# Scenario Description
-A user retrieves nearby visible users in the same residential/emergency area.
-
-# Request
-curl -X GET "https://your-api-url/api/users/nearby" \
-  -H "Authorization: Bearer <token>"
-
-# Response
+```json
 {
-  "users": [
+  "safetyStatus": {
+    "userId": "demo_scenario2_alper",
+    "status": "safe",
+    "shareLocationConsent": true,
+    "note": "I am safe near the gathering area.",
+    "latitude": 41.0842,
+    "longitude": 29.0211,
+    "updatedAt": "2026-05-15T10:05:02.000Z"
+  },
+  "circle": {
+    "circleId": "demo_scenario2_circle_alper_family",
+    "name": "Alper Family",
+    "ownerUserId": "demo_scenario2_alper"
+  },
+  "members": [
     {
-      "id": 8,
-      "name": "Sample User",
-      "distance": 120
+      "userId": "demo_scenario2_alper",
+      "role": "owner",
+      "status": "safe"
+    },
+    {
+      "userId": "demo_scenario2_sibling",
+      "role": "member",
+      "status": "not_safe"
     }
   ]
 }
 ```
 
-##### Scenario 3 — Safety Circle Status Update
+##### Scenario 2: Nearby Visible Users for Emergency Awareness
+
+**Endpoint:** `GET /api/safety-status/visible?nearby=true`
+
+**Scenario Description:** A user views nearby people whose privacy settings and safety status make them visible in the same residential area.
+
+**Request**
 
 ```bash
-# Endpoint
-PATCH /api/safety-circle/status
+curl "https://api.neph.app/api/safety-status/visible?nearby=true" \
+  -H "Authorization: Bearer <ACCESS_TOKEN>"
+```
 
-# Scenario Description
-A user updates their safety status so that connected safety-circle members can monitor their condition.
+**Response**
 
-# Request
-curl -X PATCH "https://your-api-url/api/safety-circle/status" \
-  -H "Authorization: Bearer <token>" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "status": "safe"
-  }'
-
-# Response
+```json
 {
-  "message": "Safety status updated successfully"
+  "safetyStatuses": [
+    {
+      "userId": "demo_scenario2_rojhat",
+      "firstName": "Rojhat",
+      "lastName": "Demo",
+      "status": "safe",
+      "note": "I am safe and nearby.",
+      "profileVisibility": "PUBLIC",
+      "locationVisibility": "PUBLIC",
+      "city": "Istanbul",
+      "district": "Besiktas",
+      "neighborhood": "Levazim",
+      "updatedAt": "2026-05-15T10:06:00.000Z"
+    }
+  ]
 }
 ```
 
-##### Scenario 4 — Gathering Area Discovery
+##### Scenario 3: Admin Publishes an Emergency Announcement
+
+**Endpoint:** `POST /api/admin/announcements`
+
+**Scenario Description:** An admin creates a public announcement that can be shown on the web and mobile clients.
+
+**Request**
 
 ```bash
-# Endpoint
-GET /api/gathering-areas
+curl -X POST "https://api.neph.app/api/admin/announcements" \
+  -H "Authorization: Bearer <ADMIN_ACCESS_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "title": "Water distribution point updated",
+    "content": "The temporary water distribution point has moved to Akatlar Culture Center."
+  }'
+```
 
-# Scenario Description
-A user retrieves nearby emergency gathering areas from the mobile application.
+**Response**
 
-# Request
-curl -X GET "https://your-api-url/api/gathering-areas" \
-  -H "Authorization: Bearer <token>"
-
-# Response
+```json
 {
-  "areas": [
-    {
-      "name": "Beşiktaş Gathering Area",
-      "capacity": 500
-    }
-  ]
+  "announcement": {
+    "announcementId": "ann_2c8f1b",
+    "title": "Water distribution point updated",
+    "content": "The temporary water distribution point has moved to Akatlar Culture Center.",
+    "createdByUserId": "admin_001",
+    "createdAt": "2026-05-15T10:10:00.000Z",
+    "updatedAt": "2026-05-15T10:10:00.000Z"
+  }
+}
+```
+
+##### Scenario 4: Admin Sends a Location-Based Emergency Broadcast
+
+**Endpoint:** `POST /api/notifications/admin/broadcast/emergency`
+
+**Scenario Description:** An admin sends an emergency broadcast notification to users within a radius of an incident location.
+
+**Request**
+
+```bash
+curl -X POST "https://api.neph.app/api/notifications/admin/broadcast/emergency" \
+  -H "Authorization: Bearer <ADMIN_ACCESS_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "title": "Aftershock warning",
+    "body": "Please move away from damaged buildings and follow official instructions.",
+    "location": {
+      "latitude": 41.0842,
+      "longitude": 29.0211,
+      "radiusKm": 3
+    },
+    "maxRecipients": 5000
+  }'
+```
+
+**Response**
+
+```json
+{
+  "broadcastId": "broadcast_8df1e0d1-9db2-40d7-b66d-4a6f9c7f6b1",
+  "recipientCount": 12,
+  "deliveredCount": 12
 }
 ```
 
