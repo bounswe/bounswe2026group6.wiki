@@ -490,15 +490,24 @@ The web application must remain usable across different screen sizes and device 
 
 ### 4.6. Testing & Quality Assurance
 
-#### 4.6.1 Test Execution Summary
+#### 4.6.1 Test Execution Reports
 
-Verbose test reports for the final release are provided below.
+The project uses GitHub Actions workflows to validate the backend API, web application, Android application, and end-to-end user flows. The commands used by CI are documented in the workflow files.
 
-| Layer | Report Format | Report Link |
+| Layer | CI / Report Evidence | Commands / Scope |
 | --- | --- | --- |
-| Backend API | XML / HTML | [Backend test report link required] |
-| Web Application | XML / HTML | [Web test report link required] |
-| Mobile Application | XML / HTML | [Android test report link required] |
+| Backend API | [Backend CI](https://github.com/bounswe/bounswe2026group6/actions/workflows/backend-ci.yml) | `npm run test:unit`, `npm run test:integration` |
+| Web Application | [Web CI](https://github.com/bounswe/bounswe2026group6/actions/workflows/web-ci.yml) | `npm run build` |
+| End-to-End Tests | [E2E CI](https://github.com/bounswe/bounswe2026group6/actions/workflows/e2e-ci.yml) | `npm run test:e2e`, Playwright report artifacts |
+| Mobile Unit Tests | [Android CI](https://github.com/bounswe/bounswe2026group6/actions/workflows/android-ci.yml) | `./gradlew :app:testE2eUnitTest` |
+| Mobile APK Build Check | [Android CI](https://github.com/bounswe/bounswe2026group6/actions/workflows/android-ci.yml) | `./gradlew :app:assembleE2e`, `./gradlew :app:assembleE2eAndroidTest` |
+
+Backend and Android tests were also executed locally during final report preparation.
+
+| Layer | Local Result Summary |
+| --- | --- |
+| Backend API Unit Tests | 27 test suites passed, 367 tests passed, 0 failed |
+| Android Unit Tests | 27 test suites passed, 176 tests passed, 0 failed |
 
 #### 4.6.2 New Test Evidence
 
@@ -517,7 +526,7 @@ Relevant web tests cover final user flows such as admin dashboard views, admin u
 
 ##### Mobile Application Tests
 
-Relevant Android tests cover offline sync, request help, profile/location payloads, safety status, safety circles, nearby users, gathering areas, help request map filtering, assigned request mapping, notifications-related flows, onboarding, and authenticated E2E behavior.
+Relevant Android tests cover offline sync, request help, profile/location payloads, safety status, safety circles, nearby users, gathering areas, help request map filtering, assigned request mapping, onboarding, and authenticated E2E behavior.
 
 - [Android unit tests](https://github.com/bounswe/bounswe2026group6/tree/main/android/app/src/test)
 - [Android instrumentation / E2E tests](https://github.com/bounswe/bounswe2026group6/tree/main/android/app/src/androidTest)
@@ -526,15 +535,15 @@ Relevant Android tests cover offline sync, request help, profile/location payloa
 
 ##### Coverage
 
-The final test suite covers critical new functionality including safety status updates, safety circles, nearby visible users, announcements, notifications, admin emergency monitoring, gathering areas, offline synchronization, and mobile request-help flows.
+The test suite covers critical final functionality including safety status updates, safety circles, nearby visible users, announcements, notifications, admin emergency monitoring, gathering areas, offline synchronization, and mobile request-help flows.
 
 ##### Bug Detection
 
-The tests helped catch regressions and edge cases around validation, request payload mapping, offline synchronization, location handling, admin data views, and mobile/web integration behavior.
+The tests helped protect the project against regressions and edge cases around invalid request payloads, status transitions, location data, offline synchronization conflicts, Android repository-to-API payload mapping, admin dashboard data loading, map behavior, and privacy/visibility logic.
 
 ##### Readiness
 
-The combination of backend integration tests, web E2E tests, Android unit tests, and Android instrumentation tests provides confidence that the final release is stable enough for the official final milestone release.
+The CI workflows and local test reports provide evidence that the final release was validated across backend, web, mobile, and end-to-end layers. Together, they support the stability of the final demo scenarios and the core emergency preparedness flows expected from NEPH.
 
 ---
 
