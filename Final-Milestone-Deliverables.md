@@ -540,18 +540,24 @@ The combination of backend integration tests, web E2E tests, Android unit tests,
 
 ### 4.7. Demo Reflections & Notes
 
-The final demo focused on realistic emergency preparedness and response scenarios across the web, backend, and Android application. The demo showed that the main user journeys work together across components, including help request creation, volunteer availability, assigned request tracking, safety status updates, safety circle awareness, nearby visible users, gathering areas, announcements, notifications, and admin monitoring.
+The final demo consisted of three connected scenarios that demonstrated the main emergency preparedness and response flows of NEPH across the Android application, backend, and web/admin interfaces. The scenarios were designed to show the system as a realistic emergency coordination platform rather than a collection of isolated features.
 
-#### Notes Taken During Demo Preparation
+#### Demo Notes
 
-- Demo scenarios required carefully prepared seed data so that safety circles, nearby users, location visibility, and help request flows could be shown reliably.
-- Privacy settings were important for the nearby users scenario because users should only appear when visibility rules allow it.
-- Admin dashboards and announcement flows helped demonstrate the web-side operational role of the system.
-- Mobile flows were especially important for emergency actions such as requesting help, viewing assignments, checking safety status, and finding gathering areas.
+The audience responded positively to all three scenarios. The instructors and teaching assistants appreciated that the scenarios were coherent, easy to follow, and directly connected to the core purpose of the project. The demo flow helped show how help requests, volunteer availability, assigned request tracking, safety statuses, safety circles, nearby visible users, gathering areas, announcements, notifications, and admin monitoring work together in a realistic emergency context.
+
+During the presentation, some parts of the demo drew visible surprise and interest, especially where multiple features interacted with each other. The safety circle and nearby user flows were particularly useful for showing that privacy settings, location visibility, and safety status data were not just separate profile fields, but actively affected what users could see in the application. The gathering areas and admin-side flows also helped communicate the broader emergency coordination role of the platform.
+
+The prepared demo data played an important role in making the scenarios clear. Since the scenarios depended on specific users, locations, safety statuses, safety circles, and visibility settings, having deterministic mock data made the presentation smoother and reduced uncertainty during the live demonstration.
 
 #### Reflections
 
-Preparing the final demo helped the team identify the importance of end-to-end data consistency between backend, web, and mobile clients. It also showed that emergency-domain features are most convincing when demonstrated as connected workflows rather than isolated screens. The team learned that demo readiness depends not only on implemented features, but also on realistic mock data, stable deployment, clear UI states, and well-documented setup instructions.
+The final demo showed that NEPH is strongest when its features are presented as connected emergency workflows. Instead of demonstrating screens one by one, the scenarios made it possible to explain why each feature exists and how it supports emergency preparedness, response, and coordination.
+
+The feedback from the audience was generally positive. The three scenarios were well received, and the team was appreciated for presenting a more polished and coherent product compared to the earlier milestones. The demo also showed that the improvements made after the MVP milestone had a clear impact on the final presentation quality, especially in terms of scenario design, UI clarity, and cross-platform consistency.
+
+Overall, the demo confirmed that the final release covers the main flows expected from the project. It also highlighted the importance of realistic scenario planning, reliable demo data, and privacy-aware emergency features. The team left the demo with a clearer understanding that strong feature implementation alone is not enough; the features also need to be presented through realistic stories that make their value easy to understand.
+
 
 ---
 
