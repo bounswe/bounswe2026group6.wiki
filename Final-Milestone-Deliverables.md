@@ -402,49 +402,89 @@ The project applies the following W3C and web-related standards in the final rel
 | WCAG 2.1 | Web and Android UI accessibility decisions such as readable labels, clear validation messages, contrast, predictable navigation, and structured forms | [Final UI UX Code References](https://github.com/bounswe/bounswe2026group6/wiki/Final-UI-UX-Code-References) |
 | HTML Living Standard / Semantic HTML | Web application pages, form structure, layout structure, and navigational elements | [Web app source](https://github.com/bounswe/bounswe2026group6/tree/main/web/src) |
 | WAI-ARIA / Accessible Interaction Patterns | Buttons, inputs, form controls, navigation components, and interactive UI elements | [Web UI components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui) |
-| Responsive Web Design Principles | Web pages and shared layout components for different viewport sizes | [Web layout components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/layout) |
+| CSS Responsive Design | Web pages and shared layout components for different viewport sizes | [Web layout components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/layout) |
 
 #### 4.5.2 Deep Dive
 
-##### WCAG 2.1
+##### Standard 1: WCAG 2.1
 
-**Standard:** WCAG 2.1  
-**Relevant code:**  
-- [Web UI components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui)
-- [Android shared UI components](https://github.com/bounswe/bounswe2026group6/tree/main/android/app/src/main/java/com/neph/ui/components)
+**Standard followed:** WCAG 2.1
 
-**Implementation evidence:**  
-The UI uses clear section headings, readable labels, direct validation messages, high-contrast text/background combinations, predictable button placement, and grouped forms. These choices support users who may interact with the system under emergency conditions.
+**Relevant development artifacts:**
 
-**Reasoning:**  
-Since NEPH is used for emergency preparedness and response, accessibility and clarity are critical. WCAG-aligned design choices reduce cognitive load and make core flows easier to complete quickly.
+- [Final UI UX Code References](https://github.com/bounswe/bounswe2026group6/wiki/Final-UI-UX-Code-References)
+- [Web UI Components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui)
+- [Android Shared UI Components](https://github.com/bounswe/bounswe2026group6/tree/main/android/app/src/main/java/com/neph/ui/components)
 
-#### Semantic HTML and Accessible Web Structure
+**Relevant implementation parts:**
 
-**Standard:** HTML Living Standard / Semantic HTML  
-**Relevant code:**  
-- [Web pages](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/app)
-- [Web layout components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/layout)
+WCAG-related design decisions are reflected in shared components such as buttons, inputs, selection controls, section headers, helper texts, status badges, empty states, page containers, and screen layouts.
 
-**Implementation evidence:**  
-The web application is organized into page-level routes, reusable layout components, form components, navigation components, and section-based content structures.
+**Reasoning:**
 
-**Reasoning:**  
-Semantic and structured page composition improves maintainability, readability, navigation, and accessibility across the web application.
+NEPH is an emergency preparedness and response application, so users may interact with the system under stress, poor connectivity, or limited attention. The interface therefore prioritizes perceivable and understandable content through readable labels, clear section headings, direct validation messages, consistent button placement, high-contrast text/background combinations, and grouped forms. These choices support WCAG 2.1 principles such as perceivability, operability, understandability, and robust interaction.
 
-#### WAI-ARIA / Accessible Interaction Patterns
+---
 
-**Standard:** WAI-ARIA  
-**Relevant code:**  
-- [Buttons](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/buttons)
-- [Inputs](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/inputs)
-- [Selection controls](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/selection)
+##### Standard 2: HTML Living Standard / Semantic HTML
 
-**Implementation evidence:**  
-Reusable UI controls are used consistently for buttons, inputs, checkboxes, radio groups, toggles, dropdowns, and text areas.
+**Standard followed:** HTML Living Standard / Semantic HTML
 
-**Reasoning:**  
-Using consistent accessible interaction patterns helps users understand how to complete actions across authentication, profile, privacy, admin, and emergency flows.
+**Relevant development artifacts:**
+
+- [Web App Pages](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/app)
+- [Web Layout Components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/layout)
+- [Web Display Components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/display)
+
+**Relevant implementation parts:**
+
+The web application is organized into page-level routes, reusable layout components, navigation components, page containers, section headers, forms, content cards, and feature-specific views.
+
+**Reasoning:**
+
+Semantic page structure makes the web application easier to navigate, maintain, and understand. It also helps separate different user intents such as authentication, emergency information, profile management, privacy settings, maps, announcements, and admin monitoring. This structure supports accessibility and improves the clarity of the user experience.
+
+---
+
+##### Standard 3: WAI-ARIA / Accessible Interaction Patterns
+
+**Standard followed:** WAI-ARIA and accessible interaction patterns
+
+**Relevant development artifacts:**
+
+- [Web Buttons](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/buttons)
+- [Web Inputs](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/inputs)
+- [Web Selection Components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/ui/selection)
+- [Web Navigation Components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/layout)
+
+**Relevant implementation parts:**
+
+The implementation uses reusable controls for buttons, password fields, text inputs, text areas, select inputs, checkboxes, radio groups, toggles, verification code inputs, navigation bars, and route-aware layouts.
+
+**Reasoning:**
+
+Accessible interaction patterns make the interface predictable across the product. Users encounter the same interaction model in authentication, profile editing, privacy settings, admin dashboards, notifications, and emergency-related screens. This consistency reduces cognitive load and helps users complete actions quickly, which is especially important in emergency workflows.
+
+---
+
+##### Standard 4: CSS Responsive Design
+
+**Standard followed:** CSS responsive design practices based on W3C CSS standards
+
+**Relevant development artifacts:**
+
+- [Web Layout Components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/layout)
+- [Web App Source](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/app)
+- [Web Feature Components](https://github.com/bounswe/bounswe2026group6/tree/main/web/src/components/feature)
+
+**Relevant implementation parts:**
+
+Responsive behavior is handled through reusable page containers, navigation components, layout shells, feature-specific page layouts, map views, forms, cards, and admin dashboard views.
+
+**Reasoning:**
+
+The web application must remain usable across different screen sizes and device conditions. Responsive layout decisions help users access emergency information, maps, announcements, profile settings, and admin views without relying on a single desktop-only layout. This supports the project’s usability, accessibility, and portability goals.
+
 
 ---
 
