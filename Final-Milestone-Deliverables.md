@@ -435,42 +435,98 @@ Screenshots of the new or significantly modified interfaces developed in the fin
 
 <img width="700" alt="Screenshot 2026-05-15 at 21 28 53" src="https://github.com/user-attachments/assets/00f7d356-7e54-426b-aeb8-16bfecff513c" />
 
-
 #### Android Mobile Application Screenshots
 
-- Home screen with safety and emergency actions: [Screenshot link required]
+- Home screen with safety and emergency actions
 
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 26 38" src="https://github.com/user-attachments/assets/04ad316e-8ab2-4147-9888-0bc886276f51" />
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 26 54" src="https://github.com/user-attachments/assets/6e4c1e57-882a-4ff9-be42-40520c5f3f83" />
+<img width="260" alt="Screenshot 2026-05-15 at 22 26 38" src="https://github.com/user-attachments/assets/04ad316e-8ab2-4147-9888-0bc886276f51" />
 
-
-
-- Request help flow: [Screenshot link required]
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 03 49" src="https://github.com/user-attachments/assets/78fe7764-d15c-4084-9817-c5da0c6aef98" />
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 04 07" src="https://github.com/user-attachments/assets/cc2c62ef-9286-44b9-80b7-281baea6712c" />
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 05 50" src="https://github.com/user-attachments/assets/98f06c65-c3ec-4096-8b13-7d6c5de1504d" />
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 06 17" src="https://github.com/user-attachments/assets/dd8b4da1-fb4b-4f34-aeac-1bd3df0f24d8" />
-
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 06 29" src="https://github.com/user-attachments/assets/77afc759-6141-4e9f-8d6e-c7cf461135e3" />
-
-
-- My help requests / request tracking: [Screenshot link required]
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 08 55" src="https://github.com/user-attachments/assets/1e69309f-ac1b-4c65-a1c9-c6c8bced5bbb" />
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 09 08" src="https://github.com/user-attachments/assets/60afdf7d-08cf-4def-a10e-fcc47bfb36fe" />
-<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 09 20" src="https://github.com/user-attachments/assets/ea21d498-dbea-4011-b835-72e90dafbb58" />
-
-
-
-- Assigned request screen: [Screenshot link required]
-
-
-- Safety circles screen: [Screenshot link required]
-- Nearby visible users screen: [Screenshot link required]
-- Gathering areas screen: [Screenshot link required]
-- Notifications screen: [Screenshot link required]
-- Privacy and security screen: [Screenshot link required]
+<img width="260" alt="Screenshot 2026-05-15 at 22 26 54" src="https://github.com/user-attachments/assets/6e4c1e57-882a-4ff9-be42-40520c5f3f83" />
 
 ---
+
+- Request help flow
+
+<img width="260" alt="Screenshot 2026-05-15 at 22 03 49" src="https://github.com/user-attachments/assets/78fe7764-d15c-4084-9817-c5da0c6aef98" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 22 04 07" src="https://github.com/user-attachments/assets/cc2c62ef-9286-44b9-80b7-281baea6712c" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 22 05 50" src="https://github.com/user-attachments/assets/98f06c65-c3ec-4096-8b13-7d6c5de1504d" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 22 06 17" src="https://github.com/user-attachments/assets/dd8b4da1-fb4b-4f34-aeac-1bd3df0f24d8" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 22 06 29" src="https://github.com/user-attachments/assets/77afc759-6141-4e9f-8d6e-c7cf461135e3" />
+
+---
+
+- My help requests / request tracking
+
+<img width="260" alt="Screenshot 2026-05-15 at 22 08 55" src="https://github.com/user-attachments/assets/1e69309f-ac1b-4c65-a1c9-c6c8bced5bbb" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 22 09 08" src="https://github.com/user-attachments/assets/60afdf7d-08cf-4def-a10e-fcc47bfb36fe" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 22 09 20" src="https://github.com/user-attachments/assets/ea21d498-dbea-4011-b835-72e90dafbb58" />
+
+---
+
+- Assigned request screen
+
+- Assigned request screen
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 41 08" src="https://github.com/user-attachments/assets/392f2168-42f6-4484-bd9e-6e6f048c9e74" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 41 16" src="https://github.com/user-attachments/assets/50c7d03c-a357-46e1-bf6f-2c6680209567" />
+
+---
+
+- Safety circles screen
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 26 07" src="https://github.com/user-attachments/assets/17bcd956-d65b-46e4-8c39-5f8f47f711c7" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 26 11" src="https://github.com/user-attachments/assets/b88bcf1d-a2db-4b40-8b2b-788120f10f58" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 26 15" src="https://github.com/user-attachments/assets/29018935-f999-48fd-8841-682eb21e6595" />
+
+---
+
+- Nearby visible users screen
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 28 23" src="https://github.com/user-attachments/assets/3623c21d-b0a7-4ecc-81b7-09ae8690e26c" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 28 28" src="https://github.com/user-attachments/assets/81fc614f-b17d-427c-80f2-c8332e3f0ddd" />
+
+---
+
+- Help request map
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 34 02" src="https://github.com/user-attachments/assets/834d7cba-c784-4e8a-9458-7ef724a8914c" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 32 51" src="https://github.com/user-attachments/assets/8b1faa4d-6f06-4351-8d61-628d419d63e6" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 32 59" src="https://github.com/user-attachments/assets/bdc8822a-03fc-4763-9f83-e6e6071d1b0c" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 33 12" src="https://github.com/user-attachments/assets/d3b68033-648b-4b2f-92b5-3571ceaf995a" />
+
+---
+
+- Notifications screen
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 36 43" src="https://github.com/user-attachments/assets/344ca249-9348-4dcf-9541-31085a12e516" />
+
+---
+
+- Emergency numbers screen
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 38 33" src="https://github.com/user-attachments/assets/d1ee2b8b-cb51-48de-b034-af01251db9f5" />
+
+---
+
+- Privacy and security screen
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 38 01" src="https://github.com/user-attachments/assets/e6b40db2-8fec-427d-8e19-4ac499758e13" />
+
+<img width="260" alt="Screenshot 2026-05-15 at 23 38 05" src="https://github.com/user-attachments/assets/60d84985-6982-4b70-945a-6e4e6ca3b516" />
+
 
 ### 4.5. Utilized Standards
 
