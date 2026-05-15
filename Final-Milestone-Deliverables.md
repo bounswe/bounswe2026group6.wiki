@@ -375,21 +375,95 @@ Screenshots of the new or significantly modified interfaces developed in the fin
 
 #### Web Application Screenshots
 
-- Admin emergency overview: [Screenshot link required]
-- Admin emergency history: [Screenshot link required]
-- Admin emergency analytics / insights: [Screenshot link required]
-- Admin deployment monitoring: [Screenshot link required]
-- Admin announcements management: [Screenshot link required]
-- Gathering areas map: [Screenshot link required]
-- News / announcements page: [Screenshot link required]
-- Privacy and security page: [Screenshot link required]
+- Admin emergency overview
+
+<img width="700" alt="adminEmergencyOverwiev1" src="https://github.com/user-attachments/assets/6756d291-18d6-48f6-919d-c14a3048e58c" />
+
+<img width="700" alt="adminEmergencyOverview2" src="https://github.com/user-attachments/assets/63275b7e-a754-471f-9027-956e27ce2080" />
+
+---
+
+- Admin emergency history
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 14 10" src="https://github.com/user-attachments/assets/b4a55e53-0504-485e-877f-d70e1afaf699" />
+
+---
+
+- Admin emergency analytics / insights
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 15 34" src="https://github.com/user-attachments/assets/b3d4f21a-e4b8-468e-b4a7-07017e9ce214" />
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 15 42" src="https://github.com/user-attachments/assets/c3f60fb3-e20a-4ac9-982f-9e77abcc8f8c" />
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 15 53" src="https://github.com/user-attachments/assets/067f0da0-6796-4132-ba8d-ae0a182674da" />
+
+---
+
+- Admin deployment monitoring
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 17 40" src="https://github.com/user-attachments/assets/ca23d6ac-cce2-4782-b962-01396d3293a7" />
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 17 49" src="https://github.com/user-attachments/assets/181fdc22-eb4c-4a4e-b1ef-faa261ea7d55" />
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 17 56" src="https://github.com/user-attachments/assets/ddf5bf4b-8d15-446b-92b7-83f02f80a43f" />
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 18 05" src="https://github.com/user-attachments/assets/ca91411a-3d3a-4620-93ec-b388e6035dc4" />
+
+---
+
+- Admin announcements management
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 22 46" src="https://github.com/user-attachments/assets/24c2e693-aca3-4ac4-9f00-8592b54cf8bf" />
+
+---
+
+- Gathering areas map
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 25 30" src="https://github.com/user-attachments/assets/bd8bc5ce-67f3-4571-b1fc-6c69ef0f9f69" />
+
+---
+
+- News / announcements page
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 27 21" src="https://github.com/user-attachments/assets/4b7f43b0-1db2-45c8-998a-d66625b341be" />
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 27 47" src="https://github.com/user-attachments/assets/a188ee9a-b065-4a27-aade-e5079fa96504" />
+
+---
+
+- Privacy and security page
+
+<img width="700" alt="Screenshot 2026-05-15 at 21 28 53" src="https://github.com/user-attachments/assets/00f7d356-7e54-426b-aeb8-16bfecff513c" />
+
 
 #### Android Mobile Application Screenshots
 
 - Home screen with safety and emergency actions: [Screenshot link required]
+
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 26 38" src="https://github.com/user-attachments/assets/04ad316e-8ab2-4147-9888-0bc886276f51" />
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 26 54" src="https://github.com/user-attachments/assets/6e4c1e57-882a-4ff9-be42-40520c5f3f83" />
+
+
+
 - Request help flow: [Screenshot link required]
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 03 49" src="https://github.com/user-attachments/assets/78fe7764-d15c-4084-9817-c5da0c6aef98" />
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 04 07" src="https://github.com/user-attachments/assets/cc2c62ef-9286-44b9-80b7-281baea6712c" />
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 05 50" src="https://github.com/user-attachments/assets/98f06c65-c3ec-4096-8b13-7d6c5de1504d" />
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 06 17" src="https://github.com/user-attachments/assets/dd8b4da1-fb4b-4f34-aeac-1bd3df0f24d8" />
+
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 06 29" src="https://github.com/user-attachments/assets/77afc759-6141-4e9f-8d6e-c7cf461135e3" />
+
+
 - My help requests / request tracking: [Screenshot link required]
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 08 55" src="https://github.com/user-attachments/assets/1e69309f-ac1b-4c65-a1c9-c6c8bced5bbb" />
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 09 08" src="https://github.com/user-attachments/assets/60afdf7d-08cf-4def-a10e-fcc47bfb36fe" />
+<img width="361" height="639" alt="Screenshot 2026-05-15 at 22 09 20" src="https://github.com/user-attachments/assets/ea21d498-dbea-4011-b835-72e90dafbb58" />
+
+
+
 - Assigned request screen: [Screenshot link required]
+
+
 - Safety circles screen: [Screenshot link required]
 - Nearby visible users screen: [Screenshot link required]
 - Gathering areas screen: [Screenshot link required]
