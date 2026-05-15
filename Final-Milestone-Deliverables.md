@@ -35,13 +35,13 @@ Other deliverables due date: 16.05.2026, 22:00
 - [UML Class Diagrams](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
 - [Use Case Diagrams](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-(Final))
 - Sequence Diagrams:
-  - [Sequence Diagram - Alper Kartkaya](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-%E2%80%90-Alper-Kartkaya)
-  - [Sequence Diagram - Kağan Can](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-%E2%80%90-Ka%C4%9Fan-Can)
-  - [Sequence Diagram - Mehmet Can Gürbüz](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-%E2%80%90-Mehmet-Can-G%C3%BCrb%C3%BCz)
-  - [Sequence Diagram - Ethem Erinç Cengiz](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-%E2%80%90-Ethem-Erin%C3%A7-Cengiz)
-  - [Sequence Diagram - Berat Sayın](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-%E2%80%90-Berat-Say%C4%B1n)
-  - [Sequence Diagram - Gülce Tahtasız](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-%E2%80%90-G%C3%BClce-Tahtas%C4%B1z)
-  - [Sequence Diagram - Rojhat Delibaş](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-%E2%80%90-Rojhat-Deliba%C5%9F)
+  - [Sequence Diagram - Alper Kartkaya](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Use-Case-of-Scenerio-1-%E2%80%90-Alper-Kartkaya)
+  - [Sequence Diagram - Kağan Can](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-Declare-Availability-&-Auto%E2%80%90Assignment-(Online))
+  - [Sequence Diagram - Mehmet Can Gürbüz](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-Offline-Availability-Declaration-&-Sync)
+  - [Sequence Diagram - Ethem Erinç Cengiz](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-View-Assigned-Request,-Cancel-&-Re%E2%80%90evaluation)
+  - [Sequence Diagram - Berat Sayın](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-the-Use%E2%80%90Case-of-Scenario-1-(From-sync-is-restored-until-the-request-is-resolved))
+  - [Sequence Diagram - Gülce Tahtasız](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-3-%E2%80%90-Complete-Profile-Setup)
+  - [Sequence Diagram - Rojhat Delibaş](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-3-%E2%80%90-Sign-Up-and-Email-Verification)
 
 ---
 
