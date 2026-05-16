@@ -1,6 +1,4 @@
-# CMPE354 MVP Milestone Report – Document 1
-## Group 6
-## Project: Neighborhood Emergency Preparedness Hub
+## MVP Milestone Report – Document 1
 
 This document presents the MVP-level software requirements, software design, scenarios and mockups, and project management plan for the Neighborhood Emergency Preparedness Hub. The project is designed as an offline-first disaster preparedness and mutual-aid platform that remains usable under intermittent connectivity.
 
