@@ -913,7 +913,7 @@ Overall, the demo confirmed that the final release covers the main flows expecte
    - I used *Codex, **OpenCode, and **GitHub Copilot* for implementation support, debugging, PR drafting, and code-level iteration.
    - I used *ChatGPT* for project planning, issue preparation, feature ideation, debugging strategy, review text preparation, documentation drafting, release/demo planning, and report preparation.
    - AI tools were used as assistants; final decisions, integration checks, PR submissions, and coordination responsibility remained mine.
-   - The following links are representative ChatGPT conversation logs showing different types of AI usage. I had additional similar AI-assisted chats during the project, but only representative examples are included here to avoid unnecessary repetition:
+   - The following links are representative ChatGPT conversation logs showing different types of AI usage. I had additional similar AI-assisted chats during the project, but only representative examples are included here:
      - [ChatGPT shared conversation log 1](https://chatgpt.com/share/6a074319-dda4-83eb-b2f4-2065abaa3fc5)
      - [ChatGPT shared conversation log 2](https://chatgpt.com/share/6a07435a-d730-83eb-87c0-d3da79f0dd04)
      - [ChatGPT shared conversation log 3](https://chatgpt.com/share/6a0743b9-786c-83eb-9326-b30647bcdb73)
