@@ -1905,6 +1905,7 @@ Beyond individual feature PRs, I also contributed to final release readiness by 
    - Improved Gathering Areas and map-related behavior by fixing filtered selection states, duplicate status text, and demo-critical map synchronization issues.
    - Cleaned production-facing web pages by removing project/team-introduction content and keeping the app focused on the actual NEPH experience.
    - Reviewed and supported PRs related to operational location, availability expiry, map behavior, migration workflow, final demo data, edit-request behavior, and requester-facing helper detail cleanup.
+  - Contributed to final deliverables by preparing and adding the required application screenshots for the final submission.
 
 3. *Significant Issues (Strict Limit)*
 
@@ -1925,6 +1926,7 @@ Beyond individual feature PRs, I also contributed to final release readiness by 
    My code-related work mainly focused on Request Help, privacy/location settings, operational location, volunteer availability, directions/map actions, Android location behavior, assigned request distance support, demo data infrastructure, profile/helper detail polish, and final demo stabilization. The most representative issues are listed above, and the full implementation evidence is listed through my PRs below.
 
 5. *Non-Code-Related Issues*
+
 
    My non-code work included issue reporting, review support, final demo data preparation, release-readiness checks, and helping stabilize demo-critical flows. I especially contributed by identifying map/UI bugs, reviewing integration-heavy PRs, and supporting final-stage coordination around location, availability, migrations, demo data, and release behavior.
 
