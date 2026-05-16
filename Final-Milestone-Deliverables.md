@@ -74,7 +74,7 @@
 | Kağan Can | [Summary of contributions] | [PR/Issue links] |
 | Ethem Erinç Cengiz | [Summary of contributions] | [PR/Issue links] |
 | Rojhat Delibaş | [Summary of contributions] | [PR/Issue links] |
-| Mehmet Can Gürbüz | [Summary of contributions] | [PR/Issue links] |
+| Mehmet Can Gürbüz | I actively contributed across Backend, DevOps, Web, and Mobile throughout this milestone. My primary ownership was in Backend and DevOps, where I standardized the DB migration workflow, supported AWS EC2 deployment/runtime stability, and improved CI/CD and release synchronization. In parallel, I delivered and supported Web/Mobile-facing integrations, especially around location/map and emergency/admin flows, and contributed to bug-fix stabilization, testing, and documentation for final release readiness. | Significant Issues: #259, #309, #267, #92, #109, #369. Key PRs: #260, #310, #329, #342, #345, #389, #503, #536, #626. |
 | Alper Kartkaya | [Summary of contributions] | [PR/Issue links] |
 | Berat Sayın | [Summary of contributions] | [PR/Issue links] |
 | Gülce Tahtasız | [Summary of contributions] | [PR/Issue links] |
