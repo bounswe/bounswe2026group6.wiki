@@ -1057,40 +1057,118 @@ Close to the final release, I resolved smaller but demo-critical Android regress
 
 ### 8. AI Transparency & Documentation
 
-I used OpenAI ChatGPT / Codex as a supervised engineering and documentation assistant during the final milestone. I used it mainly for repository inspection, debugging support, code-review style reasoning, test evidence organization, and final report drafting.
-
-AI-generated outputs were treated as draft material. I reviewed repository links, PR/issue references, milestone scope, and technical claims before adding any AI-assisted content to the final report. Final implementation decisions, report scope, and submitted content remained my responsibility.
+I used OpenAI ChatGPT / Codex as a supervised engineering assistant during the final milestone. I mainly used it for backend/mobile implementation reasoning, debugging, regression-test planning, and integration review. AI-generated outputs were treated as draft suggestions; I reviewed the codebase, checked existing architecture, adapted suggestions to the repository, and made the final implementation decisions myself.
 
 <details>
 <summary><strong>Prompt Log History</strong></summary>
 
-- Inspect the backend routes and identify all API endpoints available in the final release.
+- Asked for guidance on designing a backend notification module with notification persistence, notification types, unread counts, read/unread state, and recipient-based listing.
 
-- Prepare final API documentation with authentication rules, request/response conventions, endpoint summaries, and deprecated endpoint notes.
+- Asked how to structure notification routes, controller/service/repository layers, validators, and tests consistently with the existing backend module architecture.
 
-- Draft four complex API usage scenarios with endpoint, scenario description, cURL request, and JSON response.
+- Asked how to model notification devices and delivery records for FCM push notification support.
 
-- Inspect the web and Android source files and prepare repository links for UI code references.
+- Asked how to integrate notification creation into existing help request and availability flows without breaking assignment behavior.
 
-- Prepare the Utilized Standards section using WCAG 2.1, HTML Living Standard / Semantic HTML, WAI-ARIA, and responsive design.
+- Asked how to support notification preferences globally and per notification type.
 
-- Inspect test files and CI workflow files to prepare the Testing & Quality Assurance section.
+- Asked how Android should register and unregister FCM device tokens with the backend.
 
-- Review whether GitHub Actions workflow links, test source links, and local test summaries were sufficient evidence for the testing section.
+- Asked how to handle Android Firebase Messaging Service integration and token synchronization after login/logout.
 
-- Inspect Git history, PRs, issues, and commits related to my work after the previous milestone.
+- Asked how to expose notification data on the web client and show unread notification state in navigation.
 
-- Identify my personal PRs from April 7, 2026 onward and remove earlier work from the individual contribution section.
+- Asked for review ideas around notification edge cases such as missing recipients, invalid notification types, admin-only notification creation, disabled push preferences, and stale availability expiration.
 
-- Organize my contribution section according to the required format: responsibilities, main contributions, significant issues, pull requests, conflict resolution, AI transparency, testing efforts, and additional information.
+- Asked for regression-test ideas for notification creation, notification listing, unread count, mark-as-read, device registration, notification preferences, and background cleanup behavior.
 
-- Expand the Conflict Resolution section based on notification infrastructure integration, safety-circle integration, nearby-user cache behavior, and late request-help regressions.
+- Asked how to design trusted safety circles in the backend using circle, membership, invite, and ownership concepts.
 
-- Expand the Individual Testing Efforts section with backend notification tests, safety-circle tests, safety-status tests, nearby-user tests, request-help regression tests, and Android timestamp formatting tests.
+- Asked how to structure safety-circle routes for creating circles, listing circles, showing members, inviting users, accepting/rejecting invites, leaving circles, deleting circles, and transferring ownership.
 
-- Clean the Code-Related Issues section so that issue links and pull request links were separated correctly.
+- Asked how safety-circle visibility should interact with safety status and privacy rules.
 
-- Polish final report wording in English for GitHub Wiki submission.
+- Asked how to prevent invalid ownership/member operations, such as inviting yourself, inviting an existing member, leaving a circle as owner, or transferring ownership to a non-member.
+
+- Asked how Android should represent safety circles, member lists, invite state, and safety status display in the UI.
+
+- Asked how to handle safety-circle check-in behavior and how it should update or reuse the user’s safety status.
+
+- Asked how to format and test safety-circle check-in timestamps on Android.
+
+- Asked for backend integration-test cases for safety-circle creation, invites, member visibility, ownership transfer, leave/delete behavior, and conflict cases.
+
+- Asked for Android UI/state handling ideas for showing circle members, owner actions, accepted members, pending invites, and safety status summaries.
+
+- Asked how to implement privacy-aware nearby visible users using profile visibility, location visibility, safety status, and location data.
+
+- Asked how nearby-user visibility should work for users in the same residential area versus users discovered through current location.
+
+- Asked how Android should cache nearby visible users for offline access.
+
+- Asked how to design manual current-location refresh behavior while preserving offline fallback data.
+
+- Asked how to model nearby-user cached entities and DAO access in the Android local database.
+
+- Asked how to avoid showing users who should be hidden because of privacy settings, missing safety status, or missing location data.
+
+- Asked how to test nearby-visible-user repository behavior with cached responses, failed refreshes, and current-location queries.
+
+- Asked how backend safety-status visibility endpoints should validate current-location query parameters.
+
+- Asked for edge cases around nearby users, such as stale location data, missing safety status records, private profiles, and users outside the visible area.
+
+- Asked why the Android Home “I Need Help” action could create a help request before the user completed the request details form.
+
+- Asked how to defer help request creation until the final form submission while preserving the intended navigation flow.
+
+- Asked how to avoid clearing or changing safety/request state too early when entering the request-help flow.
+
+- Asked how edit mode in the Request Help screen should differ from create mode.
+
+- Asked how to update the primary action label so edit mode shows “Save Changes” instead of “Send Help Request.”
+
+- Asked for regression-test ideas for create/edit action label selection.
+
+- Asked why existing location fields could disappear when editing a help request after a partial remote refresh.
+
+- Asked how to preserve previous country, city, district, neighborhood, extra address, latitude, and longitude values when remote mapping returns partial data.
+
+- Asked for tests that verify edit-form location prefill and coordinate preservation.
+
+- Asked how to handle timezone display for Android request lifecycle timestamps.
+
+- Asked how to test request lifecycle formatting so requester-facing and helper-facing screens display consistent time values.
+
+- Asked how mapping tests should verify assigned request and my-help-request display fields.
+
+- Asked how to keep guest help request creation available while preventing guests from accessing or modifying unrelated requests.
+
+- Asked how guest access tokens should be validated against a specific help request.
+
+- Asked for backend service/controller test cases for guest request access, invalid guest tokens, owner access, and forbidden cross-request access.
+
+- Asked for regression-test coverage ideas after implementing notifications, safety circles, nearby users, and request-help fixes.
+
+- Asked how to split tests between backend unit tests, backend integration tests, Android repository tests, and Android UI/presentation tests.
+
+- Asked how to review final milestone changes for risky integration points before merge.
+
+- Asked for edge cases around notification hooks affecting availability/assignment behavior.
+
+- Asked for edge cases around safety-circle ownership and member state consistency.
+
+- Asked for edge cases around offline nearby-user cache behavior and failed network refreshes.
+
+- Asked for edge cases around request-help edit mode, partial location refresh, and form hydration.
+
+- Asked how to safely integrate notification hooks into availability and help-request services without changing existing assignment semantics.
+
+- Asked how to reason about merge conflicts when notification infrastructure and availability assignment logic touched the same backend service files.
+
+- Asked how to restore assignment flow behavior after resolving notification-related integration issues.
+
+- Asked how to keep Android nearby-user, safety-circle, and request-help fixes small enough to review near the final deadline.
 
 </details>
 
@@ -1098,9 +1176,10 @@ AI-generated outputs were treated as draft material. I reviewed repository links
 <summary><strong>AI Usage Boundaries</strong></summary>
 
 - I did not provide secrets, credentials, API keys, production tokens, private SSH keys, or private user data to AI tools.
-- I did not use AI output as final work without manual review.
-- I corrected inaccurate assumptions and removed work that did not belong to the final milestone scope.
-- I verified GitHub links, PR references, issue references, and repository paths before using them in the report.
+- I did not use AI output as final code or final documentation without manual review.
+- I checked suggestions against the existing repository structure before applying them.
+- I verified PR links, issue links, test paths, and implementation scope manually.
+- Final implementation, testing, integration, and submitted report content remained my responsibility.
 
 </details>
 
