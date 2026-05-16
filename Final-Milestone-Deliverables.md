@@ -974,12 +974,3 @@ Overall, the demo confirmed that the final release covers the main flows expecte
    Beyond implementation, I took a leading coordination role during this milestone. I prepared and organized many issues, helped direct AI-assisted development, supported teammates with review/implementation prompts, managed release and branch synchronization work, prepared final release documentation, supported demo scenario planning, and helped keep the project focused on the most important final-demo risks.
 
 ---
-
-## 6. Final Software Release & Setup
-
-### Release Information
-
-- Release Tag: `final-milestone`
-- Release Link: [Link to GitHub Release]
-- Live Deployment: [Link to deployed web application]
-- Mobile APK: [Link to APK file / GitHub Release asset]
