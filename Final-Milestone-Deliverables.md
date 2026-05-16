@@ -1104,6 +1104,7 @@ My non-code work included milestone planning, documentation, and coordination su
 - The overall control of the work, final technical decisions, integration checks, and delivered outcomes remained under my responsibility.
 - AI usage log:
 - [Prompt Log History - Mehmet Can Gurbuz](https://github.com/bounswe/bounswe2026group6/wiki/Prompt-Log-History%E2%80%90-Mehmet-Can-G%C3%BCrb%C3%BCz)
+- Note: This log does not include every single AI interaction; it includes the representative records I currently have access to.
 
 ## Individual Testing Efforts
 
