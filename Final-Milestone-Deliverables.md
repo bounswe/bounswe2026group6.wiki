@@ -1057,11 +1057,52 @@ Close to the final release, I resolved smaller but demo-critical Android regress
 
 ### 8. AI Transparency & Documentation
 
-I used ChatGPT / Codex as an implementation and review assistant during the final milestone. I used it mainly for debugging support, code review assistance, repository inspection, documentation drafting, test-report preparation, and final deliverable writing.
+I used OpenAI ChatGPT / Codex as a supervised engineering and documentation assistant during the final milestone. I used it mainly for repository inspection, debugging support, code-review style reasoning, test evidence organization, and final report drafting.
 
-My AI-assisted workflow was review-first rather than copy-paste-first. I used AI help to reason about backend/mobile integration behavior, inspect related files, draft wiki/report sections, and generate checklists for final deliverables. I reviewed and adapted the output manually before using it in project documentation or implementation work.
+AI-generated outputs were treated as draft material. I reviewed repository links, PR/issue references, milestone scope, and technical claims before adding any AI-assisted content to the final report. Final implementation decisions, report scope, and submitted content remained my responsibility.
 
-I also used AI assistance for final demo preparation tasks such as reasoning about the mock data needed for the safety-circle and nearby-user scenario, identifying why nearby users might not appear, and preparing final API/UI/testing documentation. Secrets, production credentials, and private access tokens were not included in GitHub-facing AI drafts.
+<details>
+<summary><strong>Prompt Log History</strong></summary>
+
+- Inspect the backend routes and identify all API endpoints available in the final release.
+
+- Prepare final API documentation with authentication rules, request/response conventions, endpoint summaries, and deprecated endpoint notes.
+
+- Draft four complex API usage scenarios with endpoint, scenario description, cURL request, and JSON response.
+
+- Inspect the web and Android source files and prepare repository links for UI code references.
+
+- Prepare the Utilized Standards section using WCAG 2.1, HTML Living Standard / Semantic HTML, WAI-ARIA, and responsive design.
+
+- Inspect test files and CI workflow files to prepare the Testing & Quality Assurance section.
+
+- Review whether GitHub Actions workflow links, test source links, and local test summaries were sufficient evidence for the testing section.
+
+- Inspect Git history, PRs, issues, and commits related to my work after the previous milestone.
+
+- Identify my personal PRs from April 7, 2026 onward and remove earlier work from the individual contribution section.
+
+- Organize my contribution section according to the required format: responsibilities, main contributions, significant issues, pull requests, conflict resolution, AI transparency, testing efforts, and additional information.
+
+- Expand the Conflict Resolution section based on notification infrastructure integration, safety-circle integration, nearby-user cache behavior, and late request-help regressions.
+
+- Expand the Individual Testing Efforts section with backend notification tests, safety-circle tests, safety-status tests, nearby-user tests, request-help regression tests, and Android timestamp formatting tests.
+
+- Clean the Code-Related Issues section so that issue links and pull request links were separated correctly.
+
+- Polish final report wording in English for GitHub Wiki submission.
+
+</details>
+
+<details>
+<summary><strong>AI Usage Boundaries</strong></summary>
+
+- I did not provide secrets, credentials, API keys, production tokens, private SSH keys, or private user data to AI tools.
+- I did not use AI output as final work without manual review.
+- I corrected inaccurate assumptions and removed work that did not belong to the final milestone scope.
+- I verified GitHub links, PR references, issue references, and repository paths before using them in the report.
+
+</details>
 
 ### 9. Individual Testing Efforts
 
