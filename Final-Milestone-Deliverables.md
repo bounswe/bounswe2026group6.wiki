@@ -978,6 +978,265 @@ Overall, the demo confirmed that the final release covers the main flows expecte
 </details>
 
 <details>
+<summary> <b> Ethem Erinç Cengiz (Frontend, Mobile, Backend) </b> </summary>
+
+1. **Responsibilities**
+
+   During this milestone, I worked as a cross-platform contributor across web, Android, backend integration, and testing / QA. I implemented complete product flows end-to-end, including frontend and mobile interfaces, backend/API behavior, authentication and authorization, Google OAuth / Google Sign-In, profile and location data flows, map/location infrastructure, Gathering Areas, Help Request Map, admin coordination features, user moderation, notifications, announcements/news, and final-stage stabilization.
+
+   My main responsibilities included building and polishing the web and Android user experience, connecting those screens to backend APIs, implementing or adjusting backend behavior where needed, aligning request/response contracts, updating automated tests, and manually verifying cross-platform flows. I worked especially on the web and Android auth flows, Google OAuth authorization/configuration, profile/location handling, current-location behavior, shared map integration, API-backed Gathering Areas, admin dashboard/moderation mechanisms, Android map reliability, and final demo-critical bug fixes.
+
+2. **Main Contributions**
+
+   - Implemented cross-platform auth and identity flows across backend, web, and Android, including email/password auth, guest access, protected routing, Google OAuth / Google Sign-In, provider cleanup, consent and redirect behavior, Android/Web configuration, and final auth-related regression fixes.
+
+   - Built and stabilized profile, onboarding, privacy, and location data flows across web, Android, and backend, including first/last name alignment, DOB handling, health/profile fields, privacy/location sharing, coordinate metadata, current-location persistence, location search, map/dropdown synchronization, and stale form state fixes.
+
+   - Implemented shared map/location infrastructure and resource-map behavior across web, including reusable Leaflet map integration, map picker behavior, current-location controls, viewport-based marker discovery, stale marker protection, provider/fallback handling, Gathering Areas, Help Request Map, filtering, live current-location markers, and Android map loading/current-location reliability.
+
+   - Implemented admin coordination and moderation features across backend and web, including emergency overview/history/analytics, operational emergency fields, deployment monitoring, Users tab, filtering/pagination, user ban/unban actions, ban reason/timestamp persistence, banned-user auth enforcement, requester/volunteer side effects, and related test coverage.
+
+   - Redesigned the entire Android mobile application UI from the ground up, rebuilding the mobile experience with a consistent Compose-based design system, shared theme tokens, reusable components, improved navigation structure, and refreshed screens across authentication, home, profile, notifications, request/help flows, maps, and core user journeys.
+
+   - Implemented announcements/news and notification improvements across platforms, including backend-driven Android announcements, web fallback cleanup, announcement detail navigation, English timestamp formatting, Android notification unread badge behavior, timestamp formatting, load-more state, and logout cleanup.
+
+   - Added and maintained automated test coverage across web E2E, backend integration/unit, and Android unit tests for auth, Google OAuth, admin dashboard/moderation, maps, profile/location sync, Gathering Areas, Help Request Map, notifications, and announcements/news parity.
+
+   - Supported final-stage stabilization and demo readiness by handling review feedback, CI failures, flaky E2E assertions, map/auth/profile regressions, mock/demo data needs, acceptance-test planning, and manual smoke checks across web and Android.
+
+3. **Significant Issues (Strict Limit)**
+
+   **Code-related issues:**
+
+   1. [#286 - Build shared map and location infrastructure](https://github.com/bounswe/bounswe2026group6/issues/286): This was one of my broadest cross-platform implementation areas. I worked on the shared map/location foundation and multiple dependent features across web, Android, and backend-connected flows, including manual location selection, current-location sharing, profile location persistence, Gathering Areas, shared Leaflet map integration, viewport-based discovery, and Android current-location map behavior. Related PRs include [#312](https://github.com/bounswe/bounswe2026group6/pull/312), [#315](https://github.com/bounswe/bounswe2026group6/pull/315), [#316](https://github.com/bounswe/bounswe2026group6/pull/316), [#323](https://github.com/bounswe/bounswe2026group6/pull/323), [#330](https://github.com/bounswe/bounswe2026group6/pull/330), [#331](https://github.com/bounswe/bounswe2026group6/pull/331), [#346](https://github.com/bounswe/bounswe2026group6/pull/346), [#390](https://github.com/bounswe/bounswe2026group6/pull/390), [#392](https://github.com/bounswe/bounswe2026group6/pull/392), [#562](https://github.com/bounswe/bounswe2026group6/pull/562), and [#620](https://github.com/bounswe/bounswe2026group6/pull/620).
+
+   2. [#507 - Keep only Google social login on Web and Mobile, remove Apple/Facebook providers, and make Google sign-in fully functional](https://github.com/bounswe/bounswe2026group6/issues/507): I implemented and stabilized Google social authentication across backend, web, and Android. This included removing unsupported Apple/Facebook social login UI, keeping Google as the only social provider, adding backend Google token verification and Google user mapping, adding/configuring Google OAuth fields, separating login/signup modes, handling consent and redirect behavior, exposing environment/config values, and improving Android/Web Google Sign-In robustness. Related PRs include [#535 - feat(auth): implement Google Sign-In across Web and Android](https://github.com/bounswe/bounswe2026group6/pull/535), [#556 - fix(auth): improve Google sign-in flow across Android and web](https://github.com/bounswe/bounswe2026group6/pull/556), and [#560 - fix(android): allow non-com emails in auth validation](https://github.com/bounswe/bounswe2026group6/pull/560).
+
+   3. [#508 - Android UI Improvements - New App Shell, Shared Components, and Screen Polishing](https://github.com/bounswe/bounswe2026group6/issues/508): I contributed to the full Android UI/UX improvement effort. This included refreshing theme tokens, adding shared display components, flattening reusable UI components, restructuring the app shell/navigation, polishing auth screens, improving home/profile/notifications screens, wiring notification badges, applying a flat UI pass across feature screens, and adding Settings dark mode toggle support. Related implementation was delivered through [#518 - feat/Android UI overhaul: app shell/navigation redesign, shared UI system, and cross-screen consistency pass](https://github.com/bounswe/bounswe2026group6/pull/518).
+
+   **Non-code-related / coordination issues:**
+
+   1. [#376 - Prepare acceptance test for helper availability and matching flow](https://github.com/bounswe/bounswe2026group6/issues/376): I prepared acceptance-test planning for the helper availability and matching flow, including prerequisites, step-by-step verification, expected results, and a structure for recording test outcomes. This helped clarify how the availability/matching behavior should be validated from a user-flow perspective.
+
+   2. [#369 - Define Data Strategy](https://github.com/bounswe/bounswe2026group6/issues/369): I supported data strategy and demo/test data planning by helping align realistic test/demo data needs with the system flows used in development and the final presentation. This included thinking about realistic users, emergency/request data, map/location behavior, and scenario-aligned data preparation.
+
+   3. [#258 - Writing the Meeting Report 8](https://github.com/bounswe/bounswe2026group6/issues/258): I prepared the report for Meeting 8, linked to the related meeting issue [#257](https://github.com/bounswe/bounswe2026group6/issues/257), and contributed to keeping team coordination and meeting documentation up to date.
+
+4. **Code-Related Issues**
+
+   My code-related work was full-stack and cross-platform. I worked on frontend/web, Android/mobile, backend service/API behavior, database-related fields/migrations where needed, and automated tests. The main areas were auth and Google OAuth, profile/location data flows, map/location infrastructure, Gathering Areas, Help Request Map, admin dashboard, user ban/unban moderation, Android UI improvements, notifications, announcements/news parity, and final-stage stabilization.
+
+   For many features, I worked on both the user-facing screen and the connected backend/API behavior. In auth and Google Sign-In, I worked on backend OAuth support, web behavior, Android behavior, authorization/configuration issues, consent handling, and tests. In maps/location, I worked on UI, current-location handling, API data, provider fallback behavior, marker discovery, shared map integration, and E2E/unit coverage. In admin moderation and dashboard features, I worked on the admin UI, backend endpoints, authorization checks, operational side effects, analytics queries, and tests.
+
+5. **Non-Code-Related Issues**
+
+   My non-code work mainly involved regression triage, review follow-up, final demo preparation, acceptance-test planning, mock/demo support, meeting/report documentation, PR readiness checks, and cross-platform consistency review. I helped identify and resolve cases where frontend, Android, backend, and tests had diverging behavior or expectations, especially in auth, Google OAuth, profile/location, maps, admin flows, announcements, and final demo scenarios.
+
+6. **Pull Requests**
+
+   **Created / authored PRs since 7 April 2026:**
+
+   - [#312 - feat(web): add reusable location map infrastructure for shared location flows](https://github.com/bounswe/bounswe2026group6/pull/312)
+   - [#315 - feat(web): add shared gathering-areas contracts and api helper](https://github.com/bounswe/bounswe2026group6/pull/315)
+   - [#316 - feat(web): integrate hybrid location picker into profile flows](https://github.com/bounswe/bounswe2026group6/pull/316)
+   - [#321 - test(web): make onboarding neighborhood selection dynamic](https://github.com/bounswe/bounswe2026group6/pull/321)
+   - [#323 - feat(web): persist current location coordinates in profile flows](https://github.com/bounswe/bounswe2026group6/pull/323)
+   - [#330 - feat(web): add gathering areas page with map and resilient states](https://github.com/bounswe/bounswe2026group6/pull/330)
+   - [#331 - feat(web): implement permission-aware device location sharing flow](https://github.com/bounswe/bounswe2026group6/pull/331)
+   - [#346 - feat(web): introduce reusable Leaflet map canvas across location flows](https://github.com/bounswe/bounswe2026group6/pull/346)
+   - [#347 - feat(admin): add operational emergency fields to backend and admin dashboard](https://github.com/bounswe/bounswe2026group6/pull/347)
+   - [#348 - feat(admin): Build regional and category-based emergency insights](https://github.com/bounswe/bounswe2026group6/pull/348)
+   - [#350 - feat(admin): add deployment monitoring signals and dashboard tab](https://github.com/bounswe/bounswe2026group6/pull/350)
+   - [#390 - Fix Gathering Areas provider resilience, 406 handling, and map UX/address fallback](https://github.com/bounswe/bounswe2026group6/pull/390)
+   - [#392 - Improve profile location sync, add street autocomplete, and expand test coverage](https://github.com/bounswe/bounswe2026group6/pull/392)
+   - [#398 - feat(admin): add users tab listing with filters, pagination and tests](https://github.com/bounswe/bounswe2026group6/pull/398)
+   - [#399 - feat(admin): complete user ban and unban moderation flow with auth enforcement and assignment/request side effects](https://github.com/bounswe/bounswe2026group6/pull/399)
+   - [#400 - fix(android): guard location sharing without saved coordinates](https://github.com/bounswe/bounswe2026group6/pull/400)
+   - [#401 - Align profile name/DOB flow across web-android-backend](https://github.com/bounswe/bounswe2026group6/pull/401)
+   - [#423 - chore(web): remove switch account from top navbar menu](https://github.com/bounswe/bounswe2026group6/pull/423)
+   - [#518 - feat/Android UI overhaul: app shell/navigation redesign, shared UI system, and cross-screen consistency pass](https://github.com/bounswe/bounswe2026group6/pull/518)
+   - [#529 - feat(android): date of birth calendar picker with auto-formatted manual entry](https://github.com/bounswe/bounswe2026group6/pull/529)
+   - [#530 - Fix/profile remove profession keep first aid, add web DOB picker](https://github.com/bounswe/bounswe2026group6/pull/530)
+   - [#535 - feat(auth): implement Google Sign-In across Web and Android](https://github.com/bounswe/bounswe2026group6/pull/535)
+   - [#556 - fix(auth): improve Google sign-in flow across Android and web](https://github.com/bounswe/bounswe2026group6/pull/556)
+   - [#559 - fix(android): format notification timestamps on mobile](https://github.com/bounswe/bounswe2026group6/pull/559)
+   - [#560 - fix(android): allow non-com emails in auth validation](https://github.com/bounswe/bounswe2026group6/pull/560)
+   - [#562 - feat(web): viewport-based marker discovery and map location controls](https://github.com/bounswe/bounswe2026group6/pull/562)
+   - [#564 - release: sync main with development](https://github.com/bounswe/bounswe2026group6/pull/564)
+   - [#567 - release: Sync main with development](https://github.com/bounswe/bounswe2026group6/pull/567)
+   - [#605 - Fix News & Announcements parity between web and Android](https://github.com/bounswe/bounswe2026group6/pull/605)
+   - [#607 - Fix/Replace heart icon with NEPH app logo on Android auth screens](https://github.com/bounswe/bounswe2026group6/pull/607)
+   - [#620 - fix(android): current-location behavior](https://github.com/bounswe/bounswe2026group6/pull/620)
+
+   **Reviewed PRs since 7 April 2026:**
+
+   - [#243 - Fix/frontend fixes](https://github.com/bounswe/bounswe2026group6/pull/243)
+   - [#255 - fix: profile profession field improvements](https://github.com/bounswe/bounswe2026group6/pull/255)
+   - [#305 - chore: Prepared a documentation for copilot to follow](https://github.com/bounswe/bounswe2026group6/pull/305)
+   - [#308 - feat: Replace static TR tree with JSON datasets and harden tree/geocoder flows](https://github.com/bounswe/bounswe2026group6/pull/308)
+   - [#310 - feat: Add gathering areas backend module with Overpass integration, GeoJSON response, and integration test coverage](https://github.com/bounswe/bounswe2026group6/pull/310)
+   - [#318 - feature: implemented complete location selection save/retrieve flow](https://github.com/bounswe/bounswe2026group6/pull/318)
+   - [#324 - fix: clear shared coordinates on disable and align location-permission save flow](https://github.com/bounswe/bounswe2026group6/pull/324)
+   - [#325 - feat: update user location on app launch (non-blocking, permission-aware)](https://github.com/bounswe/bounswe2026group6/pull/325)
+   - [#327 - feat: implement gathering areas page with nearby data and resilient location states](https://github.com/bounswe/bounswe2026group6/pull/327)
+   - [#329 - feat: add aggregate emergency overview API and split admin endpoints into dedicated module](https://github.com/bounswe/bounswe2026group6/pull/329)
+   - [#336 - feat: implement advanced help-request matching with multi-responder support](https://github.com/bounswe/bounswe2026group6/pull/336)
+   - [#342 - feat: add admin dashboard page with guarded access and emergency overview](https://github.com/bounswe/bounswe2026group6/pull/342)
+   - [#345 - feat: add emergency history tab with filters, pagination, and accessibility improvements](https://github.com/bounswe/bounswe2026group6/pull/345)
+   - [#349 - feat: represent multi-responder assignments consistently in request flows](https://github.com/bounswe/bounswe2026group6/pull/349)
+   - [#422 - fix: shown priority and urgency info to user](https://github.com/bounswe/bounswe2026group6/pull/422)
+   - [#490 - feat: add multi-select request type filters, legend, and selection-sync on Help Request Map](https://github.com/bounswe/bounswe2026group6/pull/490)
+   - [#497 - feat: Expand gathering area POI categories and expose stable category metadata](https://github.com/bounswe/bounswe2026group6/pull/497)
+   - [#503 - feat: Add multi-select category filtering and crisis-map visual parity to Gathering Areas (Web + Android)](https://github.com/bounswe/bounswe2026group6/pull/503)
+   - [#521 - feat: expand notification coverage](https://github.com/bounswe/bounswe2026group6/pull/521)
+   - [#523 - feat: Improve Notifications page clarity and controls; add unread indicator dot on navbar](https://github.com/bounswe/bounswe2026group6/pull/523)
+   - [#524 - feat: Add NEPH logo assets to navbar and auth screens](https://github.com/bounswe/bounswe2026group6/pull/524)
+   - [#532 - feat: add viewport-based discovery for resource maps](https://github.com/bounswe/bounswe2026group6/pull/532)
+   - [#553 - fix: stabilize Android resource map UX](https://github.com/bounswe/bounswe2026group6/pull/553)
+   - [#566 - fix(android): pass Google server client ID to release build](https://github.com/bounswe/bounswe2026group6/pull/566)
+   - [#579 - fix(android): clear safe status when requesting help](https://github.com/bounswe/bounswe2026group6/pull/579)
+   - [#588 - Cleanup/web location search bar](https://github.com/bounswe/bounswe2026group6/pull/588)
+   - [#599 - fix: stabilize map location and loading behavior](https://github.com/bounswe/bounswe2026group6/pull/599)
+   - [#601 - feat: add bogazici final seed demo data](https://github.com/bounswe/bounswe2026group6/pull/601)
+   - [#603 - docs: prepare final release submission documents](https://github.com/bounswe/bounswe2026group6/pull/603)
+   - [#608 - Merge Development into Main](https://github.com/bounswe/bounswe2026group6/pull/608)
+   - [#617 - fix: fix help request validation/save failures during edit](https://github.com/bounswe/bounswe2026group6/pull/617)
+   - [#622 - fix: null fields and first aid expertise field](https://github.com/bounswe/bounswe2026group6/pull/622)
+
+7. **Conflict Resolution**
+
+   - Helped resolve web / Android / backend inconsistencies in auth, profile/location state, Google OAuth, admin behavior, maps, announcements/news, and tests.
+   - Helped resolve Google OAuth issues involving backend fields, web login/signup mode separation, Android release/debug client configuration, consent behavior, redirect behavior, and environment variables.
+   - Helped resolve map-loading and map-refresh problems across web and Android by debugging shared Leaflet behavior, viewport discovery, current-location state, stale markers, and provider fallback behavior.
+   - Helped resolve Gathering Areas provider and fallback issues by aligning backend/provider behavior with user-facing web and Android states.
+   - Helped resolve profile/location mismatches by aligning UI fields, backend payloads, DOB behavior, health/profile fields, coordinate metadata, and location persistence.
+   - Helped resolve admin moderation and analytics inconsistencies by tightening backend side effects, authorization checks, UI states, and E2E/backend tests.
+   - Helped resolve CI and automated test failures by updating tests after API/UI behavior changed and stabilizing flaky E2E assertions.
+
+8. **AI Transparency & Documentation**
+
+I used GitHub Copilot actively throughout implementation, debugging, testing, and PR preparation. Copilot was used as a development assistant for architecture checks, regression investigation, and test updates.
+
+A public shareable Copilot chat URL could not be generated from the current environment, so the prompt history is documented below.
+
+<details>
+<summary>Copilot prompt history</summary>
+
+- Asked to connect Android News and Announcements screens to backend announcements.
+- Asked to fix parity issues between Android and web News behavior.
+- Asked to prevent silent fallback behavior on web News pages.
+- Asked to update E2E fallback tests to match explicit error behavior.
+- Asked to replace Android auth heart icons with the NEPH app logo.
+- Asked for investigation of Request Help edit, navigation, and local-first synchronization behavior.
+- Asked to implement initial current-location startup behavior on Android Help Request Map.
+- Asked to implement initial current-location startup behavior on Android Gathering Areas Map.
+- Asked to add a live current-location marker on both Android maps.
+- Asked to keep map fetch behavior correct after location changes.
+- Asked to verify zoom and pan still trigger viewport-based data refresh.
+- Asked to ensure no broad fetch is triggered outside discovery constraints.
+- Asked to ensure visible-area fetch behavior remains correct.
+- Asked to diagnose why viewport changes sometimes did not refresh map results.
+- Asked whether current branch changes caused the map regression.
+- Asked to redesign live location marker style to differ from Gathering Area markers.
+- Asked to revert marker style back to the original green live marker.
+- Asked to commit Android map changes and prepare a PR title and description.
+- Asked to explain exactly what changed for the viewport refresh issue.
+- Asked to create an empty commit to retrigger GitHub CI.
+- Asked to fix CI failures in Android E2E unit tests.
+- Asked to update map tests after shared map API signature changes.
+- Asked to update viewport key test expectations after precision-format change.
+- Asked to address review feedback about initial global fetch racing with current-location startup.
+- Asked to make first-run permission and fallback behavior explicit rather than silent.
+- Asked to add initial fallback messages for denied permission and unavailable location.
+- Asked to commit review-fix changes for map behavior.
+- Asked to generate demo SQL mock data for a safe user and an admin user scenario.
+- Asked to generate a bcrypt password hash for demo credentials.
+- Asked to align mock data with existing database tables and contracts.
+- Asked for inventory of all Android app screens and reusable UI components.
+- Asked for a repository-wide social authentication inventory across web, Android, and backend.
+- Asked for a repository-wide map codebase analysis across web, Android, and backend.
+
+</details>
+
+9. **Individual Testing Efforts**
+
+   My testing effort focused on the full-stack flows I implemented or stabilized: auth, Google OAuth, profile/location sync, Gathering Areas, Help Request Map, admin dashboard/moderation, notifications, announcements/news parity, and map/current-location behavior.
+
+   I added and updated automated tests across web E2E, backend integration/unit, and Android unit tests. I also manually verified affected flows on web and Android, including login/signup, Google Sign-In, profile editing, current-location sharing, map picker behavior, Gathering Areas, Help Request Map, admin dashboard, user ban/unban, notifications, announcements, and final demo scenarios.
+
+Test-related PRs include:
+
+- [#620](https://github.com/bounswe/bounswe2026group6/pull/620) — Android current-location map behavior tests, especially Leaflet map viewport/current-location behavior.
+- [#605](https://github.com/bounswe/bounswe2026group6/pull/605) — News & Announcements parity fallback E2E coverage.
+- [#562](https://github.com/bounswe/bounswe2026group6/pull/562) — Web viewport marker discovery and map E2E tests.
+- [#560](https://github.com/bounswe/bounswe2026group6/pull/560) — Android auth validation test coverage for non-`.com` emails.
+- [#556](https://github.com/bounswe/bounswe2026group6/pull/556) — Google social login flow regression tests.
+- [#535](https://github.com/bounswe/bounswe2026group6/pull/535) — Google Sign-In backend/auth test coverage.
+- [#530](https://github.com/bounswe/bounswe2026group6/pull/530) — Onboarding E2E updates for profile field changes.
+- [#518](https://github.com/bounswe/bounswe2026group6/pull/518) — Android UI overhaul with Android E2E coverage.
+- [#401](https://github.com/bounswe/bounswe2026group6/pull/401) — Profile name/DOB backend unit, integration, and onboarding E2E tests.
+- [#400](https://github.com/bounswe/bounswe2026group6/pull/400) — Android profile location payload tests.
+- [#399](https://github.com/bounswe/bounswe2026group6/pull/399) — Admin ban/unban moderation backend and web E2E tests.
+- [#398](https://github.com/bounswe/bounswe2026group6/pull/398) — Admin users listing/filtering tests.
+- [#392](https://github.com/bounswe/bounswe2026group6/pull/392) — Profile location sync backend and web E2E coverage.
+- [#390](https://github.com/bounswe/bounswe2026group6/pull/390) — Gathering Areas provider resilience and E2E coverage.
+- [#350](https://github.com/bounswe/bounswe2026group6/pull/350) — Admin deployment monitoring backend and E2E tests.
+- [#348](https://github.com/bounswe/bounswe2026group6/pull/348) — Admin emergency insights backend and E2E tests.
+- [#347](https://github.com/bounswe/bounswe2026group6/pull/347) — Admin operational emergency history/overview tests.
+- [#331](https://github.com/bounswe/bounswe2026group6/pull/331) — Device location sharing E2E coverage.
+- [#330](https://github.com/bounswe/bounswe2026group6/pull/330) — Gathering Areas page E2E coverage.
+- [#321](https://github.com/bounswe/bounswe2026group6/pull/321) — Onboarding location E2E stabilization.
+
+   **Android test source files:**
+   - android/app/src/test/java/com/neph/features/auth/util/AuthValidationTest.kt
+   - android/app/src/test/java/com/neph/features/profile/data/ProfileRepositoryLocationPayloadTest.kt
+   - android/app/src/test/java/com/neph/ui/map/LeafletMapWebViewTest.kt
+
+   **Backend test source files:**
+   - backend/tests/integration/modules/admin/admin-deployment-monitoring.integration.test.js
+   - backend/tests/integration/modules/admin/admin-emergency-analytics.integration.test.js
+   - backend/tests/integration/modules/admin/admin-emergency-history.integration.test.js
+   - backend/tests/integration/modules/admin/admin-emergency-overview.integration.test.js
+   - backend/tests/integration/modules/admin/admin-users.integration.test.js
+   - backend/tests/integration/modules/auth/auth.integration.test.js
+   - backend/tests/integration/modules/gathering-areas/gathering-areas.integration.test.js
+   - backend/tests/integration/modules/gathering-areas/gathering-areas.provider-failures.integration.test.js
+   - backend/tests/integration/modules/help-requests/help-requests.integration.test.js
+   - backend/tests/integration/modules/location/location.integration.test.js
+   - backend/tests/integration/modules/profiles/profiles.integration.test.js
+   - backend/tests/unit/modules/admin/service.test.js
+   - backend/tests/unit/modules/announcements/routes.test.js
+   - backend/tests/unit/modules/auth/controller.test.js
+   - backend/tests/unit/modules/auth/middleware.test.js
+   - backend/tests/unit/modules/auth/routes.rate-limit.test.js
+   - backend/tests/unit/modules/auth/service.test.js
+   - backend/tests/unit/modules/profiles/service.test.js
+   - backend/tests/unit/modules/profiles/validators.test.js
+
+   **Web test source files:**
+   - web/e2e/admin-dashboard.spec.js
+   - web/e2e/admin-deployment-monitoring.spec.js
+   - web/e2e/admin-history.spec.js
+   - web/e2e/admin-insights.spec.js
+   - web/e2e/admin-users.spec.js
+   - web/e2e/gathering-areas.spec.js
+   - web/e2e/help-request-map.spec.js
+   - web/e2e/navigation.spec.js
+   - web/e2e/news-fallback.spec.js
+   - web/e2e/onboarding.spec.js
+   - web/e2e/profile-and-privacy.spec.js
+   - web/e2e/profile-location-sync.spec.js
+
+10. **Additional Information**
+
+   A large part of my contribution was full-stack ownership of user-facing flows. I implemented both the visible web/Android experience and the backend/API behavior, data contracts, state handling, tests, and regression fixes behind those flows. This was especially important for auth/Google OAuth, profile/location flows, maps, Gathering Areas, Help Request Map, admin coordination, notifications, and announcements/news. I also contributed heavily to final-stage stabilization to make these flows reliable in real end-to-end demo scenarios.
+</details>
+
+
+
+
+
+<details>
 <summary><b> Rojhat Delibaş (Backend, Mobile, Web) </b></summary>
 
 ### 1. Responsibilities
