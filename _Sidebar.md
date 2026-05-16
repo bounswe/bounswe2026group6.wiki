@@ -45,22 +45,21 @@
 - [Lab 9 Report (30/04/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-9-Report-%E2%80%90-30.04.2026)
 - [Lab 10 Report (07/05/2026)](https://github.com/bounswe/bounswe2026group6/wiki/Lab-10-Report-%E2%80%90-07.05.2026)
 
-
-## 🎦 Scenarios and Mock-ups
+## 🎬 Scenarios and Mock-ups
 - [Scenario 1: Injured Neighbor](https://github.com/bounswe/bounswe2026group6/wiki/injured-neighbor)
 - [Scenario 2: Volunteer Users Help Offer](https://github.com/bounswe/bounswe2026group6/wiki/Scenerio-2:-Volunteer-Users-Help-Offer)
 - [Scenario 3: User Registration and Profile Setup](https://github.com/bounswe/bounswe2026group6/wiki/Scenario-3:-User-Registration-and-Profile-Setup)
 
-## 📄 Use Case Diagrams
+## 🧩 Use Case Diagrams
 - [Use Case Diagram (Final)](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-(Final))
 - [Use Case Diagram for Scenerio 1 ‐ Sub‐group 2](https://github.com/bounswe/bounswe2026group6/wiki/Scenario-1-Use-Case-Diagram)
 - [Use Case Diagram for Scenerio 2 ‐ Sub‐group 3](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-2-%E2%80%90-Sub%E2%80%90group-3)
 - [Use Case Diagram for Scenerio 3 ‐ Sub‐group 1](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-3-%E2%80%90-Sub%E2%80%90group-1)
 
-## 📄 Class Diagram
+## 🏗️ Class Diagram
 - [Class Diagram](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
 
-## 📄 Sequence Diagrams
+## 🔁 Sequence Diagrams
 - [Sequence Diagram - Alper Kartkaya](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Use-Case-of-Scenerio-1-%E2%80%90-Alper-Kartkaya)
 - [Sequence Diagram - Kağan Can](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-Declare-Availability-&-Auto%E2%80%90Assignment-(Online))
 - [Sequence Diagram - Mehmet Can Gürbüz](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-2-%E2%80%90-Offline-Availability-Declaration-&-Sync)
@@ -69,11 +68,29 @@
 - [Sequence Diagram - Gülce Tahtasız](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-3-%E2%80%90-Complete-Profile-Setup)
 - [Sequence Diagram - Rojhat Delibaş](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-for-Scenario-3-%E2%80%90-Sign-Up-and-Email-Verification)
 
-## 💻 Implementation Plan
+## 🛠️ Implementation Plan
 - [[MVP Plan|https://github.com/bounswe/bounswe2026group6/wiki/MVP-Plan]]
 - [[Final Milestone Plan|https://github.com/bounswe/bounswe2026group6/wiki/Final-Milestone-Plan]]
 
-## 📁 Project
+## 📦 Deliverables
+
+<details>
+<summary><b>MVP Deliverables</b></summary>
+
+- [[MVP Deliverables Document 1|https://github.com/bounswe/bounswe2026group6/wiki/mvp1]]<br>
+- [[MVP Deliverables Document 2|https://github.com/bounswe/bounswe2026group6/wiki/mvp2]]<br>
+
+</details>
+
+<details>
+<summary><b>Final Milestone Deliverables</b></summary>
+
+- [[Final Milestone Deliverables|https://github.com/bounswe/bounswe2026group6/wiki/Final-Milestone-Deliverables]]<br>
+
+</details>
+
+
+## 📚 Project
 - [[Elicitation Questions|https://github.com/bounswe/bounswe2026group6/wiki/Elicitation-Questions-%E2%80%90-Neighborhood-Emergency-Preparedness-Hub]]
 - [[Requirements|https://github.com/bounswe/bounswe2026group6/wiki/Requirements]]
 - [[Project Plan|https://github.com/bounswe/bounswe2026group6/wiki/Project-Plan]]
@@ -87,14 +104,15 @@
 - [[Requirements Review | https://github.com/bounswe/bounswe2026group6/wiki/Requirement-Review]]
 - [[Data Strategy | https://github.com/bounswe/bounswe2026group6/wiki/Data-Strategy]]
 - [[Final Demo Plan | https://github.com/bounswe/bounswe2026group6/wiki/Final-Demo-Plan]]
+- [[Final UI UX Code References | https://github.com/bounswe/bounswe2026group6/wiki/Final-UI-UX-Code-References]]
 
-
-## 🧪 Acceptance Tests
+## ✅ Acceptance Tests
 - [[Acceptance Testing Strategy | https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Testing-Strategy]]
-- [[Acceptance Test: Mobile Help Request Offline-First Flow | https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Test-Mobile-Help-Request-Offline-First-Flow]]
 
-## 🚀 Alpha Release
+## 🚀 Releases
 - [[Alpha Release|https://github.com/bounswe/bounswe2026group6/wiki/Alpha-Release]]
+- [[Final Milestone Release|https://github.com/bounswe/bounswe2026group6/wiki/Final-Milestone-Release]]
+
 
 
 
