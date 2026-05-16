@@ -1237,7 +1237,7 @@ Test-related PRs include:
 
 
 <details>
-<summary><b> Rojhat Delibaş (Backend, Mobile, Web) </b></summary>
+<summary><b> Rojhat Delibaş (Backend, Mobile, Frontend) </b></summary>
 
 ### 1. Responsibilities
 
