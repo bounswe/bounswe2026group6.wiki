@@ -709,66 +709,269 @@ Overall, the demo confirmed that the final release covers the main flows expecte
 
 ## 5. Individual Contributions
 
-### 5.1 [Team Member Name]
+### 5.1 Kagan Can (Frontend, Mobile, Backend, DevOps)
 
-#### Responsibilities
+1. *Responsibilities*
 
-- [Responsibility 1]
-- [Responsibility 2]
-- [Responsibility 3]
+   During this milestone, I worked across frontend, mobile, backend, and DevOps. In addition to implementation work, I acted as a cross-functional coordinator for the team by organizing issue planning, prioritizing demo-critical fixes, preparing AI-assisted development prompts, coordinating PR/release flow, supporting deployment decisions, and helping the team keep the project aligned before the final demo.
 
-#### Main Contributions
+2. *Main Contributions*
 
-- [Contribution 1]
-- [Contribution 2]
-- [Contribution 3]
+   - Coordinated final milestone planning, issue grooming, release preparation, demo preparation, and PR quality review.
+   - Prepared and managed issue definitions for major final-stage improvements, especially around maps, location, operational location, Android CI, emergency usability, demo data, and release documentation.
+   - Implemented and fixed major Android/mobile flows, especially around location, maps, Request Help, Gathering Areas, safety status, availability, and Android release readiness.
+   - Implemented backend and integration changes for operational location, volunteer availability, stale-location guards, advanced matching, request metadata, and demo data.
+   - Supported frontend/web integration and cleanup tasks, especially around location selection, map behavior, API alignment, and release documentation.
+   - Helped resolve deployment, release, branch synchronization, dependency/security, migration workflow, API base URL, and Android release Google Sign-In configuration issues.
 
-#### Significant Issues
+3. *Significant Issues (Strict Limit)*
 
-##### Code-Related Issues
+   *Code-related issues:*
 
-- Issue #[ID]: [Issue Title] — [Brief explanation]
-- Issue #[ID]: [Issue Title] — [Brief explanation]
-- Issue #[ID]: [Issue Title] — [Brief explanation]
+   1. [#428 - Separate Residential and Operational Location Flows](https://github.com/bounswe/bounswe2026group6/issues/428): Planned and implemented the separation between residential/profile location and operational/emergency location. Related implementation includes [PR #439](https://github.com/bounswe/bounswe2026group6/pull/439), [PR #443](https://github.com/bounswe/bounswe2026group6/pull/443), [PR #446](https://github.com/bounswe/bounswe2026group6/pull/446), and [PR #447](https://github.com/bounswe/bounswe2026group6/pull/447).
+   2. [#531 - Implement Viewport-Based Marker Discovery for Resource Maps](https://github.com/bounswe/bounswe2026group6/issues/531): Implemented Android/backend viewport-based discovery for resource maps through [PR #532](https://github.com/bounswe/bounswe2026group6/pull/532), followed by stabilization work in [PR #553](https://github.com/bounswe/bounswe2026group6/pull/553), [PR #599](https://github.com/bounswe/bounswe2026group6/pull/599), and [PR #623](https://github.com/bounswe/bounswe2026group6/pull/623).
+   3. [#494 - Mobile maps do not load across Android map surfaces](https://github.com/bounswe/bounswe2026group6/issues/494): Fixed shared Android map loading and Gathering Areas map behavior through [PR #495](https://github.com/bounswe/bounswe2026group6/pull/495) and [PR #526](https://github.com/bounswe/bounswe2026group6/pull/526).
 
-##### Non-Code-Related Issues
+   *Non-code-related / coordination issues:*
 
-- Issue #[ID]: [Issue Title] — [Brief explanation]
-- Issue #[ID]: [Issue Title] — [Brief explanation]
-- Issue #[ID]: [Issue Title] — [Brief explanation]
+   1. [#602 - Prepare final release submission docs and env examples](https://github.com/bounswe/bounswe2026group6/issues/602): Prepared final evaluator-facing setup, release, environment, and demo documentation through [PR #603](https://github.com/bounswe/bounswe2026group6/pull/603).
+   2. [#304 - Copilot Document](https://github.com/bounswe/bounswe2026group6/issues/304): Created AI/development guidance documentation for consistent AI-assisted implementation through [PR #305](https://github.com/bounswe/bounswe2026group6/pull/305).
+   3. [#627 - Meeting #12](https://github.com/bounswe/bounswe2026group6/issues/627): Organized final-stage coordination around presentation scenarios, role review, rehearsal helper text, and data strategy before the final demo.
 
-#### Pull Requests
+4. *Code-Related Issues*
 
-- PR #[ID]: [PR Title] — [Brief explanation]  
-  Conflict Resolution: [No conflict occurred / Explain resolution]
+   My code-related work mainly focused on Android/mobile stabilization, map/location infrastructure, backend emergency coordination logic, advanced matching, volunteer availability, Request Help behavior, and release-critical bug fixes. The most representative code issues are listed above under the strict-limit significant issues section, and the full implementation evidence is listed through my PRs below.
 
-- PR #[ID]: [PR Title] — [Brief explanation]  
-  Conflict Resolution: [No conflict occurred / Explain resolution]
+5. *Non-Code-Related Issues*
 
-- PR #[ID]: [PR Title] — [Brief explanation]  
-  Conflict Resolution: [No conflict occurred / Explain resolution]
+   My non-code work mainly involved project coordination, issue planning, release management, documentation, AI-assisted development organization, meeting/demo preparation, and PR quality review. The most representative non-code issues are listed above under the strict-limit significant issues section.
 
-#### AI Transparency & Documentation
+6. *Pull Requests*
 
-##### Tool Summary
+   *Created / authored PRs since 7 April 2026 (this milestone only):*
 
-- [Tool Name]&#58; [How the tool was used]
-- [Tool Name]&#58; [How the tool was used]
-- [Tool Name]&#58; [How the tool was used]
+   - [#230 - feat: updated frontend files for location integration](https://github.com/bounswe/bounswe2026group6/pull/230)
+   - [#237 - chore: dockerize project](https://github.com/bounswe/bounswe2026group6/pull/237)
+   - [#242 - chore: created setup file and updated repo readme file](https://github.com/bounswe/bounswe2026group6/pull/242)
+   - [#246 - Merge Development Into Main](https://github.com/bounswe/bounswe2026group6/pull/246)
+   - [#248 - Merge CI Updates Into Main](https://github.com/bounswe/bounswe2026group6/pull/248)
+   - [#261 - Merge Development](https://github.com/bounswe/bounswe2026group6/pull/261)
+   - [#305 - chore: Prepared a documentation for copilot to follow](https://github.com/bounswe/bounswe2026group6/pull/305)
+   - [#318 - feature: implemented complete location selection save/retrieve flow](https://github.com/bounswe/bounswe2026group6/pull/318)
+   - [#322 - feat: implement permission-aware current location sharing for android](https://github.com/bounswe/bounswe2026group6/pull/322)
+   - [#324 - fix: clear shared coordinates on disable and align location-permission save flow](https://github.com/bounswe/bounswe2026group6/pull/324)
+   - [#325 - feat: update user location on app launch (non-blocking, permission-aware)](https://github.com/bounswe/bounswe2026group6/pull/325)
+   - [#326 - feat: add guest location autofill flow to Request Help form](https://github.com/bounswe/bounswe2026group6/pull/326)
+   - [#327 - feat: implement gathering areas page with nearby data and resilient location states](https://github.com/bounswe/bounswe2026group6/pull/327)
+   - [#328 - feat: add reusable shared map integration](https://github.com/bounswe/bounswe2026group6/pull/328)
+   - [#336 - feat: implement advanced help-request matching with multi-responder support](https://github.com/bounswe/bounswe2026group6/pull/336)
+   - [#349 - feat: represent multi-responder assignments consistently in request flows](https://github.com/bounswe/bounswe2026group6/pull/349)
+   - [#352 - feat: surface urgency, priority, and lifecycle metadata in request views](https://github.com/bounswe/bounswe2026group6/pull/352)
+   - [#353 - test: lock in request history visibility behavior](https://github.com/bounswe/bounswe2026group6/pull/353)
+   - [#354 - feat: improve requester request overview across current and history](https://github.com/bounswe/bounswe2026group6/pull/354)
+   - [#418 - fix: add in-app OSM map picker for location selection for mobile](https://github.com/bounswe/bounswe2026group6/pull/418)
+   - [#419 - fix: reset gathering areas initial state and provider error messaging](https://github.com/bounswe/bounswe2026group6/pull/419)
+   - [#421 - feat: add android ci workflow](https://github.com/bounswe/bounswe2026group6/pull/421)
+   - [#422 - fix: shown priority and urgency info to user](https://github.com/bounswe/bounswe2026group6/pull/422)
+   - [#439 - feat: add operational location model and api](https://github.com/bounswe/bounswe2026group6/pull/439)
+   - [#443 - fix: contextual location permission ux](https://github.com/bounswe/bounswe2026group6/pull/443)
+   - [#446 - feature: toggling availability updates operational location](https://github.com/bounswe/bounswe2026group6/pull/446)
+   - [#447 - feat: add stale location guard and availability expiry](https://github.com/bounswe/bounswe2026group6/pull/447)
+   - [#454 - fix: parse country-specific Android location tree](https://github.com/bounswe/bounswe2026group6/pull/454)
+   - [#455 - fix: make gathering areas resilient to provider failures](https://github.com/bounswe/bounswe2026group6/pull/455)
+   - [#457 - feat: add offline safety check-in support](https://github.com/bounswe/bounswe2026group6/pull/457)
+   - [#481 - Fix/release conflicts and security alerts](https://github.com/bounswe/bounswe2026group6/pull/481)
+   - [#482 - fix: sync main into development](https://github.com/bounswe/bounswe2026group6/pull/482)
+   - [#495 - fix: restore mobile map loading and gathering areas map](https://github.com/bounswe/bounswe2026group6/pull/495)
+   - [#499 - fix: make overflowing screens scrollable](https://github.com/bounswe/bounswe2026group6/pull/499)
+   - [#505 - feat: add reusable directions helpers](https://github.com/bounswe/bounswe2026group6/pull/505)
+   - [#526 - fix: shared leaflet map component](https://github.com/bounswe/bounswe2026group6/pull/526)
+   - [#532 - feat: add viewport-based discovery for resource maps](https://github.com/bounswe/bounswe2026group6/pull/532)
+   - [#538 - Main and Development Branch Sync](https://github.com/bounswe/bounswe2026group6/pull/538)
+   - [#553 - fix: stabilize Android resource map UX](https://github.com/bounswe/bounswe2026group6/pull/553)
+   - [#566 - fix(android): pass Google server client ID to release build](https://github.com/bounswe/bounswe2026group6/pull/566)
+   - [#579 - fix(android): clear safe status when requesting help](https://github.com/bounswe/bounswe2026group6/pull/579)
+   - [#582 - feat(android): improve home safety status UX](https://github.com/bounswe/bounswe2026group6/pull/582)
+   - [#584 - fix: align current location and viewport refresh behavior](https://github.com/bounswe/bounswe2026group6/pull/584)
+   - [#588 - Cleanup/web location search bar](https://github.com/bounswe/bounswe2026group6/pull/588)
+   - [#594 - Merge Development Into Main](https://github.com/bounswe/bounswe2026group6/pull/594)
+   - [#595 - fix: failed workflow by adding idempotent migration](https://github.com/bounswe/bounswe2026group6/pull/595)
+   - [#596 - Fix Failed Migration Workflow](https://github.com/bounswe/bounswe2026group6/pull/596)
+   - [#599 - fix: stabilize map location and loading behavior](https://github.com/bounswe/bounswe2026group6/pull/599)
+   - [#601 - feat: add bogazici final seed demo data](https://github.com/bounswe/bounswe2026group6/pull/601)
+   - [#603 - docs: prepare final release submission documents](https://github.com/bounswe/bounswe2026group6/pull/603)
+   - [#604 - fix(android): navigate after edited help request submission](https://github.com/bounswe/bounswe2026group6/pull/604)
+   - [#608 - Merge Development into Main](https://github.com/bounswe/bounswe2026group6/pull/608)
+   - [#623 - fix: viewport loading and state info](https://github.com/bounswe/bounswe2026group6/pull/623)
 
-##### Prompts
+   *Reviewed PRs since 7 April 2026 (this milestone only):*
 
-- [Link to prompts stored in GitHub Wiki]
+   - [#232 - Keep main branch up to date with dev branch.](https://github.com/bounswe/bounswe2026group6/pull/232)
+   - [#234 - fix: apk-release action fix with secrets](https://github.com/bounswe/bounswe2026group6/pull/234)
+   - [#235 - Fix/android mvp flow cleanup](https://github.com/bounswe/bounswe2026group6/pull/235)
+   - [#236 - Development](https://github.com/bounswe/bounswe2026group6/pull/236)
+   - [#241 - fix: docker environment for local](https://github.com/bounswe/bounswe2026group6/pull/241)
+   - [#247 - fix: CI action update](https://github.com/bounswe/bounswe2026group6/pull/247)
+   - [#254 - Keeping Main Up to Date with Development](https://github.com/bounswe/bounswe2026group6/pull/254)
+   - [#256 - release : Update main branch and release latest version](https://github.com/bounswe/bounswe2026group6/pull/256)
+   - [#260 - feat: standardize DB migrations under backend and add local/prod migration workflow](https://github.com/bounswe/bounswe2026group6/pull/260)
+   - [#300 - [Feature] Implement android offline-first data layer and sync](https://github.com/bounswe/bounswe2026group6/pull/300)
+   - [#301 - chore: remove project and team introduction content from web app](https://github.com/bounswe/bounswe2026group6/pull/301)
+   - [#302 - Add shared location infrastructure and hybrid location validation safeguards](https://github.com/bounswe/bounswe2026group6/pull/302)
+   - [#312 - feat(web): add reusable location map infrastructure for shared location flows](https://github.com/bounswe/bounswe2026group6/pull/312)
+   - [#313 - [Feature/tests] Design and implement E2E tests](https://github.com/bounswe/bounswe2026group6/pull/313)
+   - [#316 - feat(web): integrate hybrid location picker into profile flows](https://github.com/bounswe/bounswe2026group6/pull/316)
+   - [#319 - chore(deps): bump next from 16.2.0 to 16.2.3 in /web](https://github.com/bounswe/bounswe2026group6/pull/319)
+   - [#320 - chore(deps): bump nodemailer from 8.0.4 to 8.0.5 in /backend](https://github.com/bounswe/bounswe2026group6/pull/320)
+   - [#321 - test(web): make onboarding neighborhood selection dynamic](https://github.com/bounswe/bounswe2026group6/pull/321)
+   - [#330 - feat(web): add gathering areas page with map and resilient states](https://github.com/bounswe/bounswe2026group6/pull/330)
+   - [#331 - feat(web): implement permission-aware device location sharing flow](https://github.com/bounswe/bounswe2026group6/pull/331)
+   - [#342 - feat: add admin dashboard page with guarded access and emergency overview](https://github.com/bounswe/bounswe2026group6/pull/342)
+   - [#344 - feat: build notification infrastructure with in-app and FCM push support](https://github.com/bounswe/bounswe2026group6/pull/344)
+   - [#346 - feat(web): introduce reusable Leaflet map canvas across location flows](https://github.com/bounswe/bounswe2026group6/pull/346)
+   - [#347 - feat(admin): add operational emergency fields to backend and admin dashboard](https://github.com/bounswe/bounswe2026group6/pull/347)
+   - [#348 - feat(admin): Build regional and category-based emergency insights](https://github.com/bounswe/bounswe2026group6/pull/348)
+   - [#350 - feat(admin): add deployment monitoring signals and dashboard tab](https://github.com/bounswe/bounswe2026group6/pull/350)
+   - [#351 - fix(auth): scope login rate-limit per email+ip](https://github.com/bounswe/bounswe2026group6/pull/351)
+   - [#355 - fix(help-requests): secure guest request flow while keeping guest create](https://github.com/bounswe/bounswe2026group6/pull/355)
+   - [#356 - feat: make selected help request fields optional](https://github.com/bounswe/bounswe2026group6/pull/356)
+   - [#357 - feat: build privacy & security page](https://github.com/bounswe/bounswe2026group6/pull/357)
+   - [#359 - feat: implement backend-backed news announcements with admin CRUD](https://github.com/bounswe/bounswe2026group6/pull/359)
+   - [#389 - feat:add public active help-requests visibility API for crisis map with filters and tests](https://github.com/bounswe/bounswe2026group6/pull/389)
+   - [#390 - Fix Gathering Areas provider resilience, 406 handling, and map UX/address fallback](https://github.com/bounswe/bounswe2026group6/pull/390)
+   - [#393 - feat: Add web Help Request Map for waiting crisis requests](https://github.com/bounswe/bounswe2026group6/pull/393)
+   - [#394 - feat: Add Android Help Request Map for waiting crisis requests](https://github.com/bounswe/bounswe2026group6/pull/394)
+   - [#398 - feat(admin): add users tab listing with filters, pagination and tests](https://github.com/bounswe/bounswe2026group6/pull/398)
+   - [#399 - feat(admin): complete user ban and unban moderation flow with auth enforcement and assignment/request side effects](https://github.com/bounswe/bounswe2026group6/pull/399)
+   - [#400 - fix(android): guard location sharing without saved coordinates](https://github.com/bounswe/bounswe2026group6/pull/400)
+   - [#401 - Align profile name/DOB flow across web-android-backend](https://github.com/bounswe/bounswe2026group6/pull/401)
+   - [#402 - uı: Move Notifications from Navbar Tab to Right-Side Bell Icon](https://github.com/bounswe/bounswe2026group6/pull/402)
+   - [#408 - feat: Add assignment route distance support](https://github.com/bounswe/bounswe2026group6/pull/408)
+   - [#413 - [Feature] safety status & emergency mode implementation](https://github.com/bounswe/bounswe2026group6/pull/413)
+   - [#423 - chore(web): remove switch account from top navbar menu](https://github.com/bounswe/bounswe2026group6/pull/423)
+   - [#424 - feat: add idempotent demo data seed script](https://github.com/bounswe/bounswe2026group6/pull/424)
+   - [#427 - Implement trusted safety circles](https://github.com/bounswe/bounswe2026group6/pull/427)
+   - [#440 - chore(deps): bump uuid from 13.0.0 to 14.0.0 in /backend](https://github.com/bounswe/bounswe2026group6/pull/440)
+   - [#441 - chore(deps-dev): bump postcss from 8.5.8 to 8.5.10 in /web](https://github.com/bounswe/bounswe2026group6/pull/441)
+   - [#442 - fix: Android profile residential location handling](https://github.com/bounswe/bounswe2026group6/pull/442)
+   - [#444 - fix: Android privacy save cache merge](https://github.com/bounswe/bounswe2026group6/pull/444)
+   - [#445 - feat: add Android operational location refresh](https://github.com/bounswe/bounswe2026group6/pull/445)
+   - [#453 - feat: use operational location snapshots for request help](https://github.com/bounswe/bounswe2026group6/pull/453)
+   - [#456 - feat: cache nearby visible users for offline access](https://github.com/bounswe/bounswe2026group6/pull/456)
+   - [#458 - bug: Add exit confirmation on system back for Home/Welcome root routes](https://github.com/bounswe/bounswe2026group6/pull/458)
+   - [#459 - feat: pause availability when location state is stale](https://github.com/bounswe/bounswe2026group6/pull/459)
+   - [#461 - fix: implement fallback content mechanism during API failures](https://github.com/bounswe/bounswe2026group6/pull/461)
+   - [#462 - feat: implement user account soft deletion and request state cleanup](https://github.com/bounswe/bounswe2026group6/pull/462)
+   - [#463 - fix: Android Privacy & Security nested scroll crash](https://github.com/bounswe/bounswe2026group6/pull/463)
+   - [#466 - Release v0.2.0](https://github.com/bounswe/bounswe2026group6/pull/466)
+   - [#467 - feat: add cross-platform dark theme support for web and Android](https://github.com/bounswe/bounswe2026group6/pull/467)
+   - [#491 - Fix Android lifecycle timestamp timezone display](https://github.com/bounswe/bounswe2026group6/pull/491)
+   - [#501 - fix: Android location permission bootstrap and privacy defaults](https://github.com/bounswe/bounswe2026group6/pull/501)
+   - [#504 - fix: Android account deletion flow](https://github.com/bounswe/bounswe2026group6/pull/504)
+   - [#518 - feat/Android UI overhaul: app shell/navigation redesign, shared UI system, and cross-screen consistency pass](https://github.com/bounswe/bounswe2026group6/pull/518)
+   - [#519 - feat: add get directions actions](https://github.com/bounswe/bounswe2026group6/pull/519)
+   - [#525 - feat: add demo seed migration](https://github.com/bounswe/bounswe2026group6/pull/525)
+   - [#529 - feat(android): date of birth calendar picker with auto-formatted manual entry](https://github.com/bounswe/bounswe2026group6/pull/529)
+   - [#530 - Fix/profile remove profession keep first aid, add web DOB picker](https://github.com/bounswe/bounswe2026group6/pull/530)
+   - [#533 - feat: add first-signup step-by-step onboarding modal and remove static help tab](https://github.com/bounswe/bounswe2026group6/pull/533)
+   - [#534 - feat: add NEPH brand logos to navbar and auth screens](https://github.com/bounswe/bounswe2026group6/pull/534)
+   - [#535 - feat(auth): implement Google Sign-In across Web and Android](https://github.com/bounswe/bounswe2026group6/pull/535)
+   - [#536 - release: Keep main up to date with development for final release](https://github.com/bounswe/bounswe2026group6/pull/536)
+   - [#537 - chore(deps): bump fast-xml-builder from 1.1.5 to 1.2.0 in /backend](https://github.com/bounswe/bounswe2026group6/pull/537)
+   - [#556 - fix(auth): improve Google sign-in flow across Android and web](https://github.com/bounswe/bounswe2026group6/pull/556)
+   - [#559 - fix(android): format notification timestamps on mobile](https://github.com/bounswe/bounswe2026group6/pull/559)
+   - [#560 - fix(android): allow non-com emails in auth validation](https://github.com/bounswe/bounswe2026group6/pull/560)
+   - [#562 - feat(web): viewport-based marker discovery and map location controls](https://github.com/bounswe/bounswe2026group6/pull/562)
+   - [#563 - fix: mobile account soft deletion and fresh re-signup handling](https://github.com/bounswe/bounswe2026group6/pull/563)
+   - [#564 - release: sync main with development](https://github.com/bounswe/bounswe2026group6/pull/564)
+   - [#565 - fix: enable mobile privacy location sharing save flow](https://github.com/bounswe/bounswe2026group6/pull/565)
+   - [#567 - release: Sync main with development](https://github.com/bounswe/bounswe2026group6/pull/567)
+   - [#570 - feat: update request help health sharing consent](https://github.com/bounswe/bounswe2026group6/pull/570)
+   - [#572 - feat(mobile): implement contextual self-onboarding](https://github.com/bounswe/bounswe2026group6/pull/572)
+   - [#573 - feat:Refactor privacy settings and remove health visibility control](https://github.com/bounswe/bounswe2026group6/pull/573)
+   - [#575 - fix: prevent duplicate navigation stack entries](https://github.com/bounswe/bounswe2026group6/pull/575)
+   - [#576 - feat: add theme-aware logo support for web and mobile](https://github.com/bounswe/bounswe2026group6/pull/576)
+   - [#577 - feat: add theme toggle to navigation bar](https://github.com/bounswe/bounswe2026group6/pull/577)
+   - [#585 - feat: Replace current-day timestamps with Today/Yesterday labels](https://github.com/bounswe/bounswe2026group6/pull/585)
+   - [#586 - fix: notification page timezone handling](https://github.com/bounswe/bounswe2026group6/pull/586)
+   - [#592 - fix: safety circle check-in timestamp formatting](https://github.com/bounswe/bounswe2026group6/pull/592)
+   - [#593 - fix: defer help request creation until form submit](https://github.com/bounswe/bounswe2026group6/pull/593)
+   - [#605 - Fix News & Announcements parity between web and Android](https://github.com/bounswe/bounswe2026group6/pull/605)
+   - [#607 - Fix/Replace heart icon with NEPH app logo on Android auth screens](https://github.com/bounswe/bounswe2026group6/pull/607)
+   - [#620 - fix(android): current-location behavior](https://github.com/bounswe/bounswe2026group6/pull/620)
+   - [#626 - release: keep main up to date with development for final release](https://github.com/bounswe/bounswe2026group6/pull/626)
 
-#### Individual Testing Efforts
+7. *Conflict Resolution*
 
-- [Test Name / Commit #ID] — [Brief explanation]
-- [Test Name / Commit #ID] — [Brief explanation]
-- [Test Name / Commit #ID] — [Brief explanation]
+   - Helped resolve task ownership and PR overlap issues by coordinating responsibilities and prioritizing demo-critical work.
+   - Helped resolve web/backend API contract mismatches by aligning frontend/mobile payload expectations with backend endpoint behavior.
+   - Helped resolve Android release-build confusion around Google Sign-In by identifying release configuration problems and updating the Android release workflow/configuration through [PR #566](https://github.com/bounswe/bounswe2026group6/pull/566).
+   - Helped resolve local/server/production environment mismatches around API base URLs, backend connection behavior, Nginx/PM2 deployment, production migrations, branch synchronization, and final release workflow.
 
-#### Additional Information
+8. *AI Transparency & Documentation*
 
-- [Additional notes]
+   - I used *Codex, **OpenCode, and **GitHub Copilot* for implementation support, debugging, PR drafting, and code-level iteration.
+   - I used *ChatGPT* for project planning, issue preparation, feature ideation, debugging strategy, review text preparation, documentation drafting, release/demo planning, and report preparation.
+   - AI tools were used as assistants; final decisions, integration checks, PR submissions, and coordination responsibility remained mine.
+   - The following links are representative ChatGPT conversation logs showing different types of AI usage. I had additional similar AI-assisted chats during the project, but only representative examples are included here to avoid unnecessary repetition:
+     - [ChatGPT shared conversation log 1](https://chatgpt.com/share/6a074319-dda4-83eb-b2f4-2065abaa3fc5)
+     - [ChatGPT shared conversation log 2](https://chatgpt.com/share/6a07435a-d730-83eb-87c0-d3da79f0dd04)
+     - [ChatGPT shared conversation log 3](https://chatgpt.com/share/6a0743b9-786c-83eb-9326-b30647bcdb73)
+     - [ChatGPT shared conversation log 4](https://chatgpt.com/share/6a0743d6-8628-83eb-9161-d6f7f62e28fa)
+     - [ChatGPT shared conversation log 5](https://chatgpt.com/share/6a074407-7520-83eb-b549-db5feb872c6b)
+     - [ChatGPT shared conversation log 6](https://chatgpt.com/share/6a07447c-a8e8-83eb-8211-713ffa7d4a8c)
+     - [ChatGPT shared conversation log 7](https://chatgpt.com/share/6a074522-fdd4-83eb-8a92-2c506c2a81da)
+
+9. *Individual Testing Efforts*
+
+   My testing efforts during this milestone focused on the features and fixes I implemented or directly supported. I added and updated focused automated tests for Android, backend, unit and integration, migration, mapping, location, availability, safety status, request history, operational location, and resource-map behavior.
+
+   In addition to automated tests, I also performed local manual verification for several demo-critical flows. I used Android Studio to run and inspect the mobile application, used Docker Compose to run the local backend/database environment, and manually checked affected web and Android flows after implementation or debugging. These checks included location selection, current-location behavior, Request Help, Gathering Areas, Help Request Map, availability, safety status, profile/location flows, and release-critical Android behavior.
+
+   The following source-code links are the relevant testing evidence for the tests I added or updated in my authored PRs during this milestone. Some of these are shared test suites, so they may contain both previously existing coverage and the additional cases I added during this milestone.
+
+   *Android test source files:*
+
+   - [android/app/src/androidTest/java/com/neph/e2e/FakeNephBackendLocationContractAndroidTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/androidTest/java/com/neph/e2e/FakeNephBackendLocationContractAndroidTest.kt)
+   - [android/app/src/androidTest/java/com/neph/e2e/SafetyStatusRepositoryAndroidTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/androidTest/java/com/neph/e2e/SafetyStatusRepositoryAndroidTest.kt)
+   - [android/app/src/test/java/com/neph/features/assignedrequest/data/AssignedRequestRepositoryMappingTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/assignedrequest/data/AssignedRequestRepositoryMappingTest.kt)
+   - [android/app/src/test/java/com/neph/features/availability/data/AvailabilityRepositoryPayloadTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/availability/data/AvailabilityRepositoryPayloadTest.kt)
+   - [android/app/src/test/java/com/neph/features/gatheringareas/data/GatheringAreasRepositoryTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/gatheringareas/data/GatheringAreasRepositoryTest.kt)
+   - [android/app/src/test/java/com/neph/features/gatheringareas/presentation/GatheringAreasScreenTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/gatheringareas/presentation/GatheringAreasScreenTest.kt)
+   - [android/app/src/test/java/com/neph/features/helprequestmap/presentation/HelpRequestMapScreenFilterLogicTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/helprequestmap/presentation/HelpRequestMapScreenFilterLogicTest.kt)
+   - [android/app/src/test/java/com/neph/features/myhelprequests/data/MyHelpRequestsRepositoryMappingTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/myhelprequests/data/MyHelpRequestsRepositoryMappingTest.kt)
+   - [android/app/src/test/java/com/neph/features/profile/data/AppLaunchLocationUpdaterTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/profile/data/AppLaunchLocationUpdaterTest.kt)
+   - [android/app/src/test/java/com/neph/features/profile/data/LocationTreeRepositoryTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/profile/data/LocationTreeRepositoryTest.kt)
+   - [android/app/src/test/java/com/neph/features/profile/data/ProfileFormatLocationLabelResolutionTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/profile/data/ProfileFormatLocationLabelResolutionTest.kt)
+   - [android/app/src/test/java/com/neph/features/profile/data/ProfileRepositoryLocationPayloadTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/profile/data/ProfileRepositoryLocationPayloadTest.kt)
+   - [android/app/src/test/java/com/neph/features/requesthelp/data/RequestHelpOfflineMappingTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/requesthelp/data/RequestHelpOfflineMappingTest.kt)
+   - [android/app/src/test/java/com/neph/features/requesthelp/presentation/RequestHelpGuestLocationAutofillTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/requesthelp/presentation/RequestHelpGuestLocationAutofillTest.kt)
+   - [android/app/src/test/java/com/neph/features/safetystatus/data/SafetyStatusRepositoryPayloadTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/safetystatus/data/SafetyStatusRepositoryPayloadTest.kt)
+   - [android/app/src/test/java/com/neph/ui/map/LeafletMapWebViewTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/ui/map/LeafletMapWebViewTest.kt)
+   - [android/app/src/test/java/com/neph/ui/map/MapPickerMappingTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/ui/map/MapPickerMappingTest.kt)
+   - [android/app/src/test/java/com/neph/ui/map/NephMapIntegrationTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/ui/map/NephMapIntegrationTest.kt)
+
+   *Backend test source files:*
+
+   - [backend/tests/integration/migrations/guard-active-assignment-per-volunteer.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/migrations/guard-active-assignment-per-volunteer.integration.test.js)
+   - [backend/tests/integration/modules/availability/availability.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/availability/availability.integration.test.js)
+   - [backend/tests/integration/modules/gathering-areas/gathering-areas.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/gathering-areas/gathering-areas.integration.test.js)
+   - [backend/tests/integration/modules/gathering-areas/gathering-areas.provider-failures.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/gathering-areas/gathering-areas.provider-failures.integration.test.js)
+   - [backend/tests/integration/modules/help-requests/help-requests.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/help-requests/help-requests.integration.test.js)
+   - [backend/tests/integration/modules/operational-location/operational-location.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/operational-location/operational-location.integration.test.js)
+   - [backend/tests/integration/modules/profiles/profiles.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/profiles/profiles.integration.test.js)
+   - [backend/tests/unit/modules/availability/controller.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/availability/controller.test.js)
+   - [backend/tests/unit/modules/availability/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/availability/service.test.js)
+   - [backend/tests/unit/modules/gathering-areas/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/gathering-areas/service.test.js)
+   - [backend/tests/unit/modules/gathering-areas/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/gathering-areas/validators.test.js)
+   - [backend/tests/unit/modules/help-requests/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/help-requests/service.test.js)
+   - [backend/tests/unit/modules/operational-location/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/operational-location/validators.test.js)
+   - [backend/tests/unit/modules/profiles/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/profiles/service.test.js)
+   - [backend/tests/unit/modules/profiles/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/profiles/validators.test.js)
+
+10. *Additional Information*
+
+   Beyond implementation, I took a leading coordination role during this milestone. I prepared and organized many issues, helped direct AI-assisted development, supported teammates with review/implementation prompts, managed release and branch synchronization work, prepared final release documentation, supported demo scenario planning, and helped keep the project focused on the most important final-demo risks.
 
 ---
 
