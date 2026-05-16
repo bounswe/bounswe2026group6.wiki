@@ -976,6 +976,119 @@ Overall, the demo confirmed that the final release covers the main flows expecte
    Beyond implementation, I took a leading coordination role during this milestone. I prepared and organized many issues, helped direct AI-assisted development, supported teammates with review/implementation prompts, managed release and branch synchronization work, prepared final release documentation, supported demo scenario planning, and helped keep the project focused on the most important final-demo risks.
 
 </details>
+
+<details>
+<summary><b> Rojhat Delibaş (Backend, Mobile, Web) </b></summary>
+
+## 1. Responsibilities
+
+I worked as a backend/mobile-focused contributor with additional web support responsibilities during the final milestone. My main responsibility was to make emergency communication, safety awareness, and request-help flows reliable enough for the final release and demo. In practice, this meant implementing notification infrastructure, trusted safety circles, nearby visible users, Android request-help fixes, backend API behavior, final regression tests, and demo-critical data/visibility reasoning.
+
+I also contributed to cross-platform integration work where backend behavior had to be reflected correctly in Android and web clients. This included Android FCM push integration, in-app notification support, web notification visibility, safety-circle UI behavior, nearby-user offline cache behavior, and release-stability fixes close to the final submission.
+
+## 2. Main Contributions
+
+- Implemented notification infrastructure with in-app and FCM push support through [Issue #289](https://github.com/bounswe/bounswe2026group6/issues/289), [Issue #291](https://github.com/bounswe/bounswe2026group6/issues/291), and [PR #344](https://github.com/bounswe/bounswe2026group6/pull/344). This included backend notification routes, persistence, delivery records, preferences, Android FCM token registration, Android notification handling, a web notifications page, and unread badge support.
+
+- Expanded final notification coverage through [PR #521](https://github.com/bounswe/bounswe2026group6/pull/521). This connected notification-producing behavior to announcements, availability, help requests, safety circles, and safety status flows, and added tests around these notification paths.
+
+- Implemented trusted safety circles through [PR #427](https://github.com/bounswe/bounswe2026group6/pull/427). This added backend routes, database support, Android repository/UI integration, circle creation, invites, membership display, member safety status visibility, and check-in-related behavior.
+
+- Added safety-circle owner management and final polish around ownership behavior through commits and integration work after the initial safety-circle implementation. This included ownership transfer behavior, leaving/deleting restrictions, and Android UI polish around circle details.
+
+- Implemented and improved privacy-aware nearby visible users with offline support through [PR #456](https://github.com/bounswe/bounswe2026group6/pull/456), [PR #500](https://github.com/bounswe/bounswe2026group6/pull/500), [PR #502](https://github.com/bounswe/bounswe2026group6/pull/502), and [Issue #471](https://github.com/bounswe/bounswe2026group6/issues/471). This work connected backend safety-status visibility rules with Android cached/offline nearby-user behavior and current-location refresh.
+
+- Fixed final Android request-help regressions through [PR #593](https://github.com/bounswe/bounswe2026group6/pull/593), [PR #616](https://github.com/bounswe/bounswe2026group6/pull/616), and [PR #618](https://github.com/bounswe/bounswe2026group6/pull/618). These fixes prevented premature help request creation, corrected edit-mode labels, and preserved location fields when editing existing help requests.
+
+- Added and expanded tests for backend notification behavior, auth/rate-limit behavior, safety circles, safety status, nearby visible users, Android request-help behavior, Android timestamp formatting, and final regression cases. Evidence includes [PR #192](https://github.com/bounswe/bounswe2026group6/pull/192), [PR #344](https://github.com/bounswe/bounswe2026group6/pull/344), [PR #521](https://github.com/bounswe/bounswe2026group6/pull/521), [PR #592](https://github.com/bounswe/bounswe2026group6/pull/592), [PR #616](https://github.com/bounswe/bounswe2026group6/pull/616), and [PR #618](https://github.com/bounswe/bounswe2026group6/pull/618).
+
+## 3. Significant Issues
+
+The most significant issues I worked on after the previous milestone are grouped below. I limited each category to the top three items as requested.
+
+## 4. Code-Related Issues Resolved or Reviewed — Top 3
+
+| Issue | Related PR(s) | Why It Was Significant |
+| --- | --- | --- |
+| [#289 — Implement in-app notifications](https://github.com/bounswe/bounswe2026group6/issues/289) and [#291 — Implement push notifications](https://github.com/bounswe/bounswe2026group6/issues/291) | [#344](https://github.com/bounswe/bounswe2026group6/pull/344), [#521](https://github.com/bounswe/bounswe2026group6/pull/521) | Added the final notification infrastructure used by assignment, announcement, safety-circle, safety-status, and system update flows. This connected backend persistence, Android FCM support, web notification display, and preference handling. |
+| [#471 — Add privacy-aware manual offline cache refresh for current location](https://github.com/bounswe/bounswe2026group6/issues/471) | [#456](https://github.com/bounswe/bounswe2026group6/pull/456), [#500](https://github.com/bounswe/bounswe2026group6/pull/500), [#502](https://github.com/bounswe/bounswe2026group6/pull/502) | Made nearby visible users usable under poor connectivity by combining backend visibility rules with Android offline cache and current-location refresh behavior. This was important for final demo scenario reliability. |
+| [#589 — Help request is created before selecting request details](https://github.com/bounswe/bounswe2026group6/issues/589) | [#593](https://github.com/bounswe/bounswe2026group6/pull/593) | Fixed a final-demo-critical Android flow where a help request could be created before the user filled in the form. This reduced accidental incomplete emergency requests and made the request-help UX more trustworthy. |
+
+## 5. Non-Code-Related Issues Resolved — Top 3
+
+| Issue / Artifact | Related PR(s) / Evidence | Why It Was Significant |
+| --- | --- | --- |
+| Final demo safety-circle and nearby-user scenario preparation | Final scenario data reasoning and demo preparation work | The scenario depended on precise relationships between users, circles, safety statuses, location visibility, and nearby residential-area matching. Preparing this made the demo flow understandable and reproducible. |
+| Notification setup and release documentation | [#344](https://github.com/bounswe/bounswe2026group6/pull/344) | The notification implementation required documenting new environment/configuration behavior, Firebase/FCM-related setup, backend secrets, Android config, and notification cleanup behavior so the feature could be maintained and deployed safely. |
+| Sequence diagram documentation | [Sequence Diagram - Rojhat Delibas](https://github.com/bounswe/bounswe2026group6/wiki/Sequence-Diagram-%E2%80%90-Rojhat-Deliba%C5%9F) | Contributed to final design documentation by providing an individual sequence diagram artifact, supporting the finalized design deliverables. |
+
+## 6. Pull Requests
+
+Personal PRs I created that were merged after the previous milestone:
+
+| PR | Area | Summary |
+| --- | --- | --- |
+| [#183 — Implemented missing auth endpoints](https://github.com/bounswe/bounswe2026group6/pull/183) | Backend / auth | Added missing auth endpoints such as logout and reset password. |
+| [#192 — Add auth module tests](https://github.com/bounswe/bounswe2026group6/pull/192) | Backend / tests | Added unit and integration tests for auth validators, service, controller, and endpoints. |
+| [#252 — Update email verification flow](https://github.com/bounswe/bounswe2026group6/pull/252) | Backend / auth | Routed verification emails to the frontend verification flow and returned an access token after successful verification. |
+| [#344 — Build notification infrastructure with in-app and FCM push support](https://github.com/bounswe/bounswe2026group6/pull/344) | Backend / mobile / web | Added notification DB migrations, backend APIs, notification preferences, Android FCM integration, notification screen integration, and web notification UI. |
+| [#351 — Scope login rate-limit per email+IP](https://github.com/bounswe/bounswe2026group6/pull/351) | Backend / security | Improved login rate-limiting behavior and added regression coverage. |
+| [#355 — Secure guest request flow while keeping guest create](https://github.com/bounswe/bounswe2026group6/pull/355) | Backend / help requests | Secured guest request access without removing guest help request creation. |
+| [#427 — Implement trusted safety circles](https://github.com/bounswe/bounswe2026group6/pull/427) | Backend / mobile | Added trusted safety-circle backend APIs, database model, Android data/UI integration, invites, members, and visibility behavior. |
+| [#456 — Cache nearby visible users for offline access](https://github.com/bounswe/bounswe2026group6/pull/456) | Mobile / backend | Added Android offline cache support for nearby visible users and backend safety-status visibility support. |
+| [#491 — Fix Android lifecycle timestamp timezone display](https://github.com/bounswe/bounswe2026group6/pull/491) | Mobile bug fix | Fixed Android request lifecycle timestamp display and added mapping/formatting tests. |
+| [#500 — Add manual current-location offline nearby refresh](https://github.com/bounswe/bounswe2026group6/pull/500) | Mobile / offline cache | Added manual nearby-user refresh based on current location and offline cache state. |
+| [#502 — Add current location offline nearby refresh](https://github.com/bounswe/bounswe2026group6/pull/502) | Backend / mobile | Connected current-location nearby refresh to backend visibility behavior and Android cached nearby-user data. |
+| [#521 — Expand notification coverage](https://github.com/bounswe/bounswe2026group6/pull/521) | Backend / tests | Expanded notification-producing behavior and tests across announcements, availability, help requests, safety circles, and safety status flows. |
+| [#592 — Safety circle check-in timestamp formatting](https://github.com/bounswe/bounswe2026group6/pull/592) | Mobile bug fix | Fixed safety-circle timestamp formatting and added regression coverage. |
+| [#593 — Defer help request creation until form submit](https://github.com/bounswe/bounswe2026group6/pull/593) | Mobile bug fix | Prevented creating incomplete help requests before the request-help form is submitted. |
+| [#616 — Update request help edit action label](https://github.com/bounswe/bounswe2026group6/pull/616) | Mobile bug fix | Changed Android edit-mode action label from create wording to edit-specific wording and added tests. |
+| [#618 — Preserve help request edit location prefill](https://github.com/bounswe/bounswe2026group6/pull/618) | Mobile bug fix | Preserved existing address and coordinate fields when editing help requests after partial remote refreshes. |
+
+## 7. Conflict Resolution
+
+I handled several integration and stabilization issues during the final milestone, especially where backend behavior, Android UI state, and final-demo expectations overlapped.
+
+The largest integration point was the notification infrastructure in [PR #344](https://github.com/bounswe/bounswe2026group6/pull/344). This branch touched backend migrations, notification routes, notification services, availability hooks, help-request hooks, Android Firebase configuration, Android notification token synchronization, and web notification UI at the same time. While integrating this work, I had to make sure notification creation did not break existing availability and assignment flows. A later stabilization commit restored assignment behavior after a broken merge around availability logic: [commit e47148d](https://github.com/bounswe/bounswe2026group6/commit/e47148d).
+
+The safety-circle work also required careful integration because it connected new backend tables/routes with Android navigation and safety-status visibility behavior. I followed up the initial implementation with owner-management and UI-polish work so that ownership transfer, leave/delete restrictions, circle detail display, and member safety states remained consistent with the backend rules.
+
+The nearby visible users feature required conflict-safe integration between backend privacy/visibility logic and Android offline caching. Since this feature depended on current location, saved residential area, safety status, and privacy settings, I handled the implementation in multiple PRs to avoid mixing too many risks at once: [PR #456](https://github.com/bounswe/bounswe2026group6/pull/456), [PR #500](https://github.com/bounswe/bounswe2026group6/pull/500), and [PR #502](https://github.com/bounswe/bounswe2026group6/pull/502).
+
+Close to the final release, I resolved smaller but demo-critical Android regressions in request-help and safety-circle screens. [PR #593](https://github.com/bounswe/bounswe2026group6/pull/593), [PR #616](https://github.com/bounswe/bounswe2026group6/pull/616), and [PR #618](https://github.com/bounswe/bounswe2026group6/pull/618) helped keep the final mobile demo flow consistent by preventing premature request creation, correcting edit-mode wording, and preserving request location data.
+
+## 8. AI Transparency & Documentation
+
+I used ChatGPT / Codex as an implementation and review assistant during the final milestone. I used it mainly for debugging support, code review assistance, repository inspection, documentation drafting, test-report preparation, and final deliverable writing.
+
+My AI-assisted workflow was review-first rather than copy-paste-first. I used AI help to reason about backend/mobile integration behavior, inspect related files, draft wiki/report sections, and generate checklists for final deliverables. I reviewed and adapted the output manually before using it in project documentation or implementation work.
+
+I also used AI assistance for final demo preparation tasks such as reasoning about the mock data needed for the safety-circle and nearby-user scenario, identifying why nearby users might not appear, and preparing final API/UI/testing documentation. Secrets, production credentials, and private access tokens were not included in GitHub-facing AI drafts.
+
+## 9. Individual Testing Efforts
+
+| Test / Evidence | Related PR(s) | Contribution |
+| --- | --- | --- |
+| `backend/tests/unit/modules/auth/*`, `backend/tests/integration/modules/auth/auth.integration.test.js` | [#192](https://github.com/bounswe/bounswe2026group6/pull/192), [#351](https://github.com/bounswe/bounswe2026group6/pull/351) | Added auth module unit/integration coverage and later regression coverage for email+IP scoped login rate limiting. |
+| `backend/tests/integration/modules/notifications/notifications.integration.test.js`, `backend/tests/unit/modules/notifications/*` | [#344](https://github.com/bounswe/bounswe2026group6/pull/344) | Covered notification creation, listing, read/unread behavior, preferences, device registration, admin-only creation, and notification validation/service behavior. |
+| `backend/tests/integration/modules/notifications/notification-jobs.integration.test.js` | [notification test commits](https://github.com/bounswe/bounswe2026group6/commit/e3017b6) | Added DB-backed stale-expiration coverage for notification/availability-related background behavior. |
+| `backend/tests/unit/modules/*/service.test.js` notification-producing flow tests | [#521](https://github.com/bounswe/bounswe2026group6/pull/521) | Expanded coverage for notification-producing behavior across announcements, availability, help requests, safety circles, and safety statuses. |
+| `backend/tests/integration/modules/safety-circles/safety-circles.integration.test.js` | [#427](https://github.com/bounswe/bounswe2026group6/pull/427) | Covered safety-circle backend behavior such as circle creation, membership, invites, ownership, and member status visibility. |
+| `backend/tests/integration/modules/safety-status/safety-status.integration.test.js` | [#456](https://github.com/bounswe/bounswe2026group6/pull/456), [#502](https://github.com/bounswe/bounswe2026group6/pull/502) | Covered safety-status visibility behavior used by nearby visible users and privacy-aware discovery. |
+| `android/app/src/test/java/com/neph/features/nearbyusers/data/NearbyVisibleUsersRepositoryTest.kt` | [#456](https://github.com/bounswe/bounswe2026group6/pull/456), [#500](https://github.com/bounswe/bounswe2026group6/pull/500), [#502](https://github.com/bounswe/bounswe2026group6/pull/502) | Added Android repository tests for nearby visible users, offline cache behavior, and refresh behavior. |
+| `android/app/src/test/java/com/neph/features/safetycircles/presentation/SafetyCirclesFormattingTest.kt` | [#592](https://github.com/bounswe/bounswe2026group6/pull/592) | Added regression coverage for safety-circle check-in timestamp formatting. |
+| `android/app/src/test/java/com/neph/features/requesthelp/presentation/RequestHelpActionLabelTest.kt` | [#616](https://github.com/bounswe/bounswe2026group6/pull/616) | Added regression coverage for create/edit mode action label selection in the Request Help screen. |
+| `android/app/src/test/java/com/neph/features/requesthelp/data/RequestHelpOfflineMappingTest.kt` | [#618](https://github.com/bounswe/bounswe2026group6/pull/618) | Added regression coverage to preserve previous address and coordinate fields when editing a request after partial remote mapping. |
+| `android/app/src/test/java/com/neph/features/requesthelp/data/RequestLifecycleFormattingTest.kt`, `AssignedRequestRepositoryMappingTest.kt`, `MyHelpRequestsRepositoryMappingTest.kt` | [#491](https://github.com/bounswe/bounswe2026group6/pull/491) | Added Android lifecycle timestamp formatting and mapping coverage for request/assignment displays. |
+
+## 10. Additional Information
+
+Beyond individual feature PRs, I also contributed to final demo readiness by helping reason about the scenario-specific data required for safety circles and nearby visible users. This included user relationships, location matching, profile visibility, location visibility, safety statuses, and why certain users would or would not appear in the Android nearby users screen.
+
+My final milestone work was concentrated on making the project feel like a connected emergency product rather than separate screens. Notifications connected backend events to users, safety circles connected trusted people, nearby visible users connected location/privacy logic to emergency awareness, and the request-help fixes made the most important Android emergency flow less error-prone before the final demo.
+</details>
+
+
 <details>
 <summary><b> Mehmet Can Gurbuz (DevOps, Backend, Frontend, Mobile) </b></summary>
 
