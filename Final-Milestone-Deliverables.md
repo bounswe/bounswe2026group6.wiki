@@ -976,6 +976,203 @@ Overall, the demo confirmed that the final release covers the main flows expecte
    Beyond implementation, I took a leading coordination role during this milestone. I prepared and organized many issues, helped direct AI-assisted development, supported teammates with review/implementation prompts, managed release and branch synchronization work, prepared final release documentation, supported demo scenario planning, and helped keep the project focused on the most important final-demo risks.
 
 </details>
+<details>
+<summary><b> Mehmet Can Gurbuz (DevOps, Backend, Frontend, Mobile) </b></summary>
+
+# Mehmet Can Gurbuz (DevOps, Backend, Frontend, Mobile)
+
+## Responsibilities
+
+During this milestone, I actively contributed across DevOps, backend, frontend, and mobile domains. My main ownership areas were backend and DevOps, while I also supported web and mobile implementation tasks when needed. In addition to coding work, I contributed to bug-fix coordination and project documentation activities.
+
+## Main Contributions
+
+- Took core responsibility in backend-focused implementation and integration workflows.
+- Managed and supported AWS EC2 server-related operational tasks for deployment/runtime continuity.
+- Worked on backend integration points to keep service communication stable across components.
+- Contributed to database migration workflows, including migration consistency, execution reliability, and environment alignment.
+- Worked on project workflow files (CI/CD) to improve automation reliability for build, test, migration, and release processes.
+- Contributed to web and mobile issues that required cross-platform alignment.
+- Participated in bug-fix cycles for stability, release readiness, and final-stage quality improvements.
+- Supported non-code project work, including documentation and process-level contributions.
+
+## Significant Issues (Strict Limit)
+
+### Code-related issues
+
+- [#259 - [DevOps] Implement workflow for DB migration to the prod](https://github.com/bounswe/bounswe2026group6/issues/259)  
+  Related PR: [#260 - feat: standardize DB migrations under backend and add local/prod migration workflow](https://github.com/bounswe/bounswe2026group6/pull/260)
+- [#309 - [FEATURE] [Location] Implement nearby gathering areas endpoint with Overpass integration](https://github.com/bounswe/bounswe2026group6/issues/309)  
+  Related PR: [#310 - feat: Add gathering areas backend module with Overpass integration, GeoJSON response, and integration test coverage](https://github.com/bounswe/bounswe2026group6/pull/310)
+- [#267 - [FEATURE] [Admin] Build web-only admin panel](https://github.com/bounswe/bounswe2026group6/issues/267)  
+  Related PRs: [#342 - feat: add admin dashboard page with guarded access and emergency overview](https://github.com/bounswe/bounswe2026group6/pull/342), [#345 - feat: add emergency history tab with filters, pagination, and accessibility improvements](https://github.com/bounswe/bounswe2026group6/pull/345)
+
+### Non-code-related / coordination issues
+
+- [#92 - [Backend][DOC] Define backend API conventions (error format, status codes, auth context)](https://github.com/bounswe/bounswe2026group6/issues/92)
+- [#109 - [DOC] Writing the Meeting Report](https://github.com/bounswe/bounswe2026group6/issues/109)
+- [#369 - [DOC] Define Data Strategy](https://github.com/bounswe/bounswe2026group6/issues/369)
+
+## Code-Related Issues
+
+My code-related work mainly focused on backend service development, integration reliability, database migration stability, CI/CD workflow updates, server-side deployment readiness, and cross-layer issue resolution affecting web/mobile clients. I contributed to migration execution flow and workflow-file improvements to reduce deployment and release friction. The most representative items are listed above in the strict-limit section, and the full implementation evidence can be attached through my authored PRs.
+
+## Non-Code-Related Issues
+
+My non-code work included milestone planning, documentation, and coordination support that directly improved delivery quality: I helped define and track issues, contributed to key documentation outputs (including meeting/report and data-strategy related work), and supported workflow-level alignment so backend, web, and mobile tracks stayed synchronized during final-stage development and release preparation.
+
+## Pull Requests
+
+### Created / authored PRs since 7 April 2026 (this milestone)
+
+- [#234 - fix: apk-release action fix with secrets](https://github.com/bounswe/bounswe2026group6/pull/234)
+- [#241 - fix: docker environment for local](https://github.com/bounswe/bounswe2026group6/pull/241)
+- [#247 - fix: CI action update bug](https://github.com/bounswe/bounswe2026group6/pull/247)
+- [#256 - release: Update main branch and release latest version](https://github.com/bounswe/bounswe2026group6/pull/256)
+- [#231 - Revert "feat: updated frontend files for location integration"](https://github.com/bounswe/bounswe2026group6/pull/231)
+- [#226 - fix: Update development branch with main](https://github.com/bounswe/bounswe2026group6/pull/226)
+- [#219 - ci: stabilize web deploy with pm2 recreate and health retries bug](https://github.com/bounswe/bounswe2026group6/pull/219)
+- [#218 - feat: merge development into main for control the pipelines](https://github.com/bounswe/bounswe2026group6/pull/218)
+- [#260 - feat: standardize DB migrations under backend and add local/prod migration workflow](https://github.com/bounswe/bounswe2026group6/pull/260)
+- [#302 - Add shared location infrastructure and hybrid location validation safeguards](https://github.com/bounswe/bounswe2026group6/pull/302)
+- [#308 - feat: Replace static TR tree with JSON datasets and harden tree/geocoder flows](https://github.com/bounswe/bounswe2026group6/pull/308)
+- [#307 - feat: Location backend -Replace static TR tree with JSON datasets and harden tree/geocoder flows](https://github.com/bounswe/bounswe2026group6/pull/307)
+- [#310 - feat: Add gathering areas backend module with Overpass integration, GeoJSON response, and integration test coverage](https://github.com/bounswe/bounswe2026group6/pull/310)
+- [#329 - feat: add aggregate emergency overview API and split admin endpoints into dedicated module](https://github.com/bounswe/bounswe2026group6/pull/329)
+- [#342 - feat: add admin dashboard page with guarded access and emergency overview](https://github.com/bounswe/bounswe2026group6/pull/342)
+- [#345 - feat: add emergency history tab with filters, pagination, and accessibility improvements](https://github.com/bounswe/bounswe2026group6/pull/345)
+- [#389 - feat:add public active help-requests visibility API for crisis map with filters and tests](https://github.com/bounswe/bounswe2026group6/pull/389)
+- [#393 - feat: Add web Help Request Map for waiting crisis requests](https://github.com/bounswe/bounswe2026group6/pull/393)
+- [#394 - feat: Add Android Help Request Map for waiting crisis requests](https://github.com/bounswe/bounswe2026group6/pull/394)
+- [#402 - UI: Move Notifications from Navbar Tab to Right-Side Bell Icon](https://github.com/bounswe/bounswe2026group6/pull/402)
+- [#458 - bug: Add exit confirmation on system back for Home/Welcome root routes](https://github.com/bounswe/bounswe2026group6/pull/458)
+- [#490 - feat: add multi-select request type filters, legend, and selection-sync on Help Request Map (web)](https://github.com/bounswe/bounswe2026group6/pull/490)
+- [#489 - feat: add multi-select request type filters, legend, and selection-sync on Help Request Map (web)](https://github.com/bounswe/bounswe2026group6/pull/489)
+- [#492 - feat: add multi-select request type filters to Help Request Map with legend and selection sync](https://github.com/bounswe/bounswe2026group6/pull/492)
+- [#493 - feat: add multi-select request type filters to Help Request Map to mobile](https://github.com/bounswe/bounswe2026group6/pull/493)
+- [#497 - feat: Expand gathering area POI categories and expose stable category metadata](https://github.com/bounswe/bounswe2026group6/pull/497)
+- [#503 - feat: Add multi-select category filtering and crisis-map visual parity to Gathering Areas (Web + Android)](https://github.com/bounswe/bounswe2026group6/pull/503)
+- [#523 - feat: Improve Notifications page clarity and controls; add unread indicator dot on navbar](https://github.com/bounswe/bounswe2026group6/pull/523)
+- [#524 - feat: Add NEPH logo assets to navbar and auth screens](https://github.com/bounswe/bounswe2026group6/pull/524)
+- [#533 - feat: add first-signup step-by-step onboarding modal and remove static help tab](https://github.com/bounswe/bounswe2026group6/pull/533)
+- [#534 - feat: add NEPH brand logos to navbar and auth screens](https://github.com/bounswe/bounswe2026group6/pull/534)
+- [#536 - release: Keep main up to date with development for final release](https://github.com/bounswe/bounswe2026group6/pull/536)
+- [#626 - release: keep main up to date with development for final release](https://github.com/bounswe/bounswe2026group6/pull/626)
+
+### Reviewed PRs since 7 April 2026 (this milestone)
+
+- [#625 - docs: add final demo admin seed and release notes for submission](https://github.com/bounswe/bounswe2026group6/pull/625)
+- [#604 - fix(android): navigate after edited help request submission](https://github.com/bounswe/bounswe2026group6/pull/604)
+- [#538 - Main and Development Branch Sync](https://github.com/bounswe/bounswe2026group6/pull/538)
+- [#502 - feat: add current location offline nearby refresh](https://github.com/bounswe/bounswe2026group6/pull/502)
+- [#499 - fix: make overflowing screens scrollable](https://github.com/bounswe/bounswe2026group6/pull/499)
+- [#457 - feat: add offline safety check-in support](https://github.com/bounswe/bounswe2026group6/pull/457)
+- [#421 - feat: add android ci workflow](https://github.com/bounswe/bounswe2026group6/pull/421)
+- [#419 - fix: reset gathering areas initial state and provider error messaging](https://github.com/bounswe/bounswe2026group6/pull/419)
+- [#418 - fix: add in-app OSM map picker for location selection for mobile](https://github.com/bounswe/bounswe2026group6/pull/418)
+- [#336 - feat: implement advanced help-request matching with multi-responder support](https://github.com/bounswe/bounswe2026group6/pull/336)
+- [#328 - feat: add reusable shared map integration](https://github.com/bounswe/bounswe2026group6/pull/328)
+- [#326 - feat: add guest location autofill flow to Request Help form](https://github.com/bounswe/bounswe2026group6/pull/326)
+- [#323 - feat(web): persist current location coordinates in profile flows](https://github.com/bounswe/bounswe2026group6/pull/323)
+- [#322 - feat: implement permission-aware current location sharing for android](https://github.com/bounswe/bounswe2026group6/pull/322)
+- [#315 - feat(web): add shared gathering-areas contracts and api helper](https://github.com/bounswe/bounswe2026group6/pull/315)
+- [#252 - Update email verification flow](https://github.com/bounswe/bounswe2026group6/pull/252)
+- [#251 - fix: update volunteer cancellation and requester cancellation](https://github.com/bounswe/bounswe2026group6/pull/251)
+- [#248 - Merge CI Updates Into Main](https://github.com/bounswe/bounswe2026group6/pull/248)
+- [#246 - Merge Development Into Main](https://github.com/bounswe/bounswe2026group6/pull/246)
+- [#244 - fix: added profession to helper details](https://github.com/bounswe/bounswe2026group6/pull/244)
+- [#242 - chore: created setup file and updated repo readme file](https://github.com/bounswe/bounswe2026group6/pull/242)
+- [#239 - fix: prevent self-assignment to help request](https://github.com/bounswe/bounswe2026group6/pull/239)
+- [#237 - chore: dockerize project](https://github.com/bounswe/bounswe2026group6/pull/237)
+- [#230 - feat: updated frontend files for location integration](https://github.com/bounswe/bounswe2026group6/pull/230)
+- [#228 - fix: Auto-Cancellation of Assignments on Unavailability](https://github.com/bounswe/bounswe2026group6/pull/228)
+- [#224 - deploy: android apk create workflow](https://github.com/bounswe/bounswe2026group6/pull/224)
+- [#223 - chore(deps): bump path-to-regexp from 0.1.12 to 0.1.13 in /backend](https://github.com/bounswe/bounswe2026group6/pull/223)
+- [#221 - chore(deps): bump nodemailer from 8.0.3 to 8.0.4 in /backend](https://github.com/bounswe/bounswe2026group6/pull/221)
+- [#220 - fix: Auto-assign when new help request created](https://github.com/bounswe/bounswe2026group6/pull/220)
+
+## Conflict Resolution
+
+- Helped resolve backend integration mismatches by aligning API-side behavior with consuming layers.
+- Helped resolve environment-level issues related to server/runtime configuration on AWS EC2.
+- Helped resolve migration and environment drift issues by improving migration flow reliability across local/server/release stages.
+- Helped resolve workflow-level CI/CD problems by updating automation steps in project workflow files.
+- Supported stabilization by addressing issue overlap and prioritizing bug fixes for delivery quality.
+
+## AI Transparency & Documentation
+
+- I used Codex and GitHub Copilot as implementation assistants for coding support, debugging, and iteration.
+- I used ChatGPT specifically for documentation support, drafting, and improving written project artifacts.
+- These AI tools helped me accelerate development and documentation tasks, but they were used as assistants only.
+- The overall control of the work, final technical decisions, integration checks, and delivered outcomes remained under my responsibility.
+- Representative AI usage links can be added below:
+- `AI Log 1`
+- `AI Log 2`
+- `AI Log 3`
+
+## Individual Testing Efforts
+
+My individual testing effort in this milestone focused on validating the backend and frontend work I implemented and reviewed. Across my authored PRs, I added or updated automated tests where needed and performed manual verification on critical flows before merge, with a focus on regression prevention, integration reliability, and final-release stability.
+
+- [#310 - Add gathering areas backend module with Overpass integration, GeoJSON response, and integration test coverage](https://github.com/bounswe/bounswe2026group6/pull/310)
+- [#389 - Add public active help-requests visibility API for crisis map with filters and tests](https://github.com/bounswe/bounswe2026group6/pull/389)
+- [#308 - Replace static TR tree with JSON datasets and harden tree/geocoder flows](https://github.com/bounswe/bounswe2026group6/pull/308)
+- [#329 - Add aggregate emergency overview API and split admin endpoints into dedicated module](https://github.com/bounswe/bounswe2026group6/pull/329)
+- [#345 - Add emergency history tab with filters, pagination, and accessibility improvements](https://github.com/bounswe/bounswe2026group6/pull/345)
+- [#503 - Add multi-select category filtering and crisis-map visual parity to Gathering Areas (Web + Android)](https://github.com/bounswe/bounswe2026group6/pull/503)
+- [#159 - feat: Add profile module unit and DB-backed integration tests with Jest setup improvements](https://github.com/bounswe/bounswe2026group6/pull/159)
+- [#155 - feat: test folder setup](https://github.com/bounswe/bounswe2026group6/pull/155)
+
+Test files I directly contributed to:
+
+- `android/app/src/androidTest/java/com/neph/e2e/AndroidE2ETest.kt`
+- `android/app/src/androidTest/java/com/neph/e2e/FakeNephBackend.kt`
+- `android/app/src/test/java/com/neph/features/gatheringareas/data/GatheringAreasRepositoryTest.kt`
+- `android/app/src/test/java/com/neph/features/helprequestmap/data/ActiveHelpRequestsRepositoryTest.kt`
+- `android/app/src/test/java/com/neph/features/helprequestmap/presentation/HelpRequestMapScreenFilterLogicTest.kt`
+- `backend/jest.config.js`
+- `backend/tests/integration/modules/admin/admin-emergency-history.integration.test.js`
+- `backend/tests/integration/modules/admin/admin-emergency-overview.integration.test.js`
+- `backend/tests/integration/modules/auth/auth.integration.test.js`
+- `backend/tests/integration/modules/availability/availability.integration.test.js`
+- `backend/tests/integration/modules/gathering-areas/gathering-areas.integration.test.js`
+- `backend/tests/integration/modules/gathering-areas/gathering-areas.provider-failures.integration.test.js`
+- `backend/tests/integration/modules/help-requests/help-requests.integration.test.js`
+- `backend/tests/integration/modules/location/location.integration.test.js`
+- `backend/tests/integration/modules/location/location.tree-unavailable.integration.test.js`
+- `backend/tests/integration/modules/profiles/profiles.integration.test.js`
+- `backend/tests/setup/global-setup.js`
+- `backend/tests/setup/global-teardown.js`
+- `backend/tests/setup/integration.setup.js`
+- `backend/tests/setup/unit.setup.js`
+- `backend/tests/unit/modules/admin/controller.test.js`
+- `backend/tests/unit/modules/admin/service.test.js`
+- `backend/tests/unit/modules/auth/controller.test.js`
+- `backend/tests/unit/modules/auth/service.test.js`
+- `backend/tests/unit/modules/auth/validators.test.js`
+- `backend/tests/unit/modules/availability/controller.test.js`
+- `backend/tests/unit/modules/availability/service.test.js`
+- `backend/tests/unit/modules/availability/validators.test.js`
+- `backend/tests/unit/modules/gathering-areas/service.test.js`
+- `backend/tests/unit/modules/help-requests/controller.test.js`
+- `backend/tests/unit/modules/help-requests/service.test.js`
+- `backend/tests/unit/modules/help-requests/validators.test.js`
+- `backend/tests/unit/modules/location/validators.test.js`
+- `backend/tests/unit/modules/profiles/controller.test.js`
+- `backend/tests/unit/modules/profiles/service.test.js`
+- `backend/tests/unit/modules/profiles/validators.test.js`
+- `web/e2e/admin-dashboard.spec.js`
+- `web/e2e/admin-history.spec.js`
+- `web/e2e/gathering-areas.spec.js`
+- `web/e2e/help-request-map.spec.js`
+- `web/e2e/onboarding.spec.js`
+- `web/e2e/profile-and-privacy.spec.js`
+
+## Additional Information
+
+Beyond direct implementation, I contributed as a cross-functional team member by supporting backend-devops continuity, handling cross-platform issue follow-ups, and improving documentation and bug-fix quality across the milestone. I also helped keep release readiness stable through branch synchronization, migration/workflow follow-up, and practical coordination when priorities changed, which reduced integration risk and helped the team maintain delivery momentum before the final demo.
+
+</details>
 
 <details>
 
