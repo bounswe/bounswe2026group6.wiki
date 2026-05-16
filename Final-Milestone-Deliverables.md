@@ -1927,8 +1927,9 @@ Beyond individual feature PRs, I also contributed to final release readiness by 
 
 5. *Non-Code-Related Issues*
 
+5. *Non-Code-Related Issues*
 
-   My non-code work included issue reporting, review support, final demo data preparation, release-readiness checks, and helping stabilize demo-critical flows. I especially contributed by identifying map/UI bugs, reviewing integration-heavy PRs, and supporting final-stage coordination around location, availability, migrations, demo data, and release behavior.
+   My non-code work included issue reporting, review support, final demo data preparation, final deliverables screenshot preparation, release-readiness checks, and helping stabilize demo-critical flows. I especially contributed by identifying map/UI bugs, reviewing integration-heavy PRs, supporting final-stage coordination around location, availability, migrations, demo data, release behavior, and preparing screenshots for the final submission.
 
 6. *Pull Requests*
 
@@ -2130,8 +2131,7 @@ Beyond individual feature PRs, I also contributed to final release readiness by 
 
 10. *Additional Information*
 
-   Beyond direct implementation, I contributed to final-stage stabilization by reporting demo-critical bugs, reviewing location and availability PRs, supporting release/migration workflow checks, improving demo data reliability, and helping keep emergency-related user flows consistent across web, Android, and backend.
-
+   Beyond direct implementation, I contributed to final-stage stabilization by reporting demo-critical bugs, reviewing location and availability PRs, supporting release/migration workflow checks, improving demo data reliability, preparing required final deliverables screenshots, and helping keep emergency-related user flows consistent across web, Android, and backend.
 </details>
 
 ---
