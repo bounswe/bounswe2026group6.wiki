@@ -1884,6 +1884,254 @@ Beyond individual feature PRs, I also contributed to final release readiness by 
 </details>
 
 
+<details>
+<summary> <b> Gülce Tahtasız (Frontend, Mobile, Backend) </b> </summary>
+
+1. *Responsibilities*
+
+   During this milestone, I worked across frontend, mobile, and backend. My work mainly focused on emergency/location-related user flows, Request Help usability, privacy and health-sharing behavior, operational/current location handling, route and directions support, demo data readiness, Android availability behavior, and final-stage stabilization. I also supported integration and review work around map behavior, volunteer availability, migration workflow, final demo data, and release-critical fixes.
+
+2. *Main Contributions*
+
+   - Improved profile and helper-detail flows across Android and Web by aligning profession/expertise fields with structured options and simplifying requester-facing helper details.
+   - Improved Request Help behavior by simplifying help categories, making selected fields optional, and adding explicit request-level health information sharing consent.
+   - Updated backend, Android, offline data, and assigned volunteer flows so profile health details are only exposed when the requester gives consent.
+   - Refactored privacy/location settings so location sharing is managed from Privacy & Security, while profile screens remain focused on saved residential information.
+   - Implemented assignment route distance support and Get Directions actions across Assigned Requests, Gathering Areas, and Crisis/Help Request map surfaces.
+   - Added Android operational location refresh and Request Help operational location snapshots to separate emergency/current location from residential profile location.
+   - Added backend and Android logic for stale-location-aware volunteer availability and assignability states.
+   - Prepared demo seed data and later converted demo data into guarded demo migration support for realistic final-demo scenarios.
+   - Stabilized final-demo data and request type compatibility by normalizing Search & Rescue help request types and preserving legacy availability matching tokens.
+   - Improved Gathering Areas and map-related behavior by fixing filtered selection states, duplicate status text, and demo-critical map synchronization issues.
+   - Cleaned production-facing web pages by removing project/team-introduction content and keeping the app focused on the actual NEPH experience.
+   - Reviewed and supported PRs related to operational location, availability expiry, map behavior, migration workflow, final demo data, edit-request behavior, and requester-facing helper detail cleanup.
+
+3. *Significant Issues (Strict Limit)*
+
+   *Code-related issues:*
+
+   1. [#568 - simplify request help form and add health info sharing consent](https://github.com/bounswe/bounswe2026group6/issues/568): Implemented Request Help simplification and request-level health sharing consent through [PR #570](https://github.com/bounswe/bounswe2026group6/pull/570), including backend validation, Android offline support, assigned volunteer health visibility gating, migrations, Search & Rescue request type normalization, and related test updates.
+   2. [#569 - move location sharing control to privacy and simplify health visibility settings](https://github.com/bounswe/bounswe2026group6/issues/569): Refactored privacy/location ownership through [PR #573](https://github.com/bounswe/bounswe2026group6/pull/573), moving location sharing control to Privacy & Security and removing global health visibility controls from Web and Android.
+   3. [#383 - Add demo-ready seed migrations with meaningful NEPH data](https://github.com/bounswe/bounswe2026group6/issues/383): Supported final demo readiness by preparing idempotent demo seed logic and converting it into guarded demo migrations through [PR #424](https://github.com/bounswe/bounswe2026group6/pull/424) and [PR #525](https://github.com/bounswe/bounswe2026group6/pull/525).
+
+   *Non-code-related / coordination issues:*
+
+   1. [#545 - Gathering Areas Map Does Not Sync With Active Location](https://github.com/bounswe/bounswe2026group6/issues/545): Reported and helped identify a final-stage web Gathering Areas map synchronization issue.
+   2. [#548 - Help Request Map Details Collapse Horizontally](https://github.com/bounswe/bounswe2026group6/issues/548): Reported an Android Help Request Map UI bug affecting map detail usability.
+   3. [#627 - Meeting #12](https://github.com/bounswe/bounswe2026group6/issues/627): Participated in final-stage demo and release coordination around role review, rehearsal flow, presentation scenarios, and data strategy.
+
+4. *Code-Related Issues*
+
+   My code-related work mainly focused on Request Help, privacy/location settings, operational location, volunteer availability, directions/map actions, Android location behavior, assigned request distance support, demo data infrastructure, profile/helper detail polish, and final demo stabilization. The most representative issues are listed above, and the full implementation evidence is listed through my PRs below.
+
+5. *Non-Code-Related Issues*
+
+   My non-code work included issue reporting, review support, final demo data preparation, release-readiness checks, and helping stabilize demo-critical flows. I especially contributed by identifying map/UI bugs, reviewing integration-heavy PRs, and supporting final-stage coordination around location, availability, migrations, demo data, and release behavior.
+
+6. *Pull Requests*
+
+   *Created / authored PRs since 7 April 2026 (this milestone only):*
+
+   - [#240 - Update profile age input and helper details UI](https://github.com/bounswe/bounswe2026group6/pull/240) — opened but later superseded by merged [PR #243](https://github.com/bounswe/bounswe2026group6/pull/243)
+   - [#243 - Fix/frontend fixes](https://github.com/bounswe/bounswe2026group6/pull/243)
+   - [#255 - fix: profile profession field improvements](https://github.com/bounswe/bounswe2026group6/pull/255)
+   - [#301 - chore: remove project and team introduction content from web app](https://github.com/bounswe/bounswe2026group6/pull/301)
+   - [#408 - feat: Add assignment route distance support](https://github.com/bounswe/bounswe2026group6/pull/408)
+   - [#424 - feat: add idempotent demo data seed script](https://github.com/bounswe/bounswe2026group6/pull/424)
+   - [#442 - fix: Android profile residential location handling](https://github.com/bounswe/bounswe2026group6/pull/442)
+   - [#445 - feat: add Android operational location refresh](https://github.com/bounswe/bounswe2026group6/pull/445)
+   - [#453 - feat: use operational location snapshots for request help](https://github.com/bounswe/bounswe2026group6/pull/453)
+   - [#459 - feat: pause availability when location state is stale](https://github.com/bounswe/bounswe2026group6/pull/459)
+   - [#519 - feat: add get directions actions](https://github.com/bounswe/bounswe2026group6/pull/519)
+   - [#525 - feat: add demo seed migration](https://github.com/bounswe/bounswe2026group6/pull/525)
+   - [#570 - feat: update request help health sharing consent](https://github.com/bounswe/bounswe2026group6/pull/570)
+   - [#573 - feat:Refactor privacy settings and remove health visibility control](https://github.com/bounswe/bounswe2026group6/pull/573)
+
+   *Reviewed / commented / participated PRs since 7 April 2026 (this milestone only):*
+
+   - [#439 - feat: add operational location model and api](https://github.com/bounswe/bounswe2026group6/pull/439)
+   - [#443 - fix: contextual location permission ux](https://github.com/bounswe/bounswe2026group6/pull/443)
+   - [#446 - feature: toggling availability updates operational location](https://github.com/bounswe/bounswe2026group6/pull/446)
+   - [#447 - feat: add stale location guard and availability expiry](https://github.com/bounswe/bounswe2026group6/pull/447)
+   - [#454 - fix: parse country-specific Android location tree](https://github.com/bounswe/bounswe2026group6/pull/454)
+   - [#455 - fix: make gathering areas resilient to provider failures](https://github.com/bounswe/bounswe2026group6/pull/455)
+   - [#505 - feat: add reusable directions helpers](https://github.com/bounswe/bounswe2026group6/pull/505)
+   - [#582 - feat(android): improve home safety status UX](https://github.com/bounswe/bounswe2026group6/pull/582)
+   - [#584 - fix: align current location and viewport refresh behavior](https://github.com/bounswe/bounswe2026group6/pull/584)
+   - [#594 - Merge Development Into Main](https://github.com/bounswe/bounswe2026group6/pull/594)
+   - [#595 - fix: failed workflow by adding idempotent migration](https://github.com/bounswe/bounswe2026group6/pull/595)
+   - [#596 - Fix Failed Migration Workflow](https://github.com/bounswe/bounswe2026group6/pull/596)
+   - [#599 - fix: stabilize map location and loading behavior](https://github.com/bounswe/bounswe2026group6/pull/599)
+   - [#601 - feat: add bogazici final seed demo data](https://github.com/bounswe/bounswe2026group6/pull/601)
+   - [#603 - docs: prepare final release submission documents](https://github.com/bounswe/bounswe2026group6/pull/603)
+   - [#617 - fix: fix help request validation/save failures during edit](https://github.com/bounswe/bounswe2026group6/pull/617)
+   - [#622 - fix: null fields and first aid expertise field](https://github.com/bounswe/bounswe2026group6/pull/622)
+
+7. *Conflict Resolution*
+
+   - Helped separate residential/profile location from operational/emergency location in Android flows.
+   - Helped align Request Help, volunteer availability, and map behavior with the newer operational location model.
+   - Helped resolve demo-readiness issues by converting standalone demo seed logic into safer guarded demo migration support.
+   - Helped stabilize final-stage request type compatibility by normalizing Search & Rescue values across demo data, availability matching, web map tests, Android mapping, and backend expectations.
+   - Helped resolve map and directions edge cases by requiring explicit destination selection and avoiding directions actions for stale/default selections.
+   - Helped stabilize final-stage migration, release, map, edit-request, and helper-detail issues through review/comment participation.
+
+8. *AI Transparency & Documentation*
+
+   I used *OpenAI ChatGPT / Codex* as a supervised engineering assistant during the final milestone. I used it actively for implementation reasoning, code-change planning, debugging, regression-test planning, integration review, PR/report drafting, and final deliverables organization. AI assistance was especially useful for breaking down cross-platform changes across Web, Android, and backend. AI-generated outputs were treated as draft suggestions; I reviewed the repository context, adapted the suggestions to the existing architecture, tested the affected flows, and remained responsible for final implementation, integration, and submission decisions.
+
+<details>
+<summary><strong>Prompt Log History</strong></summary>
+
+- Asked how to inspect the repository history and identify my authored PRs, reviewed/commented PRs, issues, and commits after 7 April 2026.
+
+- Asked how to turn GitHub PR/issue/commit evidence into an individual milestone report using the same structure as a teammate’s example.
+
+- Asked how to summarize my work across frontend, Android, backend, testing, review, final deliverables, and stabilization without omitting smaller but important fixes.
+
+- Asked for implementation guidance on aligning Web and Android profile profession/expertise fields with structured dropdown and multi-select options.
+
+- Asked how to keep Complete Profile and Profile/Edit Profile flows consistent after profession, expertise, and age/profile-field changes.
+
+- Asked how to simplify requester-facing helper details in My Help Requests while avoiding confusing raw backend values.
+
+- Asked for guidance on separating residential/profile location from operational/current emergency location in Android flows.
+
+- Asked how Android profile location selection should avoid accidentally overwriting saved residential address fields.
+
+- Asked how to make Android profile location selection more predictable by keeping dependent dropdown reset behavior parent-controlled.
+
+- Asked how to design Android operational location refresh on app launch/resume without requesting permission unexpectedly or blocking startup.
+
+- Asked how to keep guest operational location local-only while syncing authenticated operational location to the backend.
+
+- Asked how Request Help should use emergency/current location snapshots instead of residential profile location.
+
+- Asked how to capture and preserve Request Help coordinates, coordinate source, captured time, and accuracy metadata.
+
+- Asked how to preserve Request Help location fields and coordinates in edit/update flows when remote mapping returns partial data.
+
+- Asked how to prevent stale draft coordinates from being reused incorrectly in Request Help.
+
+- Asked how to simplify Request Help help categories while keeping backend validation, Android mapping, web map behavior, and demo data consistent.
+
+- Asked how to add explicit request-level health information sharing consent to Request Help.
+
+- Asked how assigned volunteers should see requester health details only when the requester explicitly consents.
+
+- Asked how to update Android offline request mapping, Room schema, backend migrations, validators, repositories, and tests after adding health-sharing consent.
+
+- Asked how to normalize Search & Rescue request types across backend, Android, web crisis map, availability matching, demo data, and tests.
+
+- Asked how to preserve legacy availability matching tokens while introducing updated Request Help category names.
+
+- Asked how to move location sharing controls from profile screens into Privacy & Security on both Web and Android.
+
+- Asked how to remove global health visibility controls while preserving backend compatibility for existing privacy fields.
+
+- Asked how to update profile/privacy E2E tests after moving location sharing ownership to Privacy & Security.
+
+- Asked how to implement assignment route distance support with backend authorization checks and Android display of distance/estimated time.
+
+- Asked how to use fallback distance calculation when detailed route information is unavailable.
+
+- Asked how Android Assigned Request should handle unavailable route or destination information.
+
+- Asked how to add Get Directions actions to Web Gathering Areas, Web Crisis Map, Android Gathering Areas, Android Help Request Map, and Android Assigned Request screens.
+
+- Asked how to reuse shared directions helpers instead of implementing routing inside the application.
+
+- Asked how to ensure directions open only for explicitly selected destinations and not stale/default map markers.
+
+- Asked how to preserve marker/list selection behavior while adding directions actions.
+
+- Asked how to update E2E expectations for crisis map destination selection, map behavior, and directions actions.
+
+- Asked how to clear Gathering Areas selected items when filtering removes the selected area.
+
+- Asked how to avoid duplicate Gathering Areas status text in the web UI.
+
+- Asked how to investigate and report Gathering Areas map synchronization issues with active/current location.
+
+- Asked how volunteer availability should behave when operational location is missing, stale, or expired.
+
+- Asked how backend availability status should expose assignability state, pause reason, available-until time, and location-updated-at time.
+
+- Asked how Android should display availability pause states and guide users toward refreshing location to become assignable again.
+
+- Asked how to add notification behavior for availability pause cases without repeatedly notifying users.
+
+- Asked how to test availability pause logic in backend unit/integration tests and Android-side behavior.
+
+- Asked how to create idempotent final-demo seed data for users, profiles, volunteers, help requests, assignments, announcements, notifications, locations, and safety-related state.
+
+- Asked how to convert standalone demo seed logic into guarded demo migrations.
+
+- Asked how to make demo migrations safe to run repeatedly without deleting real data.
+
+- Asked how to normalize demo request types after Request Help category changes.
+
+- Asked how to prepare demo data that supports realistic final presentation scenarios.
+
+- Asked how to remove project/team/about/donate pages from the web app and redirect removed routes cleanly.
+
+- Asked how to update navigation tests after removing public project-introduction pages.
+
+- Asked how to review final milestone PRs for risky integration points around location, availability, maps, request editing, migrations, demo data, and release behavior.
+
+- Asked how to reason about merge conflicts when Request Help, demo data, map, availability, and migration changes touched overlapping files.
+
+- Asked how to include final deliverables work, especially preparing and adding required screenshots for the final submission.
+
+- Asked how to write the Conflict Resolution section to reflect integration support, review participation, and final-stage stabilization work.
+
+- Asked how to list relevant testing evidence from backend, Android, and web test files.
+
+- Asked how to write the AI Transparency section clearly, acknowledging active AI assistance while making the supervision and responsibility boundaries explicit.
+
+</details>
+
+<details>
+<summary><strong>AI Usage Boundaries</strong></summary>
+
+- I did not provide secrets, credentials, API keys, production tokens, private SSH keys, or private user data to AI tools.
+- I did not use AI output as final code, final documentation, or final report content without manual review.
+- I checked suggestions against the existing repository structure, project conventions, and existing module boundaries before applying them.
+- I verified PR links, issue links, test paths, file paths, and implementation scope manually.
+- I used AI assistance for reasoning, code-change planning, debugging, drafting, and review support, but final implementation, testing, integration, deliverables preparation, PR submission, and report content remained my responsibility.
+
+</details>
+
+
+9. *Individual Testing Efforts*
+
+   My testing efforts focused on the features and fixes I implemented or directly supported. I added or updated backend, Android, and web E2E/unit tests around Request Help consent, assigned request routing, availability state, operational location, directions behavior, profile/privacy settings, demo data migration behavior, request type compatibility, Gathering Areas behavior, and map selection expectations.
+
+   Relevant testing evidence includes:
+
+   - [backend/tests/integration/modules/assignments/assignment-route.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/assignments/assignment-route.integration.test.js)
+   - [backend/tests/integration/modules/availability/availability.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/availability/availability.integration.test.js)
+   - [backend/tests/integration/modules/help-requests/help-requests.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/help-requests/help-requests.integration.test.js)
+   - [backend/tests/unit/modules/availability/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/availability/service.test.js)
+   - [backend/tests/unit/modules/help-requests/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/help-requests/service.test.js)
+   - [backend/tests/unit/modules/help-requests/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/help-requests/validators.test.js)
+   - [backend/tests/unit/modules/notifications/jobs.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/notifications/jobs.test.js)
+   - [android/app/src/test/java/com/neph/features/operationallocation/data/OperationalLocationRepositoryTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/operationallocation/data/OperationalLocationRepositoryTest.kt)
+   - [android/app/src/test/java/com/neph/features/requesthelp/data/RequestHelpOfflineMappingTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/requesthelp/data/RequestHelpOfflineMappingTest.kt)
+   - [android/app/src/test/java/com/neph/features/assignedrequest/data/AssignedRequestRepositoryMappingTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/assignedrequest/data/AssignedRequestRepositoryMappingTest.kt)
+   - [android/app/src/test/java/com/neph/features/helprequestmap/data/ActiveHelpRequestsRepositoryTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/helprequestmap/data/ActiveHelpRequestsRepositoryTest.kt)
+   - [web/e2e/help-request-map.spec.js](https://github.com/bounswe/bounswe2026group6/blob/main/web/e2e/help-request-map.spec.js)
+   - [web/e2e/profile-and-privacy.spec.js](https://github.com/bounswe/bounswe2026group6/blob/main/web/e2e/profile-and-privacy.spec.js)
+   - [web/e2e/navigation.spec.js](https://github.com/bounswe/bounswe2026group6/blob/main/web/e2e/navigation.spec.js)
+
+   In addition to automated testing, I manually verified affected Android and web flows such as Request Help, profile/privacy settings, map destination selection, Get Directions actions, availability state, assigned request route information, Gathering Areas filtering, and demo data behavior.
+
+10. *Additional Information*
+
+   Beyond direct implementation, I contributed to final-stage stabilization by reporting demo-critical bugs, reviewing location and availability PRs, supporting release/migration workflow checks, improving demo data reliability, and helping keep emergency-related user flows consistent across web, Android, and backend.
+
+</details>
+
 ---
 
 ## 6. Final Software Release
