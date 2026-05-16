@@ -1058,24 +1058,26 @@ I handled several integration conflicts and branch-synchronization problems duri
 
 ### 8. AI Transparency & Documentation
 
+#### **[Comprehensive Log of All Prompts - Alper Kartkaya](https://alperkartkaya.github.io/prompt-archive/alper-kartkaya-prompt-archive-bounswe2026group6.html)**
+
 I used the following AI tools as an implementation and review assistant during the final milestone:
 
-- OpenAI ChatGPT/Codex Free Plan with plugin [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)
+- **OpenAI ChatGPT/Codex Free Plan** with plugin [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)
 
-- Open-Source Software [OpenCode](https://github.com/anomalyco/opencode) with plugin [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
-- GitHub Copilot Pro Education Plan
-- Antigravity (Claude 4.6, Gemini 3 Pro) with Gemini Pro Education Plan
+- **Open-Source Software [OpenCode](https://github.com/anomalyco/opencode)** with plugin [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
+- **GitHub Copilot Pro Education Plan**
+- **Antigravity** (Claude 4.6 and Gemini 3 Pro) with Gemini Pro Education Plan
 
-The AI assistance was used for:
-
-- decomposing GitHub issues into implementation/checklist steps,
-
-- debugging failing builds, tests, merge conflicts, and endpoint behavior,
-- drafting or refining Kotlin/JavaScript/SQL implementation changes,
-- generating and reviewing regression-test ideas,
-- preparing release notes, setup instructions, and GitHub-facing documentation.
-
-I treated AI output as assistant-generated draft material: I reviewed code changes, adapted them to the repository architecture, checked them against existing tests/builds, and avoided presenting unverified AI output as completed work. Secrets and credentials were not included in GitHub-facing drafts.
+> #### **Note on AI-assisted engineering approach:**  
+> My use of AI tools followed a planning-first workflow. I first used AI agents to help clarify requirements, decompose tasks, and draft implementation plans, specifications, PRDs, checklists, or testing strategies. I only moved to implementation after reviewing the proposed plan and deciding that it matched the project goals and repository constraints.
+>
+> I also used agentic development tools as part of my engineering workflow. In this context, **ULW** refers to **Ultrawork**, used through the [`oh-my-codex`](https://github.com/Yeachan-Heo/oh-my-codex) / OMX workflow environment. OMX is a workflow layer around OpenAI Codex CLI that supports structured prompts, workflows, plans, logs, and agent-style execution. This was especially useful for larger tasks where I wanted the AI to behave less like an autocomplete tool and more like a supervised engineering assistant.
+>
+> For mobile validation, I used AI-assisted tooling together with **ADB** and the Android emulator. This allowed the agent to launch and interact with the Android app in a test environment, inspect flows, click through emulator screens, and help verify behavior such as navigation, form submission, and UI regressions. Final decisions, acceptance of plans, code review, and integration responsibility remained mine.
+>
+> Other than that, I used AI assistance for decomposing GitHub issues into implementation/checklist steps, debugging failing builds, tests, merge conflicts, and endpoint behavior, drafting or refining Kotlin/JavaScript/SQL implementation changes, generating and reviewing regression-test ideas, and preparing release notes, setup instructions, and GitHub-facing documentation.
+>
+> I treated AI output as assistant-generated draft material: I reviewed code changes, adapted them to the repository architecture, checked them against existing tests/builds, and avoided presenting unverified AI output as completed work. Secrets and credentials were not included in GitHub-facing drafts.
 
 ### 9. Individual Testing Efforts
 
@@ -1093,5 +1095,6 @@ I treated AI output as assistant-generated draft material: I reviewed code chang
 Beyond individual feature PRs, I also contributed to final release readiness by validating final-demo admin setup, and resolving late-stage mobile regressions that would have affected the final demonstration. My contributions were concentrated on making the project usable under realistic emergency conditions: offline operation, clear safety state, resilient fallback UI, understandable onboarding, and reproducible final setup.
 
 </details>
+
 
 ---
