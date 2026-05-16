@@ -1289,5 +1289,95 @@ Beyond individual feature PRs, I also contributed to final release readiness by 
 
 </details>
 
+<details>
+
+<summary><b> Berat Sayın (Mobile, Web, and Backend) </b></summary>
+
+1. *Responsibilities*
+
+   During this milestone, I mainly worked on mobile, web, and backend tasks related to emergency request usability, privacy/security settings, account lifecycle behavior, location/privacy flows, and timestamp display consistency. My work focused on reducing friction in critical user flows, fixing demo/release-critical Android issues, and keeping backend, web, and mobile behavior aligned.
+
+2. *Main Contributions*
+
+   - Made selected Request Help fields optional so users can submit emergency requests faster with fewer mandatory details.
+   - Implemented and stabilized Privacy & Security settings across web and Android, including visibility settings, location sharing behavior, password reset navigation, and backend-backed persistence.
+   - Fixed Android privacy-save regressions so privacy updates no longer overwrite unrelated cached profile data.
+   - Fixed Android Privacy & Security screen crash and location-permission bootstrap/default privacy behavior.
+   - Fixed Android account deletion and soft-deletion re-signup behavior across mobile/backend authentication flows.
+   - Improved timestamp formatting across Android and web by adding Today/Yesterday labels and fixing notification timezone handling.
+   - Added or updated focused backend, Android unit, integration, and E2E tests for the features and fixes I implemented.
+
+3. *Significant Issues*
+
+   *Code-related issues:*
+
+   1. [#284](https://github.com/bounswe/bounswe2026group6/issues/284): Improved Request Help usability by making selected non-critical fields optional through [PR #356](https://github.com/bounswe/bounswe2026group6/pull/356).
+   2. [#285](https://github.com/bounswe/bounswe2026group6/issues/285): Implemented and stabilized Privacy & Security settings through [PR #357](https://github.com/bounswe/bounswe2026group6/pull/357), [PR #444](https://github.com/bounswe/bounswe2026group6/pull/444), [PR #463](https://github.com/bounswe/bounswe2026group6/pull/463), [PR #501](https://github.com/bounswe/bounswe2026group6/pull/501), and [PR #565](https://github.com/bounswe/bounswe2026group6/pull/565).
+   3. [#488](https://github.com/bounswe/bounswe2026group6/issues/488): Fixed Android account deletion and soft-deleted account re-signup behavior through [PR #504](https://github.com/bounswe/bounswe2026group6/pull/504) and [PR #563](https://github.com/bounswe/bounswe2026group6/pull/563).
+
+   *Non-code-related issues:*
+
+   1. [#296 - Write Use of Standards Wikipage](https://github.com/bounswe/bounswe2026group6/issues/296): Prepared the [Use of Standards](https://github.com/bounswe/bounswe2026group6/wiki/Use-of-Standards) wiki page, documenting the standards selected for the project and how they relate to NEPH.
+   2. [#372 - Define Acceptance Testing Strategy](https://github.com/bounswe/bounswe2026group6/issues/372): Prepared the [Acceptance Testing Strategy](https://github.com/bounswe/bounswe2026group6/wiki/Acceptance-Testing-Strategy) wiki page, defining how acceptance tests should be structured, executed, and evaluated for the final release.
+   3. [#263 - Writing the Meeting Report 9](https://github.com/bounswe/bounswe2026group6/issues/263): Took notes for the 15.04.2026 team meeting and prepared [Meeting Report 9](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-9-%E2%80%90-15.04.2026), including agenda items, discussion topics, and action items.
+
+4. *Code-Related Issues*
+
+   My code-related work focused on Android/mobile stability, backend validation, web/mobile privacy parity, account deletion, location sharing, and timestamp formatting. I worked on emergency-flow usability by reducing required Request Help fields, implemented privacy/security controls across platforms, and fixed several release-critical bugs found during final integration and review.
+
+5. *Non-Code-Related Issues*
+
+   My non-code work mainly focused on documentation and project traceability. I prepared the Use of Standards page to document the external standards selected for the project, wrote the Acceptance Testing Strategy to define a consistent validation approach for final milestone features. These documentation tasks helped clarify technical decisions, acceptance-test expectations, and post-MVP team responsibilities.
+
+6. *Pull Requests*
+
+   *Created / authored PRs since 8 April 2026 (this milestone only):*
+
+   - [#356 - feat: make selected help request fields optional](https://github.com/bounswe/bounswe2026group6/pull/356)
+   - [#357 - feat: build privacy & security page](https://github.com/bounswe/bounswe2026group6/pull/357)
+   - [#444 - fix: Android privacy save cache merge](https://github.com/bounswe/bounswe2026group6/pull/444)
+   - [#463 - fix: Android Privacy & Security nested scroll crash](https://github.com/bounswe/bounswe2026group6/pull/463)
+   - [#501 - fix: Android location permission bootstrap and privacy defaults](https://github.com/bounswe/bounswe2026group6/pull/501)
+   - [#504 - fix: Android account deletion flow](https://github.com/bounswe/bounswe2026group6/pull/504)
+   - [#563 - fix: mobile account soft deletion and fresh re-signup handling](https://github.com/bounswe/bounswe2026group6/pull/563)
+   - [#565 - fix: enable mobile privacy location sharing save flow](https://github.com/bounswe/bounswe2026group6/pull/565)
+   - [#585 - feat: Replace current-day timestamps with Today/Yesterday labels](https://github.com/bounswe/bounswe2026group6/pull/585)
+   - [#586 - fix: notification page timezone handling](https://github.com/bounswe/bounswe2026group6/pull/586)
+
+7. *Conflict Resolution*
+
+   - Helped resolve backend/mobile contract mismatches around optional Request Help fields and default values.
+   - Fixed Android privacy-cache merge behavior where partial privacy responses could overwrite unrelated cached profile data.
+   - Helped align mobile/backend account deletion semantics so soft-deleted accounts and fresh re-signup behavior worked correctly.
+   - Fixed timestamp interpretation problems by normalizing backend notification timestamps and aligning web/mobile display behavior.
+
+8. *AI Transparency & Documentation*
+
+   - I used Gemini CLI as an AI-assisted development tool during this milestone, mainly for implementation support, debugging assistance, and documentation wording. Since my Gemini CLI usage happened through terminal sessions and I exited the terminal after completing the related tasks, I do not have persistent or shareable conversation log links for those sessions.
+
+   - AI assistance was used only as support during development and documentation preparation. I reviewed and adapted the suggestions myself, and the final implementation decisions, code changes, tests, PR submissions, and documentation content remained my responsibility.
+
+9. *Individual Testing Efforts*
+
+   My testing efforts focused on the features and fixes I implemented. I added and updated backend, Android unit, integration, and E2E tests for Request Help validation, privacy payload/cache behavior, profile location/privacy defaults, account deletion, authentication soft-delete behavior, and timestamp formatting.
+
+   *Relevant test evidence:*
+
+   - [backend/tests/integration/modules/help-requests/help-requests.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/help-requests/help-requests.integration.test.js)
+   - [backend/tests/unit/modules/help-requests/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/help-requests/validators.test.js)
+   - [android/app/src/test/java/com/neph/features/profile/data/ProfileRepositoryLocationPayloadTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/profile/data/ProfileRepositoryLocationPayloadTest.kt)
+   - [android/app/src/androidTest/java/com/neph/e2e/AuthenticatedSessionAndroidE2ETest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/androidTest/java/com/neph/e2e/AuthenticatedSessionAndroidE2ETest.kt)
+   - [backend/tests/integration/modules/auth/auth.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/auth/auth.integration.test.js)
+   - [backend/tests/unit/modules/auth/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/auth/service.test.js)
+   - [backend/tests/unit/modules/notifications/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/notifications/service.test.js)
+   - [android/app/src/test/java/com/neph/features/requesthelp/data/RequestLifecycleFormattingTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/requesthelp/data/RequestLifecycleFormattingTest.kt)
+   - [android/app/src/test/java/com/neph/features/helprequestmap/data/ActiveHelpRequestsRepositoryTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/helprequestmap/data/ActiveHelpRequestsRepositoryTest.kt)
+
+10. *Additional Information*
+
+   Overall, my final milestone work contributed to making NEPH more reliable and easier to use in emergency conditions. I focused especially on flows where small bugs or unnecessary friction would strongly affect users: creating help requests, managing privacy/location sharing, deleting accounts, re-registering after deletion, and reading time-sensitive notifications/status updates.
+
+</details>
+
 
 ---
