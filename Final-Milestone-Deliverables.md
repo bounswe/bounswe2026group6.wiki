@@ -1,13 +1,8 @@
 # Final Milestone Deliverables
 
-Software release due date: 12.05.2026, 22:00  
-Other deliverables due date: 16.05.2026, 22:00
+## 1. Meeting Notes
 
----
-
-# 1. Meeting Notes
-
-## Weekly Meetings
+### Weekly Meetings
 
 - [Weekly Meeting 1 (16.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-1-%E2%80%90-16.02.2026)
 - [Weekly Meeting 2 (25.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-2-%E2%80%90-25.02.2026)
@@ -24,13 +19,13 @@ Other deliverables due date: 16.05.2026, 22:00
 
 ---
 
-# 2. Finalized Project Documentation
+## 2. Finalized Project Documentation
 
-## 2.1 Final SRS
+### 2.1 Final SRS
 
 [Software Requirements Specification](https://github.com/bounswe/bounswe2026group6/wiki/Requirements)
 
-## 2.2 Final Design
+### 2.2 Final Design
 
 - [UML Class Diagrams](https://github.com/bounswe/bounswe2026group6/wiki/Class-Diagram)
 - [Use Case Diagrams](https://github.com/bounswe/bounswe2026group6/wiki/Use-Case-Diagram-(Final))
@@ -45,9 +40,9 @@ Other deliverables due date: 16.05.2026, 22:00
 
 ---
 
-# 3. Project Review
+## 3. Project Review
 
-## Executive Summary
+### Executive Summary
 
 1. **Project Status Summary:**  
    The project reached its final milestone with the main backend, web, and Android mobile components implemented. NEPH provides an emergency coordination platform focused on disaster preparedness and response, including user authentication, profile and privacy management, emergency help requests, volunteer availability, safety circles, nearby visible users, gathering areas, notifications, and admin monitoring flows.
@@ -76,7 +71,13 @@ Other deliverables due date: 16.05.2026, 22:00
 
 | Team Member | Contributions (Summary) | Major PRs/Issues |
 |---|---|---|
-| [Member Name] | [Summary of contributions] | [PR/Issue links] |
+| Kağan Can | [Summary of contributions] | [PR/Issue links] |
+| Ethem Erinç Cengiz | [Summary of contributions] | [PR/Issue links] |
+| Rojhat Delibaş | [Summary of contributions] | [PR/Issue links] |
+| Mehmet Can Gürbüz | [Summary of contributions] | [PR/Issue links] |
+| Alper Kartkaya | [Summary of contributions] | [PR/Issue links] |
+| Berat Sayın | [Summary of contributions] | [PR/Issue links] |
+| Gülce Tahtasız | [Summary of contributions] | [PR/Issue links] |
 
 ---
 
@@ -198,7 +199,7 @@ Other deliverables due date: 16.05.2026, 22:00
 
 #### 4.3.2 Sample Usage Scenarios
 
-##### Scenario 1: User Checks In to a Safety Circle
+#### Scenario 1: User Checks In to a Safety Circle
 
 **Endpoint:** `PATCH /api/safety-circles/{circleId}/check-in`
 
@@ -257,7 +258,7 @@ curl -X PATCH "https://api.neph.app/api/safety-circles/demo_scenario2_circle_alp
 }
 ```
 
-##### Scenario 2: Nearby Visible Users for Emergency Awareness
+#### Scenario 2: Nearby Visible Users for Emergency Awareness
 
 **Endpoint:** `GET /api/safety-status/visible?nearby=true`
 
@@ -292,7 +293,7 @@ curl "https://api.neph.app/api/safety-status/visible?nearby=true" \
 }
 ```
 
-##### Scenario 3: Admin Publishes an Emergency Announcement
+#### Scenario 3: Admin Publishes an Emergency Announcement
 
 **Endpoint:** `POST /api/admin/announcements`
 
@@ -325,7 +326,7 @@ curl -X POST "https://api.neph.app/api/admin/announcements" \
 }
 ```
 
-##### Scenario 4: Admin Sends a Location-Based Emergency Broadcast
+#### Scenario 4: Admin Sends a Location-Based Emergency Broadcast
 
 **Endpoint:** `POST /api/notifications/admin/broadcast/emergency`
 
@@ -709,7 +710,8 @@ Overall, the demo confirmed that the final release covers the main flows expecte
 
 ## 5. Individual Contributions
 
-### 5.1 Kagan Can (Frontend, Mobile, Backend, DevOps)
+<details>
+<summary> <b> Kagan Can (Frontend, Mobile, Backend, DevOps) </b> </summary>
 
 1. *Responsibilities*
 
@@ -972,5 +974,124 @@ Overall, the demo confirmed that the final release covers the main flows expecte
 10. *Additional Information*
 
    Beyond implementation, I took a leading coordination role during this milestone. I prepared and organized many issues, helped direct AI-assisted development, supported teammates with review/implementation prompts, managed release and branch synchronization work, prepared final release documentation, supported demo scenario planning, and helped keep the project focused on the most important final-demo risks.
+
+</details>
+
+<details>
+
+<summary><b> Alper Kartkaya (Backend, Frontend, Mobile, and Web) </b></summary>
+
+### 1. Responsibilities
+
+I worked as a **full-stack/mobile-focused contributor** for the final milestone. My main responsibilities were to make the emergency-critical mobile flows reliable under real disaster conditions, connect new backend capabilities to the web/mobile clients, improve final-demo readiness, and stabilize the release with tests and documentation. In practice, this meant owning or heavily contributing to **Android offline-first behavior, emergency/safety flows, self-onboarding, backend-backed content, cross-platform UI consistency, and final regression fixes**.
+
+### 2. Main Contributions
+
+#### **Implemented Android offline-first architecture for emergency-critical flows** via [Issue #265](https://github.com/bounswe/bounswe2026group6/issues/265) and [PR #300](https://github.com/bounswe/bounswe2026group6/pull/300). 
+- I introduced Room-backed local persistence, sync-operation queueing, WorkManager-based synchronization, retry/conflict handling, and UI feedback for pending/failed offline operations.
+
+#### **Implemented safety status and emergency-mode capabilities** through [Issue #380](https://github.com/bounswe/bounswe2026group6/issues/380) and [PR #413](https://github.com/bounswe/bounswe2026group6/pull/413).
+- This work connected mobile/web/backend pieces for safety status, emergency request state, location/visibility behavior, safety-circle-related user flows, and reliability polish for final demo scenarios.
+
+#### **Implemented contextual mobile self-onboarding** through [Issue #472](https://github.com/bounswe/bounswe2026group6/issues/472) and [PR #572](https://github.com/bounswe/bounswe2026group6/pull/572).
+- The onboarding flow guides first-time mobile users inside the live application with contextual overlays, target hints, pulse animations, practice help requests, skip/completion logic, and tests.
+
+#### **Built news and announcements page with admin CRUD** via [Issue #332](https://github.com/bounswe/bounswe2026group6/issues/332) and [PR #359](https://github.com/bounswe/bounswe2026group6/pull/359).
+- This replaced mock news with persisted announcements, public announcement APIs, admin create/update/delete flows, web integration, migrations, and backend test coverage.
+
+#### **Delivered cross-platform dark-theme support and UI polish** through [Issue #460](https://github.com/bounswe/bounswe2026group6/issues/460) and [PR #467](https://github.com/bounswe/bounswe2026group6/pull/467).
+- This covered persisted theme preference, theme-aware logos/icons, web/mobile toggles, and regression coverage.
+
+#### **Implemented E2E and regression testing infrastructure** through [Issue #311](https://github.com/bounswe/bounswe2026group6/issues/311) and [PR #313](https://github.com/bounswe/bounswe2026group6/pull/313).
+- This added Android E2E infrastructure with MockWebServer/fake backend support, UI test tags, debug-only test wiring, and documentation for repeatable test execution.
+
+
+### 3. Significant Issues
+
+#### 4. Code-Related Issues Resolved or Reviewed — Top 3
+
+| Issue | Related PR(s) | Why it was significant |
+| --- | --- | --- |
+| [#265 — Implement Offline-First Architecture for Android Client](https://github.com/bounswe/bounswe2026group6/issues/265) | [#300](https://github.com/bounswe/bounswe2026group6/pull/300) | Made emergency help, availability, assigned requests, and sync behavior usable even when network connectivity is unreliable. |
+| [#380 — One-tap Emergency Mode](https://github.com/bounswe/bounswe2026group6/issues/380) | [#413](https://github.com/bounswe/bounswe2026group6/pull/413) | Added core final-demo emergency/safety behavior and connected mobile UI, backend persistence, and request-state transitions. |
+| [#472 — Add mobile self-onboarding tutorial after profile completion](https://github.com/bounswe/bounswe2026group6/issues/472) | [#572](https://github.com/bounswe/bounswe2026group6/pull/572) | Helped first-time mobile users understand the application by guiding them through real screens instead of static documentation. |
+
+#### 5. Non-Code-Related Issues Resolved — Top 3
+
+| Issue | Related PR(s) / artifact | Why it was significant |
+| --- | --- | --- |
+| [#624 — Ensure final submission setup includes working default admin credentials and release notes](https://github.com/bounswe/bounswe2026group6/issues/624) | [#625](https://github.com/bounswe/bounswe2026group6/pull/625), [`final-milestone-release-notes.md`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/docs/releases/final-milestone-release-notes.md) | Closed a final-submission risk by making demo setup and release notes explicit and reproducible. |
+| [#465 — Release v0.2.0 from development to main](https://github.com/bounswe/bounswe2026group6/issues/465) | [#466](https://github.com/bounswe/bounswe2026group6/pull/466) | Coordinated a major release merge from `development` to `main`, helping keep the release branch aligned with the delivered software. |
+| [#281 — Document Offline-First Architecture and Limitations](https://github.com/bounswe/bounswe2026group6/issues/281) | [#300](https://github.com/bounswe/bounswe2026group6/pull/300), [`android/README.md`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/README.md) | Documented how offline-first behavior works, how to run it, and what limitations remain, making the implementation maintainable for the team. |
+
+### 6. Pull Requests
+
+Personal PRs I created that were merged after the previous milestone:
+
+| PR | Area | Summary |
+| --- | --- | --- |
+| [#300 — Implement android offline-first data layer and sync](https://github.com/bounswe/bounswe2026group6/pull/300) | Mobile / offline-first | Room database, sync queue, WorkManager sync, offline state UI, conflict/retry behavior. |
+| [#313 — Design and implement E2E tests](https://github.com/bounswe/bounswe2026group6/pull/313) | QA / mobile E2E | Android E2E infrastructure, fake backend support, UI testability, test documentation. |
+| [#359 — Backend-backed news announcements with admin CRUD](https://github.com/bounswe/bounswe2026group6/pull/359) | Backend / web | Announcement APIs, admin CRUD, web integration, tests, and migrations. |
+| [#413 — Safety status & emergency mode implementation](https://github.com/bounswe/bounswe2026group6/pull/413) | Backend / mobile / web | Emergency and safety-status flows, pull-to-refresh, request state handling, sync feedback. |
+| [#461 — Fallback content mechanism during API failures](https://github.com/bounswe/bounswe2026group6/pull/461) | UX / resilience | Fallback and retry UX for news, home previews, and gathering areas. |
+| [#462 — User account soft deletion and request state cleanup](https://github.com/bounswe/bounswe2026group6/pull/462) | Backend / web / mobile | Account soft deletion, anonymization, request/assignment cleanup, confirmation flows. |
+| [#466 — Release v0.2.0](https://github.com/bounswe/bounswe2026group6/pull/466) | Release | Merged `development` into release/main path for the v0.2.0 milestone. |
+| [#467 — Cross-platform dark theme support](https://github.com/bounswe/bounswe2026group6/pull/467) | Web / mobile UI | Persisted theme support, mobile/web toggles, theme tokens, and conflict-safe integration. |
+| [#572 — Contextual self-onboarding](https://github.com/bounswe/bounswe2026group6/pull/572) | Mobile | Interactive onboarding overlays, target hints, practice help request, and tests. |
+| [#575 — Prevent duplicate navigation stack entries](https://github.com/bounswe/bounswe2026group6/pull/575) | Mobile bug fix | Fixed post-edit navigation back to My Help Requests. |
+| [#576 — Theme-aware logo support for web and mobile](https://github.com/bounswe/bounswe2026group6/pull/576) | UI / branding | Light/dark logo switching and Android icon/branding polish. |
+| [#577 — Add theme toggle to navigation bar](https://github.com/bounswe/bounswe2026group6/pull/577) | UI / accessibility | Moved theme controls closer to users on web and mobile. |
+| [#611 — Prevent state restoration on Home navigation](https://github.com/bounswe/bounswe2026group6/pull/611) | Mobile bug fix | Fixed Home navigation after Android system-back/edit-flow interactions. |
+| [#617 — Fix help request validation/save failures during edit](https://github.com/bounswe/bounswe2026group6/pull/617) | Mobile bug fix | Fixed edit-form hydration, location normalization, and phone validation risks. |
+| [#622 — Null fields and first-aid expertise field](https://github.com/bounswe/bounswe2026group6/pull/622) | Mobile bug fix | Sanitized My Help Requests display and added regression coverage. |
+| [#625 — Final demo admin seed and release notes](https://github.com/bounswe/bounswe2026group6/pull/625) | Documentation / release | Added final-demo admin migration, setup docs, and release notes. |
+
+### 7. Conflict Resolution
+
+I handled several integration conflicts and branch-synchronization problems during the final milestone:
+
+- In [PR #467](https://github.com/bounswe/bounswe2026group6/pull/467), I resolved the dark-theme branch against the latest `development` state while preserving Android back-navigation exit confirmation.
+
+- In [PR #572](https://github.com/bounswe/bounswe2026group6/pull/572), I repeatedly synchronized the mobile onboarding branch with `development`, resolving conflicts without dropping existing navigation/offline behavior.
+- Near the final release, I integrated small teammate/reviewer bug-fix branches and then added final regression fixes in [PR #611](https://github.com/bounswe/bounswe2026group6/pull/611), [PR #617](https://github.com/bounswe/bounswe2026group6/pull/617), and [PR #622](https://github.com/bounswe/bounswe2026group6/pull/622) so the final mobile demo flow remained consistent.
+
+### 8. AI Transparency & Documentation
+
+I used the following AI tools as an implementation and review assistant during the final milestone:
+
+- OpenAI ChatGPT/Codex Free Plan with plugin [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)
+
+- Open-Source Software [OpenCode](https://github.com/anomalyco/opencode) with plugin [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
+- GitHub Copilot Pro Education Plan
+- Antigravity (Claude 4.6, Gemini 3 Pro) with Gemini Pro Education Plan
+
+The AI assistance was used for:
+
+- decomposing GitHub issues into implementation/checklist steps,
+
+- debugging failing builds, tests, merge conflicts, and endpoint behavior,
+- drafting or refining Kotlin/JavaScript/SQL implementation changes,
+- generating and reviewing regression-test ideas,
+- preparing release notes, setup instructions, and GitHub-facing documentation.
+
+I treated AI output as assistant-generated draft material: I reviewed code changes, adapted them to the repository architecture, checked them against existing tests/builds, and avoided presenting unverified AI output as completed work. Secrets and credentials were not included in GitHub-facing drafts.
+
+### 9. Individual Testing Efforts
+
+| Test / evidence | Related PR(s) | Contribution |
+| --- | --- | --- |
+| [`AndroidE2ETest.kt`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/app/src/androidTest/java/com/neph/e2e/AndroidE2ETest.kt), [`FakeNephBackend.kt`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/app/src/androidTest/java/com/neph/e2e/FakeNephBackend.kt), [`NephE2ETestEnvironmentRule.kt`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/app/src/androidTest/java/com/neph/e2e/NephE2ETestEnvironmentRule.kt) | [#313](https://github.com/bounswe/bounswe2026group6/pull/313) | Added Android E2E infrastructure and fake-backend support for realistic mobile flows without production API dependencies. |
+| [`RequestHelpOfflineMappingTest.kt`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/app/src/test/java/com/neph/features/requesthelp/data/RequestHelpOfflineMappingTest.kt), [`SyncOperationRecoveryPolicyTest.kt`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/app/src/test/java/com/neph/core/sync/SyncOperationRecoveryPolicyTest.kt) | [#300](https://github.com/bounswe/bounswe2026group6/pull/300) | Covered offline help-request mapping and sync recovery behavior so interrupted operations are not silently lost. |
+| [`announcements.integration.test.js`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/backend/tests/integration/modules/announcements/announcements.integration.test.js), [`announcements/service.test.js`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/backend/tests/unit/modules/announcements/service.test.js) | [#359](https://github.com/bounswe/bounswe2026group6/pull/359) | Added backend coverage for announcement APIs and service behavior. |
+| [`safety-status.integration.test.js`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/backend/tests/integration/modules/safety-status/safety-status.integration.test.js), [`SafetyStatusRepositoryAndroidTest.kt`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/app/src/androidTest/java/com/neph/e2e/SafetyStatusRepositoryAndroidTest.kt) | [#413](https://github.com/bounswe/bounswe2026group6/pull/413) | Covered safety-status API and Android repository behavior for emergency-state workflows. |
+| [`theme-toggle.spec.js`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/web/e2e/theme-toggle.spec.js), [`ThemePreferenceStoreTest.kt`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/app/src/test/java/com/neph/core/theme/ThemePreferenceStoreTest.kt) | [#467](https://github.com/bounswe/bounswe2026group6/pull/467), [#577](https://github.com/bounswe/bounswe2026group6/pull/577) | Added regression coverage for persisted dark/light theme behavior across web and mobile. |
+| [`RequestHelpFormStateMappingTest.kt`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/app/src/test/java/com/neph/features/requesthelp/presentation/RequestHelpFormStateMappingTest.kt), [`RequestLifecycleFormattingTest.kt`](https://github.com/bounswe/bounswe2026group6/blob/final-milestone/android/app/src/test/java/com/neph/features/requesthelp/data/RequestLifecycleFormattingTest.kt) | [#617](https://github.com/bounswe/bounswe2026group6/pull/617), [#622](https://github.com/bounswe/bounswe2026group6/pull/622) | Added final regression coverage for edit-form hydration, requester-facing display text, and helper expertise formatting. |
+
+### 10. Additional Information
+
+Beyond individual feature PRs, I also contributed to final release readiness by validating final-demo admin setup, and resolving late-stage mobile regressions that would have affected the final demonstration. My contributions were concentrated on making the project usable under realistic emergency conditions: offline operation, clear safety state, resilient fallback UI, understandable onboarding, and reproducible final setup.
+
+</details>
 
 ---
