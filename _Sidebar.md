@@ -77,8 +77,8 @@
 <details>
 <summary><b>MVP Deliverables</b></summary>
 
-- [[MVP Deliverables Document 1|https://github.com/bounswe/bounswe2026group6/wiki/mvp1]]<br>
-- [[MVP Deliverables Document 2|https://github.com/bounswe/bounswe2026group6/wiki/mvp2]]<br>
+- [[MVP Deliverables Document 1|https://github.com/bounswe/bounswe2026group6/wiki/MVP-Milestone-Report-–-Document-1]]<br>
+- [[MVP Deliverables Document 2|https://github.com/bounswe/bounswe2026group6/wiki/MVP-Milestone-Report-–-Document-2]]<br>
 
 </details>
 
