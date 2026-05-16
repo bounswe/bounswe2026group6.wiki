@@ -1626,3 +1626,80 @@ Beyond individual feature PRs, I also contributed to final release readiness by 
 
 
 ---
+
+## 6. Final Software Release
+
+### 6.1 Release Information
+
+- **Release Name:** `1.0.0`
+- **Release Tag:** `final-milestone`
+- **GitHub Release:** [1.0.0 Final Release](https://github.com/bounswe/bounswe2026group6/releases/tag/final-milestone)
+- **Live Web Application:** [https://neph.app/](https://neph.app/)
+- **Live Backend API:** [https://api.neph.app/api](https://api.neph.app/api)
+- **Backend Health Check:** [https://api.neph.app/health](https://api.neph.app/health)
+- **Android APK:** [app-release.apk](https://github.com/bounswe/bounswe2026group6/releases/download/final-milestone/app-release.apk)
+
+### 6.2 Containerization and Deployment
+
+The final release is containerized and deployed. The repository includes Docker-based setup instructions for running the backend, web application, and PostgreSQL database locally.
+
+Relevant files:
+
+- [docker-compose.yml](https://github.com/bounswe/bounswe2026group6/blob/main/docker-compose.yml)
+- [Backend Dockerfile](https://github.com/bounswe/bounswe2026group6/blob/main/backend/Dockerfile)
+- [Web Dockerfile](https://github.com/bounswe/bounswe2026group6/blob/main/web/Dockerfile)
+- [Root README](https://github.com/bounswe/bounswe2026group6/blob/main/README.md)
+- [Setup Documentation](https://github.com/bounswe/bounswe2026group6/blob/main/docs/SETUP.md)
+- [Final Release Notes](https://github.com/bounswe/bounswe2026group6/blob/main/docs/releases/final-milestone-release-notes.md)
+
+### 6.3 Setup and Run Instructions
+
+The project root README and setup documentation contain step-by-step instructions for:
+
+- running the backend API,
+- running the web application,
+- configuring environment variables,
+- running PostgreSQL with Docker Compose,
+- applying database migrations,
+- seeding demo/mock data,
+- building and running the Android application,
+- configuring Android API base URLs for emulator and release builds.
+
+Setup documentation:
+
+- [README.md](https://github.com/bounswe/bounswe2026group6/blob/main/README.md)
+- [SETUP.md](https://github.com/bounswe/bounswe2026group6/blob/main/docs/SETUP.md)
+
+### 6.4 Environment Files
+
+Example environment files are provided for the deployable components:
+
+- [Backend `.env.example`](https://github.com/bounswe/bounswe2026group6/blob/main/backend/.env.example)
+- [Web `.env.example`](https://github.com/bounswe/bounswe2026group6/blob/main/web/.env.example)
+- [Android `.env.example`](https://github.com/bounswe/bounswe2026group6/blob/main/android/.env.example)
+
+### 6.5 Data Seeding
+
+The repository includes migration and demo-data instructions so the application can be populated with essential mock data for testing and demonstration.
+
+Relevant files:
+
+- [Backend migrations](https://github.com/bounswe/bounswe2026group6/tree/main/backend/migrations)
+- [Backend demo migrations](https://github.com/bounswe/bounswe2026group6/tree/main/backend/demo-migrations)
+- [Setup Documentation](https://github.com/bounswe/bounswe2026group6/blob/main/docs/SETUP.md)
+
+### 6.6 Default Credentials
+
+Default demo credentials are documented in the final release notes and project setup instructions. These credentials allow evaluators to log in immediately with pre-created users.
+
+- [Final Release Notes](https://github.com/bounswe/bounswe2026group6/blob/main/docs/releases/final-milestone-release-notes.md)
+- [README.md](https://github.com/bounswe/bounswe2026group6/blob/main/README.md)
+- [SETUP.md](https://github.com/bounswe/bounswe2026group6/blob/main/docs/SETUP.md)
+
+### 6.7 Mobile Release
+
+The Android application is delivered as a compiled APK through the official GitHub Release.
+
+- **APK:** [app-release.apk](https://github.com/bounswe/bounswe2026group6/releases/download/final-milestone/app-release.apk)
+- **Android setup instructions:** [Android README](https://github.com/bounswe/bounswe2026group6/blob/main/android/README.md)
+- **Android environment example:** [android/.env.example](https://github.com/bounswe/bounswe2026group6/blob/main/android/.env.example)
