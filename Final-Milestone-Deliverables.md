@@ -7,7 +7,7 @@
 - [Weekly Meeting 1 (16.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-1-%E2%80%90-16.02.2026)
 - [Weekly Meeting 2 (25.02.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-2-%E2%80%90-25.02.2026)
 - [Weekly Meeting 3 (04.03.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-3-%E2%80%90-04.03.2026)
-- [Weekly Meeting 4 (11.03.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-4-%E2%80%90-11.03.2026)
+- [Weekly Meeting 4 (11.03.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-3-%E2%80%90-04.03.2026)
 - [Weekly Meeting 5 (18.03.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-5-%E2%80%90-18.03.2026)
 - [Weekly Meeting 6 (25.03.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-6-%E2%80%90-25.03.2026)
 - [Weekly Meeting 7 (01.04.2026)](https://github.com/bounswe/bounswe2026group6/wiki/Meeting-Report-7-%E2%80%90-01.04.2026)
@@ -71,13 +71,13 @@
 
 | Team Member | Contributions (Summary) | Major PRs/Issues |
 |---|---|---|
-| Kağan Can | Cross-functional final milestone coordination; operational/residential location separation; Android map/resource-map stabilization; Request Help/Gathering Areas/location fixes; release and final documentation support. | [#428](https://github.com/bounswe/bounswe2026group6/issues/428), [#531](https://github.com/bounswe/bounswe2026group6/issues/531), [#602](https://github.com/bounswe/bounswe2026group6/issues/602), [#439](https://github.com/bounswe/bounswe2026group6/pull/439), [#532](https://github.com/bounswe/bounswe2026group6/pull/532), [#603](https://github.com/bounswe/bounswe2026group6/pull/603), [#623](https://github.com/bounswe/bounswe2026group6/pull/623) |
-| Ethem Erinç Cengiz | Google Sign-In and authentication polish; web/mobile viewport and marker discovery; Android current-location, timestamp, branding, account/profile, notification, and final parity fixes. | [#535](https://github.com/bounswe/bounswe2026group6/pull/535), [#556](https://github.com/bounswe/bounswe2026group6/pull/556), [#562](https://github.com/bounswe/bounswe2026group6/pull/562), [#605](https://github.com/bounswe/bounswe2026group6/pull/605), [#607](https://github.com/bounswe/bounswe2026group6/pull/607), [#620](https://github.com/bounswe/bounswe2026group6/pull/620) |
-| Rojhat Delibaş | Notifications and safety-circle implementation; secure guest request behavior; nearby-visible-user caching; request edit label/location fixes; lifecycle timestamp and deferred request creation fixes. | [#344](https://github.com/bounswe/bounswe2026group6/pull/344), [#355](https://github.com/bounswe/bounswe2026group6/pull/355), [#427](https://github.com/bounswe/bounswe2026group6/pull/427), [#456](https://github.com/bounswe/bounswe2026group6/pull/456), [#592](https://github.com/bounswe/bounswe2026group6/pull/592), [#593](https://github.com/bounswe/bounswe2026group6/pull/593), [#616](https://github.com/bounswe/bounswe2026group6/pull/616), [#618](https://github.com/bounswe/bounswe2026group6/pull/618) |
-| Mehmet Can Gürbüz | Admin emergency overview/dashboard backend; notification clarity; Help Request Map and Gathering Areas filtering; branding/onboarding UI; final main-branch release synchronization. | [#329](https://github.com/bounswe/bounswe2026group6/pull/329), [#490](https://github.com/bounswe/bounswe2026group6/pull/490), [#493](https://github.com/bounswe/bounswe2026group6/pull/493), [#503](https://github.com/bounswe/bounswe2026group6/pull/503), [#523](https://github.com/bounswe/bounswe2026group6/pull/523), [#533](https://github.com/bounswe/bounswe2026group6/pull/533), [#536](https://github.com/bounswe/bounswe2026group6/pull/536), [#626](https://github.com/bounswe/bounswe2026group6/pull/626) |
-| Alper Kartkaya | Android offline-first data/sync architecture; Android E2E testing infrastructure; backend-backed announcements; safety status/emergency mode; dark theme; mobile self-onboarding; final regression and release-readiness fixes. | [#265](https://github.com/bounswe/bounswe2026group6/issues/265), [#300](https://github.com/bounswe/bounswe2026group6/pull/300), [#313](https://github.com/bounswe/bounswe2026group6/pull/313), [#359](https://github.com/bounswe/bounswe2026group6/pull/359), [#413](https://github.com/bounswe/bounswe2026group6/pull/413), [#467](https://github.com/bounswe/bounswe2026group6/pull/467), [#572](https://github.com/bounswe/bounswe2026group6/pull/572), [#625](https://github.com/bounswe/bounswe2026group6/pull/625) |
-| Berat Sayın | Android privacy/security and account-deletion stabilization; profile/privacy web work; timestamp display improvements; notification timezone fixes; request field optionality and helper-detail improvements. | [#356](https://github.com/bounswe/bounswe2026group6/pull/356), [#357](https://github.com/bounswe/bounswe2026group6/pull/357), [#444](https://github.com/bounswe/bounswe2026group6/pull/444), [#463](https://github.com/bounswe/bounswe2026group6/pull/463), [#501](https://github.com/bounswe/bounswe2026group6/pull/501), [#504](https://github.com/bounswe/bounswe2026group6/pull/504), [#563](https://github.com/bounswe/bounswe2026group6/pull/563), [#565](https://github.com/bounswe/bounswe2026group6/pull/565), [#585](https://github.com/bounswe/bounswe2026group6/pull/585), [#586](https://github.com/bounswe/bounswe2026group6/pull/586) |
-| Gülce Tahtasız | Availability/operational-location updates; assignment-route distance support; demo data seeding; directions support; health-sharing consent; profile residential-location and privacy-setting refactor work. | [#408](https://github.com/bounswe/bounswe2026group6/pull/408), [#424](https://github.com/bounswe/bounswe2026group6/pull/424), [#442](https://github.com/bounswe/bounswe2026group6/pull/442), [#445](https://github.com/bounswe/bounswe2026group6/pull/445), [#453](https://github.com/bounswe/bounswe2026group6/pull/453), [#459](https://github.com/bounswe/bounswe2026group6/pull/459), [#519](https://github.com/bounswe/bounswe2026group6/pull/519), [#525](https://github.com/bounswe/bounswe2026group6/pull/525), [#570](https://github.com/bounswe/bounswe2026group6/pull/570), [#573](https://github.com/bounswe/bounswe2026group6/pull/573) |
+| Kağan Can | [Summary of contributions] | [PR/Issue links] |
+| Ethem Erinç Cengiz | [Summary of contributions] | [PR/Issue links] |
+| Rojhat Delibaş | [Summary of contributions] | [PR/Issue links] |
+| Mehmet Can Gürbüz | [Summary of contributions] | [PR/Issue links] |
+| Alper Kartkaya | [Summary of contributions] | [PR/Issue links] |
+| Berat Sayın | [Summary of contributions] | [PR/Issue links] |
+| Gülce Tahtasız | [Summary of contributions] | [PR/Issue links] |
 
 ---
 
@@ -979,8 +979,6 @@ Overall, the demo confirmed that the final release covers the main flows expecte
 <details>
 <summary><b> Mehmet Can Gurbuz (DevOps, Backend, Frontend, Mobile) </b></summary>
 
-# Mehmet Can Gurbuz (DevOps, Backend, Frontend, Mobile)
-
 ## Responsibilities
 
 During this milestone, I actively contributed across DevOps, backend, frontend, and mobile domains. My main ownership areas were backend and DevOps, while I also supported web and mobile implementation tasks when needed. In addition to coding work, I contributed to bug-fix coordination and project documentation activities.
@@ -1009,9 +1007,9 @@ During this milestone, I actively contributed across DevOps, backend, frontend, 
 
 ### Non-code-related / coordination issues
 
-- [#92 - [Backend][DOC] Define backend API conventions (error format, status codes, auth context)](https://github.com/bounswe/bounswe2026group6/issues/92)
-- [#109 - [DOC] Writing the Meeting Report](https://github.com/bounswe/bounswe2026group6/issues/109)
-- [#369 - [DOC] Define Data Strategy](https://github.com/bounswe/bounswe2026group6/issues/369)
+- [#92 - [Backend][DOC] Define backend API conventions (error format, status codes, auth context)](https://github.com/bounswe/bounswe2026group6/issues/92) - Established shared backend API/error conventions to reduce implementation ambiguity across teams.
+- [#109 - [DOC] Writing the Meeting Report](https://github.com/bounswe/bounswe2026group6/issues/109) - Documented meeting outcomes and decisions to keep milestone execution traceable.
+- [#369 - [DOC] Define Data Strategy](https://github.com/bounswe/bounswe2026group6/issues/369) - Clarified data strategy decisions that supported consistent implementation and release preparation.
 
 ## Code-Related Issues
 
@@ -1093,11 +1091,10 @@ My non-code work included milestone planning, documentation, and coordination su
 
 ## Conflict Resolution
 
-- Helped resolve backend integration mismatches by aligning API-side behavior with consuming layers.
-- Helped resolve environment-level issues related to server/runtime configuration on AWS EC2.
-- Helped resolve migration and environment drift issues by improving migration flow reliability across local/server/release stages.
-- Helped resolve workflow-level CI/CD problems by updating automation steps in project workflow files.
-- Supported stabilization by addressing issue overlap and prioritizing bug fixes for delivery quality.
+- Resolved release and branch-sync conflicts between `development` and `main` during milestone-critical merges and releases (e.g., [#256](https://github.com/bounswe/bounswe2026group6/pull/256), [#536](https://github.com/bounswe/bounswe2026group6/pull/536), [#626](https://github.com/bounswe/bounswe2026group6/pull/626)).
+- Resolved CI/CD and deployment reliability issues by fixing workflow and pipeline behavior (e.g., [#234](https://github.com/bounswe/bounswe2026group6/pull/234), [#247](https://github.com/bounswe/bounswe2026group6/pull/247), [#219](https://github.com/bounswe/bounswe2026group6/pull/219)).
+- Resolved migration/environment drift risk by standardizing local/prod migration flow and aligning runtime execution expectations (e.g., [#260](https://github.com/bounswe/bounswe2026group6/pull/260)).
+- Resolved backend-web/admin integration mismatches during feature delivery by aligning API behavior and dashboard expectations (e.g., [#329](https://github.com/bounswe/bounswe2026group6/pull/329), [#342](https://github.com/bounswe/bounswe2026group6/pull/342), [#345](https://github.com/bounswe/bounswe2026group6/pull/345)).
 
 ## AI Transparency & Documentation
 
@@ -1105,10 +1102,8 @@ My non-code work included milestone planning, documentation, and coordination su
 - I used ChatGPT specifically for documentation support, drafting, and improving written project artifacts.
 - These AI tools helped me accelerate development and documentation tasks, but they were used as assistants only.
 - The overall control of the work, final technical decisions, integration checks, and delivered outcomes remained under my responsibility.
-- Representative AI usage links can be added below:
-- `AI Log 1`
-- `AI Log 2`
-- `AI Log 3`
+- AI usage log:
+- [Prompt Log History - Mehmet Can Gurbuz](https://github.com/bounswe/bounswe2026group6/wiki/Prompt-Log-History%E2%80%90-Mehmet-Can-G%C3%BCrb%C3%BCz)
 
 ## Individual Testing Efforts
 
@@ -1125,48 +1120,48 @@ My individual testing effort in this milestone focused on validating the backend
 
 Test files I directly contributed to:
 
-- `android/app/src/androidTest/java/com/neph/e2e/AndroidE2ETest.kt`
-- `android/app/src/androidTest/java/com/neph/e2e/FakeNephBackend.kt`
-- `android/app/src/test/java/com/neph/features/gatheringareas/data/GatheringAreasRepositoryTest.kt`
-- `android/app/src/test/java/com/neph/features/helprequestmap/data/ActiveHelpRequestsRepositoryTest.kt`
-- `android/app/src/test/java/com/neph/features/helprequestmap/presentation/HelpRequestMapScreenFilterLogicTest.kt`
-- `backend/jest.config.js`
-- `backend/tests/integration/modules/admin/admin-emergency-history.integration.test.js`
-- `backend/tests/integration/modules/admin/admin-emergency-overview.integration.test.js`
-- `backend/tests/integration/modules/auth/auth.integration.test.js`
-- `backend/tests/integration/modules/availability/availability.integration.test.js`
-- `backend/tests/integration/modules/gathering-areas/gathering-areas.integration.test.js`
-- `backend/tests/integration/modules/gathering-areas/gathering-areas.provider-failures.integration.test.js`
-- `backend/tests/integration/modules/help-requests/help-requests.integration.test.js`
-- `backend/tests/integration/modules/location/location.integration.test.js`
-- `backend/tests/integration/modules/location/location.tree-unavailable.integration.test.js`
-- `backend/tests/integration/modules/profiles/profiles.integration.test.js`
-- `backend/tests/setup/global-setup.js`
-- `backend/tests/setup/global-teardown.js`
-- `backend/tests/setup/integration.setup.js`
-- `backend/tests/setup/unit.setup.js`
-- `backend/tests/unit/modules/admin/controller.test.js`
-- `backend/tests/unit/modules/admin/service.test.js`
-- `backend/tests/unit/modules/auth/controller.test.js`
-- `backend/tests/unit/modules/auth/service.test.js`
-- `backend/tests/unit/modules/auth/validators.test.js`
-- `backend/tests/unit/modules/availability/controller.test.js`
-- `backend/tests/unit/modules/availability/service.test.js`
-- `backend/tests/unit/modules/availability/validators.test.js`
-- `backend/tests/unit/modules/gathering-areas/service.test.js`
-- `backend/tests/unit/modules/help-requests/controller.test.js`
-- `backend/tests/unit/modules/help-requests/service.test.js`
-- `backend/tests/unit/modules/help-requests/validators.test.js`
-- `backend/tests/unit/modules/location/validators.test.js`
-- `backend/tests/unit/modules/profiles/controller.test.js`
-- `backend/tests/unit/modules/profiles/service.test.js`
-- `backend/tests/unit/modules/profiles/validators.test.js`
-- `web/e2e/admin-dashboard.spec.js`
-- `web/e2e/admin-history.spec.js`
-- `web/e2e/gathering-areas.spec.js`
-- `web/e2e/help-request-map.spec.js`
-- `web/e2e/onboarding.spec.js`
-- `web/e2e/profile-and-privacy.spec.js`
+- [android/app/src/androidTest/java/com/neph/e2e/AndroidE2ETest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/androidTest/java/com/neph/e2e/AndroidE2ETest.kt)
+- [android/app/src/androidTest/java/com/neph/e2e/FakeNephBackend.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/androidTest/java/com/neph/e2e/FakeNephBackend.kt)
+- [android/app/src/test/java/com/neph/features/gatheringareas/data/GatheringAreasRepositoryTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/gatheringareas/data/GatheringAreasRepositoryTest.kt)
+- [android/app/src/test/java/com/neph/features/helprequestmap/data/ActiveHelpRequestsRepositoryTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/helprequestmap/data/ActiveHelpRequestsRepositoryTest.kt)
+- [android/app/src/test/java/com/neph/features/helprequestmap/presentation/HelpRequestMapScreenFilterLogicTest.kt](https://github.com/bounswe/bounswe2026group6/blob/main/android/app/src/test/java/com/neph/features/helprequestmap/presentation/HelpRequestMapScreenFilterLogicTest.kt)
+- [backend/jest.config.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/jest.config.js)
+- [backend/tests/integration/modules/admin/admin-emergency-history.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/admin/admin-emergency-history.integration.test.js)
+- [backend/tests/integration/modules/admin/admin-emergency-overview.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/admin/admin-emergency-overview.integration.test.js)
+- [backend/tests/integration/modules/auth/auth.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/auth/auth.integration.test.js)
+- [backend/tests/integration/modules/availability/availability.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/availability/availability.integration.test.js)
+- [backend/tests/integration/modules/gathering-areas/gathering-areas.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/gathering-areas/gathering-areas.integration.test.js)
+- [backend/tests/integration/modules/gathering-areas/gathering-areas.provider-failures.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/gathering-areas/gathering-areas.provider-failures.integration.test.js)
+- [backend/tests/integration/modules/help-requests/help-requests.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/help-requests/help-requests.integration.test.js)
+- [backend/tests/integration/modules/location/location.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/location/location.integration.test.js)
+- [backend/tests/integration/modules/location/location.tree-unavailable.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/location/location.tree-unavailable.integration.test.js)
+- [backend/tests/integration/modules/profiles/profiles.integration.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/integration/modules/profiles/profiles.integration.test.js)
+- [backend/tests/setup/global-setup.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/setup/global-setup.js)
+- [backend/tests/setup/global-teardown.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/setup/global-teardown.js)
+- [backend/tests/setup/integration.setup.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/setup/integration.setup.js)
+- [backend/tests/setup/unit.setup.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/setup/unit.setup.js)
+- [backend/tests/unit/modules/admin/controller.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/admin/controller.test.js)
+- [backend/tests/unit/modules/admin/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/admin/service.test.js)
+- [backend/tests/unit/modules/auth/controller.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/auth/controller.test.js)
+- [backend/tests/unit/modules/auth/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/auth/service.test.js)
+- [backend/tests/unit/modules/auth/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/auth/validators.test.js)
+- [backend/tests/unit/modules/availability/controller.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/availability/controller.test.js)
+- [backend/tests/unit/modules/availability/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/availability/service.test.js)
+- [backend/tests/unit/modules/availability/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/availability/validators.test.js)
+- [backend/tests/unit/modules/gathering-areas/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/gathering-areas/service.test.js)
+- [backend/tests/unit/modules/help-requests/controller.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/help-requests/controller.test.js)
+- [backend/tests/unit/modules/help-requests/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/help-requests/service.test.js)
+- [backend/tests/unit/modules/help-requests/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/help-requests/validators.test.js)
+- [backend/tests/unit/modules/location/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/location/validators.test.js)
+- [backend/tests/unit/modules/profiles/controller.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/profiles/controller.test.js)
+- [backend/tests/unit/modules/profiles/service.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/profiles/service.test.js)
+- [backend/tests/unit/modules/profiles/validators.test.js](https://github.com/bounswe/bounswe2026group6/blob/main/backend/tests/unit/modules/profiles/validators.test.js)
+- [web/e2e/admin-dashboard.spec.js](https://github.com/bounswe/bounswe2026group6/blob/main/web/e2e/admin-dashboard.spec.js)
+- [web/e2e/admin-history.spec.js](https://github.com/bounswe/bounswe2026group6/blob/main/web/e2e/admin-history.spec.js)
+- [web/e2e/gathering-areas.spec.js](https://github.com/bounswe/bounswe2026group6/blob/main/web/e2e/gathering-areas.spec.js)
+- [web/e2e/help-request-map.spec.js](https://github.com/bounswe/bounswe2026group6/blob/main/web/e2e/help-request-map.spec.js)
+- [web/e2e/onboarding.spec.js](https://github.com/bounswe/bounswe2026group6/blob/main/web/e2e/onboarding.spec.js)
+- [web/e2e/profile-and-privacy.spec.js](https://github.com/bounswe/bounswe2026group6/blob/main/web/e2e/profile-and-privacy.spec.js)
 
 ## Additional Information
 
