@@ -1331,8 +1331,6 @@ Beyond individual feature PRs, I also contributed to final release readiness by 
 
 6. *Pull Requests*
 
-   *Created / authored PRs since 8 April 2026 (this milestone only):*
-
    - [#356 - feat: make selected help request fields optional](https://github.com/bounswe/bounswe2026group6/pull/356)
    - [#357 - feat: build privacy & security page](https://github.com/bounswe/bounswe2026group6/pull/357)
    - [#444 - fix: Android privacy save cache merge](https://github.com/bounswe/bounswe2026group6/pull/444)
